@@ -1,0 +1,74 @@
+{
+  "source": "CPIC API (Clinical Pharmacogenetics Implementation Consortium)",
+  "api_base": "https://api.cpicpgx.org/v1",
+  "retrieved_at": "2026-12-05T09:34:33.999185+00:00",
+  "genes": [
+    "CYP2C9",
+    "CYP2C19",
+    "CYP2D6",
+    "DPYD",
+    "SLCO1B1",
+    "TPMT"
+  ],
+  "calls": [
+    {
+      "url": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C9&select=genesymbol%2Cname%2Cclinicalfunctionalstatus",
+      "rows": 94
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/population_frequency_view?genesymbol=eq.CYP2C9&select=genesymbol%2Cname%2Cpopulation_group%2Cfreq_weighted_avg%2Csubjectcount",
+      "rows": 675
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C19&select=genesymbol%2Cname%2Cclinicalfunctionalstatus",
+      "rows": 49
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/population_frequency_view?genesymbol=eq.CYP2C19&select=genesymbol%2Cname%2Cpopulation_group%2Cfreq_weighted_avg%2Csubjectcount",
+      "rows": 324
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2D6&select=genesymbol%2Cname%2Cclinicalfunctionalstatus",
+      "rows": 208
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/population_frequency_view?genesymbol=eq.CYP2D6&select=genesymbol%2Cname%2Cpopulation_group%2Cfreq_weighted_avg%2Csubjectcount",
+      "rows": 1539
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.DPYD&select=genesymbol%2Cname%2Cclinicalfunctionalstatus",
+      "rows": 84
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/population_frequency_view?genesymbol=eq.DPYD&select=genesymbol%2Cname%2Cpopulation_group%2Cfreq_weighted_avg%2Csubjectcount",
+      "rows": 491
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.SLCO1B1&select=genesymbol%2Cname%2Cclinicalfunctionalstatus",
+      "rows": 47
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/population_frequency_view?genesymbol=eq.SLCO1B1&select=genesymbol%2Cname%2Cpopulation_group%2Cfreq_weighted_avg%2Csubjectcount",
+      "rows": 304
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.TPMT&select=genesymbol%2Cname%2Cclinicalfunctionalstatus",
+      "rows": 49
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/population_frequency_view?genesymbol=eq.TPMT&select=genesymbol%2Cname%2Cpopulation_group%2Cfreq_weighted_avg%2Csubjectcount",
+      "rows": 313
+    }
+  ],
+  "files": {
+    "alleles.tsv": {
+      "sha256": "3f46cd2a598ab5794c622f3f3d6d504b2b7b5e7d1dfff99b1440f1cb477bbf7a",
+      "rows": 531
+    },
+    "frequencies.tsv": {
+      "sha256": "f9ef89f9b0b7c8a3a0aad791e4a8312509d8dad97f058c468ef673ba2930d572",
+      "rows": 3646
+    }
+  },
+  "note": "Regenerate with fetch_cpic_tables.py. Never hand-edit these files."
+}
