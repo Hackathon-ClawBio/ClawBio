@@ -1,0 +1,532 @@
+genesymbol	name	clinicalfunctionalstatus
+CYP2C19	*1	Normal function
+CYP2C19	*10	Decreased function
+CYP2C19	*11	Normal function
+CYP2C19	*12	Uncertain function
+CYP2C19	*13	Normal function
+CYP2C19	*14	Uncertain function
+CYP2C19	*15	Normal function
+CYP2C19	*16	Decreased function
+CYP2C19	*17	Increased function
+CYP2C19	*18	Normal function
+CYP2C19	*19	Decreased function
+CYP2C19	*2	No function
+CYP2C19	*22	No function
+CYP2C19	*23	Uncertain function
+CYP2C19	*24	No function
+CYP2C19	*25	Decreased function
+CYP2C19	*26	Decreased function
+CYP2C19	*28	Normal function
+CYP2C19	*29	Uncertain function
+CYP2C19	*3	No function
+CYP2C19	*30	Uncertain function
+CYP2C19	*31	Uncertain function
+CYP2C19	*32	Uncertain function
+CYP2C19	*33	Uncertain function
+CYP2C19	*34	Uncertain function
+CYP2C19	*35	No function
+CYP2C19	*36	No function
+CYP2C19	*37	No function
+CYP2C19	*38	Normal function
+CYP2C19	*39	Uncertain function
+CYP2C19	*4	No function
+CYP2C19	*40	
+CYP2C19	*41	
+CYP2C19	*42	
+CYP2C19	*43	
+CYP2C19	*44	
+CYP2C19	*45	
+CYP2C19	*46	
+CYP2C19	*47	
+CYP2C19	*48	
+CYP2C19	*49	
+CYP2C19	*5	No function
+CYP2C19	*50	
+CYP2C19	*51	
+CYP2C19	*52	
+CYP2C19	*6	No function
+CYP2C19	*7	No function
+CYP2C19	*8	No function
+CYP2C19	*9	Decreased function
+CYP2C9	*1	Normal function
+CYP2C9	*10	Uncertain function
+CYP2C9	*11	Decreased function
+CYP2C9	*12	Decreased function
+CYP2C9	*13	No function
+CYP2C9	*14	Decreased function
+CYP2C9	*15	No function
+CYP2C9	*16	Decreased function
+CYP2C9	*17	Uncertain function
+CYP2C9	*18	Uncertain function
+CYP2C9	*19	Uncertain function
+CYP2C9	*2	Decreased function
+CYP2C9	*20	Uncertain function
+CYP2C9	*21	Uncertain function
+CYP2C9	*22	Uncertain function
+CYP2C9	*23	Decreased function
+CYP2C9	*24	No function
+CYP2C9	*25	No function
+CYP2C9	*26	Decreased function
+CYP2C9	*27	Uncertain function
+CYP2C9	*28	Decreased function
+CYP2C9	*29	Decreased function
+CYP2C9	*3	No function
+CYP2C9	*30	Decreased function
+CYP2C9	*31	Decreased function
+CYP2C9	*32	Uncertain function
+CYP2C9	*33	No function
+CYP2C9	*34	Uncertain function
+CYP2C9	*35	No function
+CYP2C9	*36	Uncertain function
+CYP2C9	*37	Decreased function
+CYP2C9	*38	Decreased function
+CYP2C9	*39	No function
+CYP2C9	*4	Decreased function
+CYP2C9	*40	Uncertain function
+CYP2C9	*41	Uncertain function
+CYP2C9	*42	No function
+CYP2C9	*43	No function
+CYP2C9	*44	Decreased function
+CYP2C9	*45	No function
+CYP2C9	*46	Decreased function
+CYP2C9	*47	Uncertain function
+CYP2C9	*48	Uncertain function
+CYP2C9	*49	Uncertain function
+CYP2C9	*5	Decreased function
+CYP2C9	*50	Decreased function
+CYP2C9	*51	Uncertain function
+CYP2C9	*52	No function
+CYP2C9	*53	Uncertain function
+CYP2C9	*54	Uncertain function
+CYP2C9	*55	Decreased function
+CYP2C9	*56	Uncertain function
+CYP2C9	*57	Unknown function
+CYP2C9	*58	Uncertain function
+CYP2C9	*59	Uncertain function
+CYP2C9	*6	No function
+CYP2C9	*60	Uncertain function
+CYP2C9	*61	Decreased function
+CYP2C9	*62	Uncertain function
+CYP2C9	*63	Uncertain function
+CYP2C9	*64	Uncertain function
+CYP2C9	*65	Uncertain function
+CYP2C9	*66	Uncertain function
+CYP2C9	*67	Uncertain function
+CYP2C9	*68	Uncertain function
+CYP2C9	*69	Uncertain function
+CYP2C9	*7	Uncertain function
+CYP2C9	*70	Uncertain function
+CYP2C9	*71	Uncertain function
+CYP2C9	*72	Unknown function
+CYP2C9	*73	Unknown function
+CYP2C9	*74	Unknown function
+CYP2C9	*75	Unknown function
+CYP2C9	*76	
+CYP2C9	*77	
+CYP2C9	*78	
+CYP2C9	*79	
+CYP2C9	*8	Decreased function
+CYP2C9	*80	
+CYP2C9	*81	
+CYP2C9	*82	
+CYP2C9	*83	
+CYP2C9	*84	
+CYP2C9	*85	
+CYP2C9	*86	
+CYP2C9	*87	
+CYP2C9	*88	
+CYP2C9	*89	
+CYP2C9	*9	Normal function
+CYP2C9	*90	
+CYP2C9	*91	
+CYP2C9	*92	
+CYP2C9	*93	
+CYP2C9	*94	
+CYP2D6	*1	Normal function
+CYP2D6	*10	Decreased function
+CYP2D6	*100	No function
+CYP2D6	*101	No function
+CYP2D6	*102	Unknown function
+CYP2D6	*103	Unknown function
+CYP2D6	*104	Unknown function
+CYP2D6	*105	Unknown function
+CYP2D6	*106	Uncertain function
+CYP2D6	*107	Unknown function
+CYP2D6	*108	Unknown function
+CYP2D6	*109	Decreased function
+CYP2D6	*10x2	Decreased function
+CYP2D6	*11	No function
+CYP2D6	*110	Uncertain function
+CYP2D6	*111	Uncertain function
+CYP2D6	*112	Uncertain function
+CYP2D6	*113	Uncertain function
+CYP2D6	*114	No function
+CYP2D6	*115	Unknown function
+CYP2D6	*116	Unknown function
+CYP2D6	*117	Unknown function
+CYP2D6	*118	Unknown function
+CYP2D6	*119	Decreased function
+CYP2D6	*12	No function
+CYP2D6	*120	No function
+CYP2D6	*121	Unknown function
+CYP2D6	*122	Unknown function
+CYP2D6	*123	Uncertain function
+CYP2D6	*124	No function
+CYP2D6	*125	Unknown function
+CYP2D6	*126	Unknown function
+CYP2D6	*127	Unknown function
+CYP2D6	*128	Uncertain function
+CYP2D6	*129	No function
+CYP2D6	*13	No function
+CYP2D6	*13+*1	Normal function
+CYP2D6	*13+*1x2	Increased function
+CYP2D6	*13+*2	Normal function
+CYP2D6	*13+*68x2+*4	No function
+CYP2D6	*130	Uncertain function
+CYP2D6	*131	Uncertain function
+CYP2D6	*132	Decreased function
+CYP2D6	*133	Uncertain function
+CYP2D6	*134	Uncertain function
+CYP2D6	*135	Uncertain function
+CYP2D6	*136	Uncertain function
+CYP2D6	*137	Uncertain function
+CYP2D6	*138	Uncertain function
+CYP2D6	*139	Unknown function
+CYP2D6	*14	Decreased function
+CYP2D6	*140	Unknown function
+CYP2D6	*141	Uncertain function
+CYP2D6	*142	Uncertain function
+CYP2D6	*143	No function
+CYP2D6	*144	No function
+CYP2D6	*145	Uncertain function
+CYP2D6	*146	Uncertain function
+CYP2D6	*146x2	Uncertain function
+CYP2D6	*147	Uncertain function
+CYP2D6	*148	Unknown function
+CYP2D6	*149	Unknown function
+CYP2D6	*15	No function
+CYP2D6	*150	
+CYP2D6	*151	
+CYP2D6	*152	Unknown function
+CYP2D6	*153	Unknown function
+CYP2D6	*154	Uncertain function
+CYP2D6	*155	Unknown function
+CYP2D6	*156	No function
+CYP2D6	*157	Unknown function
+CYP2D6	*158	Unknown function
+CYP2D6	*159	Unknown function
+CYP2D6	*160	Unknown function
+CYP2D6	*161	No function
+CYP2D6	*162	Uncertain function
+CYP2D6	*163	Unknown function
+CYP2D6	*164	
+CYP2D6	*165	
+CYP2D6	*166	
+CYP2D6	*167	
+CYP2D6	*168	
+CYP2D6	*169	
+CYP2D6	*17	Decreased function
+CYP2D6	*170	
+CYP2D6	*171	
+CYP2D6	*172	
+CYP2D6	*173	
+CYP2D6	*174	
+CYP2D6	*175	
+CYP2D6	*176	
+CYP2D6	*177	
+CYP2D6	*178	
+CYP2D6	*179	
+CYP2D6	*17x2	Normal function
+CYP2D6	*18	No function
+CYP2D6	*180	
+CYP2D6	*181	
+CYP2D6	*182	
+CYP2D6	*183	
+CYP2D6	*184	
+CYP2D6	*185	
+CYP2D6	*186	
+CYP2D6	*19	No function
+CYP2D6	*1x2	Increased function
+CYP2D6	*1x≥3	Increased function
+CYP2D6	*2	Normal function
+CYP2D6	*20	No function
+CYP2D6	*21	No function
+CYP2D6	*22	Uncertain function
+CYP2D6	*23	Uncertain function
+CYP2D6	*24	Uncertain function
+CYP2D6	*25	Uncertain function
+CYP2D6	*26	Uncertain function
+CYP2D6	*27	Normal function
+CYP2D6	*27x2	Increased function
+CYP2D6	*28	Uncertain function
+CYP2D6	*28x2	Uncertain function
+CYP2D6	*29	Decreased function
+CYP2D6	*29x2	Normal function
+CYP2D6	*2x2	Increased function
+CYP2D6	*2x≥3	Increased function
+CYP2D6	*3	No function
+CYP2D6	*30	Uncertain function
+CYP2D6	*31	No function
+CYP2D6	*32	Decreased function
+CYP2D6	*33	Normal function
+CYP2D6	*34	Normal function
+CYP2D6	*35	Normal function
+CYP2D6	*35x2	Increased function
+CYP2D6	*36	No function
+CYP2D6	*36+*10	Decreased function
+CYP2D6	*36+*10x2	Decreased function
+CYP2D6	*36x2	No function
+CYP2D6	*36x2+*10	Decreased function
+CYP2D6	*36x2+*10x2	Decreased function
+CYP2D6	*37	Uncertain function
+CYP2D6	*38	No function
+CYP2D6	*39	Normal function
+CYP2D6	*3x2	No function
+CYP2D6	*4	No function
+CYP2D6	*40	No function
+CYP2D6	*41	Decreased function
+CYP2D6	*41x2	Decreased function
+CYP2D6	*41x3	Decreased function
+CYP2D6	*42	No function
+CYP2D6	*43	Uncertain function
+CYP2D6	*43x2	Uncertain function
+CYP2D6	*44	No function
+CYP2D6	*45	Normal function
+CYP2D6	*45x2	Increased function
+CYP2D6	*46	Normal function
+CYP2D6	*47	No function
+CYP2D6	*48	Normal function
+CYP2D6	*49	Decreased function
+CYP2D6	*4x2	No function
+CYP2D6	*4x≥3	No function
+CYP2D6	*5	No function
+CYP2D6	*50	Decreased function
+CYP2D6	*51	No function
+CYP2D6	*52	Decreased function
+CYP2D6	*53	Normal function
+CYP2D6	*54	Decreased function
+CYP2D6	*55	Decreased function
+CYP2D6	*56	No function
+CYP2D6	*58	Unknown function
+CYP2D6	*59	Decreased function
+CYP2D6	*6	No function
+CYP2D6	*60	No function
+CYP2D6	*61	Uncertain function
+CYP2D6	*62	No function
+CYP2D6	*63	Uncertain function
+CYP2D6	*64	Uncertain function
+CYP2D6	*65	Uncertain function
+CYP2D6	*68	No function
+CYP2D6	*68+*2	Normal function
+CYP2D6	*68+*4	No function
+CYP2D6	*69	No function
+CYP2D6	*6x2	No function
+CYP2D6	*7	No function
+CYP2D6	*70	Uncertain function
+CYP2D6	*71	Uncertain function
+CYP2D6	*72	Uncertain function
+CYP2D6	*73	Unknown function
+CYP2D6	*74	Unknown function
+CYP2D6	*75	Uncertain function
+CYP2D6	*8	No function
+CYP2D6	*81	No function
+CYP2D6	*82	Unknown function
+CYP2D6	*83	Uncertain function
+CYP2D6	*84	Uncertain function
+CYP2D6	*85	Unknown function
+CYP2D6	*86	Unknown function
+CYP2D6	*87	Uncertain function
+CYP2D6	*88	Uncertain function
+CYP2D6	*89	Uncertain function
+CYP2D6	*9	Decreased function
+CYP2D6	*90	Uncertain function
+CYP2D6	*91	Decreased function
+CYP2D6	*92	No function
+CYP2D6	*93	Uncertain function
+CYP2D6	*94	Uncertain function
+CYP2D6	*95	Uncertain function
+CYP2D6	*96	No function
+CYP2D6	*97	Uncertain function
+CYP2D6	*98	Uncertain function
+CYP2D6	*99	No function
+CYP2D6	*9x2	Decreased function
+DPYD	Reference	Normal function
+DPYD	c.1003G>T (*11)	Normal function
+DPYD	c.1024G>A	No function
+DPYD	c.1057C>T	No function
+DPYD	c.1108A>G	Normal function
+DPYD	c.1129-5923C>G	Decreased function
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	Decreased function
+DPYD	c.1156G>T (*12)	No function
+DPYD	c.1180C>T	Normal function
+DPYD	c.1181G>T	Normal function
+DPYD	c.1218G>A	Normal function
+DPYD	c.1260T>A	Normal function
+DPYD	c.1278G>T	Normal function
+DPYD	c.1294G>A	Normal function
+DPYD	c.1314T>G	Decreased function
+DPYD	c.1349C>T	Normal function
+DPYD	c.1358C>G	Normal function
+DPYD	c.1371C>T	Normal function
+DPYD	c.1403C>A	Normal function
+DPYD	c.1475C>T	No function
+DPYD	c.1484A>G	No function
+DPYD	c.1519G>A	Normal function
+DPYD	c.1543G>A	Normal function
+DPYD	c.1577C>G	Normal function
+DPYD	c.1601G>A (*4)	Normal function
+DPYD	c.1615G>A	Normal function
+DPYD	c.1627A>G (*5)	Normal function
+DPYD	c.1679T>G (*13)	No function
+DPYD	c.1682G>T	Normal function
+DPYD	c.1774C>T	No function
+DPYD	c.1775G>A	No function
+DPYD	c.1777G>A	No function
+DPYD	c.1796T>C	Normal function
+DPYD	c.1896T>C	Normal function
+DPYD	c.1898delC (*3)	No function
+DPYD	c.1905+1G>A (*2A)	No function
+DPYD	c.1905C>G	Normal function
+DPYD	c.1906A>C	Normal function
+DPYD	c.1990G>T	Normal function
+DPYD	c.2021G>A	No function
+DPYD	c.2161G>A	Normal function
+DPYD	c.2186C>T	Normal function
+DPYD	c.2194G>A (*6)	Normal function
+DPYD	c.2195T>G	Normal function
+DPYD	c.2279C>T	Decreased function
+DPYD	c.2303C>A	Normal function
+DPYD	c.2336C>A	Normal function
+DPYD	c.2482G>A	Normal function
+DPYD	c.2582A>G	Normal function
+DPYD	c.2623A>C	Normal function
+DPYD	c.2639G>T	No function
+DPYD	c.2656C>T	Normal function
+DPYD	c.2657G>A (*9B)	Normal function
+DPYD	c.2846A>T	Decreased function
+DPYD	c.2872A>G	No function
+DPYD	c.2915A>G	Normal function
+DPYD	c.2921A>T	Normal function
+DPYD	c.2933A>G	No function
+DPYD	c.295_298delTCAT (*7)	No function
+DPYD	c.2977C>T	Normal function
+DPYD	c.2978T>G	Normal function
+DPYD	c.2983G>T (*10)	No function
+DPYD	c.3049G>A	Normal function
+DPYD	c.3061G>C	Normal function
+DPYD	c.3067C>A	Normal function
+DPYD	c.313G>A	Normal function
+DPYD	c.343A>G	Normal function
+DPYD	c.451A>G	Normal function
+DPYD	c.46C>G	Normal function
+DPYD	c.496A>G	Normal function
+DPYD	c.498G>A	Normal function
+DPYD	c.525G>A	Normal function
+DPYD	c.557A>G	Decreased function
+DPYD	c.601A>C	No function
+DPYD	c.61C>T	No function
+DPYD	c.62G>A	Normal function
+DPYD	c.632A>G	No function
+DPYD	c.703C>T (*8)	No function
+DPYD	c.775A>G	Normal function
+DPYD	c.85T>C (*9A)	Normal function
+DPYD	c.868A>G	Decreased function
+DPYD	c.929T>C	Normal function
+DPYD	c.934C>T	Normal function
+DPYD	c.967G>A	Normal function
+SLCO1B1	*1	Normal function
+SLCO1B1	*10	Uncertain function
+SLCO1B1	*11	Uncertain function
+SLCO1B1	*14	Increased function
+SLCO1B1	*15	No function
+SLCO1B1	*16	Uncertain function
+SLCO1B1	*19	Uncertain function
+SLCO1B1	*2	Uncertain function
+SLCO1B1	*20	Increased function
+SLCO1B1	*23	No function
+SLCO1B1	*24	Uncertain function
+SLCO1B1	*25	Uncertain function
+SLCO1B1	*26	Uncertain function
+SLCO1B1	*27	Uncertain function
+SLCO1B1	*28	Uncertain function
+SLCO1B1	*29	Uncertain function
+SLCO1B1	*30	Uncertain function
+SLCO1B1	*31	No function
+SLCO1B1	*32	Uncertain function
+SLCO1B1	*33	Uncertain function
+SLCO1B1	*34	Uncertain function
+SLCO1B1	*36	Uncertain function
+SLCO1B1	*37	Normal function
+SLCO1B1	*39	No function
+SLCO1B1	*4	Uncertain function
+SLCO1B1	*40	Uncertain function
+SLCO1B1	*41	No function
+SLCO1B1	*42	Uncertain function
+SLCO1B1	*43	Unknown function
+SLCO1B1	*44	Unknown function
+SLCO1B1	*45	No function
+SLCO1B1	*47	No function
+SLCO1B1	*48	No function
+SLCO1B1	*49	No function
+SLCO1B1	*5	No function
+SLCO1B1	*50	
+SLCO1B1	*51	
+SLCO1B1	*52	
+SLCO1B1	*53	
+SLCO1B1	*54	
+SLCO1B1	*55	
+SLCO1B1	*56	
+SLCO1B1	*57	
+SLCO1B1	*58	
+SLCO1B1	*6	Uncertain function
+SLCO1B1	*8	Uncertain function
+SLCO1B1	*9	No function
+TPMT	*1	Normal function
+TPMT	*10	No function
+TPMT	*11	No function
+TPMT	*12	Uncertain function
+TPMT	*13	No function
+TPMT	*14	No function
+TPMT	*15	No function
+TPMT	*16	No function
+TPMT	*17	No function
+TPMT	*18	No function
+TPMT	*19	Uncertain function
+TPMT	*2	No function
+TPMT	*20	No function
+TPMT	*21	No function
+TPMT	*22	No function
+TPMT	*23	No function
+TPMT	*24	Uncertain function
+TPMT	*25	No function
+TPMT	*26	No function
+TPMT	*27	No function
+TPMT	*28	No function
+TPMT	*29	No function
+TPMT	*30	Uncertain function
+TPMT	*31	No function
+TPMT	*32	Uncertain function
+TPMT	*33	No function
+TPMT	*34	No function
+TPMT	*35	Unknown function
+TPMT	*36	Unknown function
+TPMT	*37	No function
+TPMT	*38	No function
+TPMT	*39	No function
+TPMT	*3A	No function
+TPMT	*3B	No function
+TPMT	*3C	No function
+TPMT	*4	No function
+TPMT	*40	Uncertain function
+TPMT	*41	No function
+TPMT	*42	No function
+TPMT	*43	No function
+TPMT	*44	No function
+TPMT	*45	No function
+TPMT	*46	No function
+TPMT	*47	No function
+TPMT	*5	No function
+TPMT	*6	No function
+TPMT	*7	No function
+TPMT	*8	Decreased function
+TPMT	*9	Uncertain function

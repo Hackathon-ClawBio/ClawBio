@@ -1,0 +1,1667 @@
+{
+  "schema_version": 1,
+  "panel": {
+    "source": "skills/pharmgx-reporter/pharmgx_reporter.py",
+    "rsids_total": 33,
+    "genes": {
+      "CYP1A2": 2,
+      "CYP2B6": 2,
+      "CYP2C19": 4,
+      "CYP2C9": 2,
+      "CYP2D6": 5,
+      "CYP3A5": 3,
+      "DPYD": 4,
+      "MTHFR": 2,
+      "NUDT15": 2,
+      "SLCO1B1": 1,
+      "TPMT": 3,
+      "UGT1A1": 2,
+      "VKORC1": 1
+    },
+    "genes_without_coverage": [
+      "CYP1A2",
+      "CYP2B6",
+      "CYP3A5",
+      "MTHFR",
+      "NUDT15",
+      "UGT1A1",
+      "VKORC1"
+    ]
+  },
+  "thresholds": {
+    "overconfident_at": 0.02,
+    "limited_at": 0.005
+  },
+  "population_groups": [
+    "African American/Afro-Caribbean",
+    "American",
+    "Central/South Asian",
+    "East Asian",
+    "European",
+    "Latino",
+    "Near Eastern",
+    "Oceanian",
+    "Sub-Saharan African"
+  ],
+  "genes": {
+    "CYP2C19": {
+      "panel_rsids": 4,
+      "cpic_alleles": 49,
+      "function_altering_alleles": 18,
+      "groups_total": 9,
+      "groups_by_verdict": {
+        "OVERCONFIDENT": 2,
+        "LIMITED": 0,
+        "SUPPORTED": 7
+      },
+      "covered_min": 0.7298,
+      "covered_max": 1.0,
+      "carrier_risk_min": 0.0,
+      "carrier_risk_max": 0.1146,
+      "worst_verdict": "OVERCONFIDENT",
+      "by_group": [
+        {
+          "population_group": "African American/Afro-Caribbean",
+          "covered_min": 0.8418,
+          "covered_max": 0.8418,
+          "carrier_risk_unseen": 0.0681,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "American",
+          "covered_min": 1.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Central/South Asian",
+          "covered_min": 1.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "East Asian",
+          "covered_min": 0.987,
+          "covered_max": 0.987,
+          "carrier_risk_unseen": 0.0094,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "European",
+          "covered_min": 0.972,
+          "covered_max": 0.972,
+          "carrier_risk_unseen": 0.0087,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Latino",
+          "covered_min": 0.9692,
+          "covered_max": 0.9692,
+          "carrier_risk_unseen": 0.0067,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Near Eastern",
+          "covered_min": 1.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Oceanian",
+          "covered_min": 1.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Sub-Saharan African",
+          "covered_min": 0.7298,
+          "covered_max": 0.7298,
+          "carrier_risk_unseen": 0.1146,
+          "verdict": "OVERCONFIDENT"
+        }
+      ],
+      "top_unseen": [
+        {
+          "allele": "*35",
+          "function": "no function",
+          "max_frequency": 0.032099508,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs12769205"
+          ]
+        },
+        {
+          "allele": "*9",
+          "function": "decreased function",
+          "max_frequency": 0.026961539,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs17884712"
+          ]
+        },
+        {
+          "allele": "*8",
+          "function": "no function",
+          "max_frequency": 0.0033593778,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs41291556"
+          ]
+        },
+        {
+          "allele": "*10",
+          "function": "decreased function",
+          "max_frequency": 0.0032672414,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs6413438"
+          ]
+        },
+        {
+          "allele": "*5",
+          "function": "no function",
+          "max_frequency": 0.0032252397,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs56337013"
+          ]
+        },
+        {
+          "allele": "*6",
+          "function": "no function",
+          "max_frequency": 0.0005600443,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs72552267"
+          ]
+        },
+        {
+          "allele": "*19",
+          "function": "decreased function",
+          "max_frequency": 0.00019673406,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs1564657013"
+          ]
+        },
+        {
+          "allele": "*24",
+          "function": "no function",
+          "max_frequency": 0.00018712576,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs118203757"
+          ]
+        },
+        {
+          "allele": "*25",
+          "function": "decreased function",
+          "max_frequency": 0.00018712576,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs118203759"
+          ]
+        },
+        {
+          "allele": "*7",
+          "function": "no function",
+          "max_frequency": 0.00011376564,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs72558186"
+          ]
+        }
+      ],
+      "groups_unmeasured": []
+    },
+    "CYP2C9": {
+      "panel_rsids": 2,
+      "cpic_alleles": 94,
+      "function_altering_alleles": 34,
+      "groups_total": 9,
+      "groups_by_verdict": {
+        "OVERCONFIDENT": 5,
+        "LIMITED": 1,
+        "SUPPORTED": 3
+      },
+      "covered_min": 0.1675,
+      "covered_max": 1.0,
+      "carrier_risk_min": 0.0,
+      "carrier_risk_max": 0.2268,
+      "worst_verdict": "OVERCONFIDENT",
+      "by_group": [
+        {
+          "population_group": "African American/Afro-Caribbean",
+          "covered_min": 0.2787,
+          "covered_max": 0.2787,
+          "carrier_risk_unseen": 0.1774,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "American",
+          "covered_min": 0.72,
+          "covered_max": 0.72,
+          "carrier_risk_unseen": 0.0487,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Central/South Asian",
+          "covered_min": 0.9897,
+          "covered_max": 0.9897,
+          "carrier_risk_unseen": 0.0046,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "East Asian",
+          "covered_min": 0.4826,
+          "covered_max": 0.4826,
+          "carrier_risk_unseen": 0.0834,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "European",
+          "covered_min": 0.9802,
+          "covered_max": 0.9802,
+          "carrier_risk_unseen": 0.0082,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Latino",
+          "covered_min": 0.848,
+          "covered_max": 0.848,
+          "carrier_risk_unseen": 0.0413,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Near Eastern",
+          "covered_min": 0.973,
+          "covered_max": 0.973,
+          "carrier_risk_unseen": 0.0117,
+          "verdict": "LIMITED"
+        },
+        {
+          "population_group": "Oceanian",
+          "covered_min": 1.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Sub-Saharan African",
+          "covered_min": 0.1675,
+          "covered_max": 0.1675,
+          "carrier_risk_unseen": 0.2268,
+          "verdict": "OVERCONFIDENT"
+        }
+      ],
+      "top_unseen": [
+        {
+          "allele": "*8",
+          "function": "decreased function",
+          "max_frequency": 0.075846866,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs7900194"
+          ]
+        },
+        {
+          "allele": "*11",
+          "function": "decreased function",
+          "max_frequency": 0.025685642,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs28371685"
+          ]
+        },
+        {
+          "allele": "*5",
+          "function": "decreased function",
+          "max_frequency": 0.011626912,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs28371686"
+          ]
+        },
+        {
+          "allele": "*55",
+          "function": "decreased function",
+          "max_frequency": 0.0104,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs1250577724"
+          ]
+        },
+        {
+          "allele": "*42",
+          "function": "no function",
+          "max_frequency": 0.01,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs12414460"
+          ]
+        },
+        {
+          "allele": "*6",
+          "function": "no function",
+          "max_frequency": 0.008801762,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*13",
+          "function": "no function",
+          "max_frequency": 0.0033167014,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs72558187"
+          ]
+        },
+        {
+          "allele": "*29",
+          "function": "decreased function",
+          "max_frequency": 0.0022081658,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs182132442"
+          ]
+        },
+        {
+          "allele": "*25",
+          "function": "no function",
+          "max_frequency": 0.002,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*26",
+          "function": "decreased function",
+          "max_frequency": 0.002,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs200965026"
+          ]
+        }
+      ],
+      "groups_unmeasured": []
+    },
+    "CYP2D6": {
+      "panel_rsids": 5,
+      "cpic_alleles": 208,
+      "function_altering_alleles": 67,
+      "groups_total": 9,
+      "groups_by_verdict": {
+        "OVERCONFIDENT": 9,
+        "LIMITED": 0,
+        "SUPPORTED": 0
+      },
+      "covered_min": 0.011,
+      "covered_max": 0.8935,
+      "carrier_risk_min": 0.0663,
+      "carrier_risk_max": 0.1841,
+      "worst_verdict": "OVERCONFIDENT",
+      "by_group": [
+        {
+          "population_group": "African American/Afro-Caribbean",
+          "covered_min": 0.098,
+          "covered_max": 0.803,
+          "carrier_risk_unseen": 0.1841,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "American",
+          "covered_min": 0.5125,
+          "covered_max": 0.8306,
+          "carrier_risk_unseen": 0.0663,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Central/South Asian",
+          "covered_min": 0.2525,
+          "covered_max": 0.8439,
+          "carrier_risk_unseen": 0.1076,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "East Asian",
+          "covered_min": 0.011,
+          "covered_max": 0.877,
+          "carrier_risk_unseen": 0.1349,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "European",
+          "covered_min": 0.4588,
+          "covered_max": 0.7657,
+          "carrier_risk_unseen": 0.1799,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Latino",
+          "covered_min": 0.3892,
+          "covered_max": 0.7938,
+          "carrier_risk_unseen": 0.1236,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Near Eastern",
+          "covered_min": 0.2725,
+          "covered_max": 0.8935,
+          "carrier_risk_unseen": 0.0871,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Oceanian",
+          "covered_min": 0.1215,
+          "covered_max": 0.74,
+          "carrier_risk_unseen": 0.0747,
+          "verdict": "OVERCONFIDENT"
+        },
+        {
+          "population_group": "Sub-Saharan African",
+          "covered_min": 0.0531,
+          "covered_max": 0.8344,
+          "carrier_risk_unseen": 0.171,
+          "verdict": "OVERCONFIDENT"
+        }
+      ],
+      "top_unseen": [
+        {
+          "allele": "*5",
+          "function": "no function",
+          "max_frequency": 0.06219285,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*9",
+          "function": "decreased function",
+          "max_frequency": 0.02754178,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*4x2",
+          "function": "no function",
+          "max_frequency": 0.026700884,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*3",
+          "function": "no function",
+          "max_frequency": 0.015922716,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*6",
+          "function": "no function",
+          "max_frequency": 0.011197059,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*7",
+          "function": "no function",
+          "max_frequency": 0.0073079397,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs5030867"
+          ]
+        },
+        {
+          "allele": "*10x2",
+          "function": "decreased function",
+          "max_frequency": 0.005851049,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*41x2",
+          "function": "decreased function",
+          "max_frequency": 0.004381261,
+          "worst_group": "Near Eastern",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*36x2",
+          "function": "no function",
+          "max_frequency": 0.004052432,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*21",
+          "function": "no function",
+          "max_frequency": 0.0035356972,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        }
+      ],
+      "groups_unmeasured": []
+    },
+    "DPYD": {
+      "panel_rsids": 4,
+      "cpic_alleles": 84,
+      "function_altering_alleles": 27,
+      "groups_total": 6,
+      "groups_by_verdict": {
+        "OVERCONFIDENT": 1,
+        "LIMITED": 2,
+        "SUPPORTED": 3
+      },
+      "covered_min": 0.0,
+      "covered_max": 0.9875,
+      "carrier_risk_min": 0.0009,
+      "carrier_risk_max": 0.0551,
+      "worst_verdict": "OVERCONFIDENT",
+      "by_group": [
+        {
+          "population_group": "African American/Afro-Caribbean",
+          "covered_min": 0.251,
+          "covered_max": 0.3765,
+          "carrier_risk_unseen": 0.0306,
+          "verdict": "LIMITED"
+        },
+        {
+          "population_group": "Central/South Asian",
+          "covered_min": 0.1759,
+          "covered_max": 0.7807,
+          "carrier_risk_unseen": 0.0142,
+          "verdict": "LIMITED"
+        },
+        {
+          "population_group": "East Asian",
+          "covered_min": 0.0,
+          "covered_max": 0.0,
+          "carrier_risk_unseen": 0.0045,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "European",
+          "covered_min": 0.3355,
+          "covered_max": 0.9875,
+          "carrier_risk_unseen": 0.0009,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Latino",
+          "covered_min": 0.2749,
+          "covered_max": 0.842,
+          "carrier_risk_unseen": 0.0033,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Sub-Saharan African",
+          "covered_min": 0.0,
+          "covered_max": 0.0,
+          "carrier_risk_unseen": 0.0551,
+          "verdict": "OVERCONFIDENT"
+        }
+      ],
+      "top_unseen": [
+        {
+          "allele": "c.557A>G",
+          "function": "decreased function",
+          "max_frequency": 0.025914682,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs115232898"
+          ]
+        },
+        {
+          "allele": "c.2279C>T",
+          "function": "decreased function",
+          "max_frequency": 0.0060296794,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs112766203"
+          ]
+        },
+        {
+          "allele": "c.1024G>A",
+          "function": "no function",
+          "max_frequency": 0.0031082802,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs183385770"
+          ]
+        },
+        {
+          "allele": "c.868A>G",
+          "function": "decreased function",
+          "max_frequency": 0.002017857,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs146356975"
+          ]
+        },
+        {
+          "allele": "c.1774C>T",
+          "function": "no function",
+          "max_frequency": 0.0015735973,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs59086055"
+          ]
+        },
+        {
+          "allele": "c.2639G>T",
+          "function": "no function",
+          "max_frequency": 0.0007,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs55674432"
+          ]
+        },
+        {
+          "allele": "c.1314T>G",
+          "function": "decreased function",
+          "max_frequency": 0.00068351155,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs186169810"
+          ]
+        },
+        {
+          "allele": "c.1475C>T",
+          "function": "no function",
+          "max_frequency": 0.0002,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs72549304"
+          ]
+        },
+        {
+          "allele": "c.703C>T (*8)",
+          "function": "no function",
+          "max_frequency": 0.0002,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs1801266"
+          ]
+        },
+        {
+          "allele": "c.295_298delTCAT (*7)",
+          "function": "no function",
+          "max_frequency": 0.00018195312,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        }
+      ],
+      "groups_unmeasured": [
+        "American",
+        "Near Eastern",
+        "Oceanian"
+      ]
+    },
+    "SLCO1B1": {
+      "panel_rsids": 1,
+      "cpic_alleles": 47,
+      "function_altering_alleles": 11,
+      "groups_total": 8,
+      "groups_by_verdict": {
+        "OVERCONFIDENT": 0,
+        "LIMITED": 0,
+        "SUPPORTED": 8
+      },
+      "covered_min": 0.0,
+      "covered_max": 1.0,
+      "carrier_risk_min": 0.0,
+      "carrier_risk_max": 0.0004,
+      "worst_verdict": "SUPPORTED",
+      "by_group": [
+        {
+          "population_group": "African American/Afro-Caribbean",
+          "covered_min": 0.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "American",
+          "covered_min": 0.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Central/South Asian",
+          "covered_min": 0.0641,
+          "covered_max": 0.9986,
+          "carrier_risk_unseen": 0.0002,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "East Asian",
+          "covered_min": 0.008,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "European",
+          "covered_min": 0.1195,
+          "covered_max": 0.9988,
+          "carrier_risk_unseen": 0.0004,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Near Eastern",
+          "covered_min": 0.25,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Oceanian",
+          "covered_min": null,
+          "covered_max": null,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Sub-Saharan African",
+          "covered_min": 0.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "top_unseen": [
+        {
+          "allele": "*23",
+          "function": "no function",
+          "max_frequency": 0.0001,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs373327528"
+          ]
+        },
+        {
+          "allele": "*41",
+          "function": "no function",
+          "max_frequency": 0.0001,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs77271279"
+          ]
+        },
+        {
+          "allele": "*31",
+          "function": "no function",
+          "max_frequency": 0.0,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs2306283",
+            "rs59502379"
+          ]
+        },
+        {
+          "allele": "*39",
+          "function": "no function",
+          "max_frequency": 0.0,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs183501729",
+            "rs2306283"
+          ]
+        },
+        {
+          "allele": "*45",
+          "function": "no function",
+          "max_frequency": 0.0,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs71581941"
+          ]
+        },
+        {
+          "allele": "*48",
+          "function": "no function",
+          "max_frequency": 0.0,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*49",
+          "function": "no function",
+          "max_frequency": 0.0,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*9",
+          "function": "no function",
+          "max_frequency": 0.0,
+          "worst_group": "African American/Afro-Caribbean",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "American",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Near Eastern",
+            "Oceanian",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs59502379"
+          ]
+        }
+      ],
+      "groups_unmeasured": [
+        "Latino"
+      ]
+    },
+    "TPMT": {
+      "panel_rsids": 3,
+      "cpic_alleles": 49,
+      "function_altering_alleles": 36,
+      "groups_total": 7,
+      "groups_by_verdict": {
+        "OVERCONFIDENT": 1,
+        "LIMITED": 1,
+        "SUPPORTED": 5
+      },
+      "covered_min": 0.6943,
+      "covered_max": 1.0,
+      "carrier_risk_min": 0.0,
+      "carrier_risk_max": 0.0474,
+      "worst_verdict": "OVERCONFIDENT",
+      "by_group": [
+        {
+          "population_group": "African American/Afro-Caribbean",
+          "covered_min": 0.852,
+          "covered_max": 0.852,
+          "carrier_risk_unseen": 0.0129,
+          "verdict": "LIMITED"
+        },
+        {
+          "population_group": "Central/South Asian",
+          "covered_min": 0.9339,
+          "covered_max": 0.9339,
+          "carrier_risk_unseen": 0.0025,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "East Asian",
+          "covered_min": 0.8247,
+          "covered_max": 0.8247,
+          "carrier_risk_unseen": 0.0071,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "European",
+          "covered_min": 0.9514,
+          "covered_max": 0.9514,
+          "carrier_risk_unseen": 0.0045,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Latino",
+          "covered_min": 0.9735,
+          "covered_max": 0.9735,
+          "carrier_risk_unseen": 0.0029,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Near Eastern",
+          "covered_min": 1.0,
+          "covered_max": 1.0,
+          "carrier_risk_unseen": 0.0,
+          "verdict": "SUPPORTED"
+        },
+        {
+          "population_group": "Sub-Saharan African",
+          "covered_min": 0.6943,
+          "covered_max": 0.6943,
+          "carrier_risk_unseen": 0.0474,
+          "verdict": "OVERCONFIDENT"
+        }
+      ],
+      "top_unseen": [
+        {
+          "allele": "*8",
+          "function": "decreased function",
+          "max_frequency": 0.024,
+          "worst_group": "Sub-Saharan African",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs56161402"
+          ]
+        },
+        {
+          "allele": "*6",
+          "function": "no function",
+          "max_frequency": 0.0022042317,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs75543815"
+          ]
+        },
+        {
+          "allele": "*16",
+          "function": "no function",
+          "max_frequency": 0.0010142878,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs144041067"
+          ]
+        },
+        {
+          "allele": "*34",
+          "function": "no function",
+          "max_frequency": 0.0005848,
+          "worst_group": "Central/South Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs111901354"
+          ]
+        },
+        {
+          "allele": "*38",
+          "function": "no function",
+          "max_frequency": 0.0004059,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs772832951"
+          ]
+        },
+        {
+          "allele": "*17",
+          "function": "no function",
+          "max_frequency": 0.0004,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "different_assay",
+          "missing_rsids": []
+        },
+        {
+          "allele": "*26",
+          "function": "no function",
+          "max_frequency": 0.0003479,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs72556347"
+          ]
+        },
+        {
+          "allele": "*29",
+          "function": "no function",
+          "max_frequency": 0.0002899,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs267607275"
+          ]
+        },
+        {
+          "allele": "*11",
+          "function": "no function",
+          "max_frequency": 0.00024325753,
+          "worst_group": "European",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs72552738"
+          ]
+        },
+        {
+          "allele": "*39",
+          "function": "no function",
+          "max_frequency": 0.000106,
+          "worst_group": "East Asian",
+          "groups": [
+            "African American/Afro-Caribbean",
+            "Central/South Asian",
+            "East Asian",
+            "European",
+            "Latino",
+            "Near Eastern",
+            "Sub-Saharan African"
+          ],
+          "remedy": "add_probe",
+          "missing_rsids": [
+            "rs281874771"
+          ]
+        }
+      ],
+      "groups_unmeasured": [
+        "American",
+        "Oceanian"
+      ]
+    }
+  },
+  "provenance": {
+    "cpic_tables": {
+      "source": "CPIC API (Clinical Pharmacogenetics Implementation Consortium)",
+      "api_base": "https://api.cpicpgx.org/v1",
+      "retrieved_at": "2026-12-05T09:34:33.999185+00:00",
+      "sha256": {
+        "alleles.tsv": "3f46cd2a598ab5794c622f3f3d6d504b2b7b5e7d1dfff99b1440f1cb477bbf7a",
+        "frequencies.tsv": "f9ef89f9b0b7c8a3a0aad791e4a8312509d8dad97f058c468ef673ba2930d572"
+      }
+    },
+    "allele_variants": {
+      "source": "CPIC API allele_definition joined to sequence_location",
+      "api_base": "https://api.cpicpgx.org/v1",
+      "retrieved_at": "2026-12-05T10:53:18.639673+00:00"
+    }
+  }
+}

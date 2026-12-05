@@ -1,0 +1,3647 @@
+genesymbol	name	population_group	freq_weighted_avg	subjectcount
+CYP2C19	*1	African American/Afro-Caribbean	0.54676163	4397
+CYP2C19	*1	American	0.7921841	1136
+CYP2C19	*1	Central/South Asian	0.543626	9892
+CYP2C19	*1	East Asian	0.59554905	33295
+CYP2C19	*1	European	0.62514144	285491
+CYP2C19	*1	Latino	0.7165527	5699
+CYP2C19	*1	Near Eastern	0.67225105	5703
+CYP2C19	*1	Oceanian	0.18709892	6954
+CYP2C19	*1	Sub-Saharan African	0.55150676	5356
+CYP2C19	*10	African American/Afro-Caribbean	0.0032672414	4397
+CYP2C19	*10	American		1136
+CYP2C19	*10	Central/South Asian		9892
+CYP2C19	*10	East Asian	0.00010471204	33295
+CYP2C19	*10	European	0.0	285491
+CYP2C19	*10	Latino	0.0012398496	5699
+CYP2C19	*10	Near Eastern	0.0	5703
+CYP2C19	*10	Oceanian		6954
+CYP2C19	*10	Sub-Saharan African	0.0	5356
+CYP2C19	*11	African American/Afro-Caribbean		4397
+CYP2C19	*11	American		1136
+CYP2C19	*11	Central/South Asian		9892
+CYP2C19	*11	East Asian	0.0	33295
+CYP2C19	*11	European		285491
+CYP2C19	*11	Latino		5699
+CYP2C19	*11	Near Eastern	0.0	5703
+CYP2C19	*11	Oceanian		6954
+CYP2C19	*11	Sub-Saharan African		5356
+CYP2C19	*12	African American/Afro-Caribbean	0.0011203007	4397
+CYP2C19	*12	American		1136
+CYP2C19	*12	Central/South Asian		9892
+CYP2C19	*12	East Asian	0.000108813925	33295
+CYP2C19	*12	European	0.0	285491
+CYP2C19	*12	Latino	0.0	5699
+CYP2C19	*12	Near Eastern		5703
+CYP2C19	*12	Oceanian		6954
+CYP2C19	*12	Sub-Saharan African	0.0	5356
+CYP2C19	*13	African American/Afro-Caribbean	0.012	4397
+CYP2C19	*13	American		1136
+CYP2C19	*13	Central/South Asian		9892
+CYP2C19	*13	East Asian	0.00011504832	33295
+CYP2C19	*13	European	0.0022364424	285491
+CYP2C19	*13	Latino	0.004	5699
+CYP2C19	*13	Near Eastern		5703
+CYP2C19	*13	Oceanian		6954
+CYP2C19	*13	Sub-Saharan African	0.0	5356
+CYP2C19	*14	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*14	American	0.0	1136
+CYP2C19	*14	Central/South Asian		9892
+CYP2C19	*14	East Asian	0.0001145213	33295
+CYP2C19	*14	European	0.0	285491
+CYP2C19	*14	Latino	0.0	5699
+CYP2C19	*14	Near Eastern		5703
+CYP2C19	*14	Oceanian		6954
+CYP2C19	*14	Sub-Saharan African	0.0	5356
+CYP2C19	*15	African American/Afro-Caribbean	0.014	4397
+CYP2C19	*15	American		1136
+CYP2C19	*15	Central/South Asian		9892
+CYP2C19	*15	East Asian	0.0013589837	33295
+CYP2C19	*15	European	0.002	285491
+CYP2C19	*15	Latino	0.004	5699
+CYP2C19	*15	Near Eastern		5703
+CYP2C19	*15	Oceanian		6954
+CYP2C19	*15	Sub-Saharan African	0.052882355	5356
+CYP2C19	*16	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*16	American		1136
+CYP2C19	*16	Central/South Asian		9892
+CYP2C19	*16	East Asian	0.0	33295
+CYP2C19	*16	European	0.0	285491
+CYP2C19	*16	Latino	0.0	5699
+CYP2C19	*16	Near Eastern		5703
+CYP2C19	*16	Oceanian		6954
+CYP2C19	*16	Sub-Saharan African		5356
+CYP2C19	*17	African American/Afro-Caribbean	0.2072274	4397
+CYP2C19	*17	American	0.086080186	1136
+CYP2C19	*17	Central/South Asian	0.17077276	9892
+CYP2C19	*17	East Asian	0.020541333	33295
+CYP2C19	*17	European	0.2154386	285491
+CYP2C19	*17	Latino	0.16655846	5699
+CYP2C19	*17	Near Eastern	0.1914227	5703
+CYP2C19	*17	Oceanian	0.057	6954
+CYP2C19	*17	Sub-Saharan African	0.17333587	5356
+CYP2C19	*18	African American/Afro-Caribbean		4397
+CYP2C19	*18	American		1136
+CYP2C19	*18	Central/South Asian		9892
+CYP2C19	*18	East Asian	0.019867808	33295
+CYP2C19	*18	European		285491
+CYP2C19	*18	Latino		5699
+CYP2C19	*18	Near Eastern		5703
+CYP2C19	*18	Oceanian		6954
+CYP2C19	*18	Sub-Saharan African		5356
+CYP2C19	*19	African American/Afro-Caribbean		4397
+CYP2C19	*19	American		1136
+CYP2C19	*19	Central/South Asian		9892
+CYP2C19	*19	East Asian	0.00019673406	33295
+CYP2C19	*19	European		285491
+CYP2C19	*19	Latino		5699
+CYP2C19	*19	Near Eastern		5703
+CYP2C19	*19	Oceanian		6954
+CYP2C19	*19	Sub-Saharan African		5356
+CYP2C19	*2	African American/Afro-Caribbean	0.18149492	4397
+CYP2C19	*2	American	0.121365316	1136
+CYP2C19	*2	Central/South Asian	0.269916	9892
+CYP2C19	*2	East Asian	0.28352264	33295
+CYP2C19	*2	European	0.14685704	285491
+CYP2C19	*2	Latino	0.104187496	5699
+CYP2C19	*2	Near Eastern	0.11984708	5703
+CYP2C19	*2	Oceanian	0.6095202	6954
+CYP2C19	*2	Sub-Saharan African	0.15684253	5356
+CYP2C19	*22	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*22	American		1136
+CYP2C19	*22	Central/South Asian		9892
+CYP2C19	*22	East Asian	0.0	33295
+CYP2C19	*22	European	0.0	285491
+CYP2C19	*22	Latino	0.0	5699
+CYP2C19	*22	Near Eastern		5703
+CYP2C19	*22	Oceanian		6954
+CYP2C19	*22	Sub-Saharan African		5356
+CYP2C19	*23	African American/Afro-Caribbean		4397
+CYP2C19	*23	American		1136
+CYP2C19	*23	Central/South Asian		9892
+CYP2C19	*23	East Asian	0.00056672905	33295
+CYP2C19	*23	European		285491
+CYP2C19	*23	Latino		5699
+CYP2C19	*23	Near Eastern		5703
+CYP2C19	*23	Oceanian		6954
+CYP2C19	*23	Sub-Saharan African		5356
+CYP2C19	*24	African American/Afro-Caribbean		4397
+CYP2C19	*24	American		1136
+CYP2C19	*24	Central/South Asian		9892
+CYP2C19	*24	East Asian	0.00018712576	33295
+CYP2C19	*24	European		285491
+CYP2C19	*24	Latino		5699
+CYP2C19	*24	Near Eastern		5703
+CYP2C19	*24	Oceanian		6954
+CYP2C19	*24	Sub-Saharan African		5356
+CYP2C19	*25	African American/Afro-Caribbean		4397
+CYP2C19	*25	American		1136
+CYP2C19	*25	Central/South Asian		9892
+CYP2C19	*25	East Asian	0.00018712576	33295
+CYP2C19	*25	European		285491
+CYP2C19	*25	Latino		5699
+CYP2C19	*25	Near Eastern		5703
+CYP2C19	*25	Oceanian		6954
+CYP2C19	*25	Sub-Saharan African		5356
+CYP2C19	*26	African American/Afro-Caribbean		4397
+CYP2C19	*26	American		1136
+CYP2C19	*26	Central/South Asian		9892
+CYP2C19	*26	East Asian	0.0	33295
+CYP2C19	*26	European		285491
+CYP2C19	*26	Latino		5699
+CYP2C19	*26	Near Eastern		5703
+CYP2C19	*26	Oceanian		6954
+CYP2C19	*26	Sub-Saharan African		5356
+CYP2C19	*28	African American/Afro-Caribbean		4397
+CYP2C19	*28	American		1136
+CYP2C19	*28	Central/South Asian		9892
+CYP2C19	*28	East Asian	0.0	33295
+CYP2C19	*28	European		285491
+CYP2C19	*28	Latino		5699
+CYP2C19	*28	Near Eastern		5703
+CYP2C19	*28	Oceanian		6954
+CYP2C19	*28	Sub-Saharan African	0.0037037036	5356
+CYP2C19	*29	African American/Afro-Caribbean		4397
+CYP2C19	*29	American		1136
+CYP2C19	*29	Central/South Asian		9892
+CYP2C19	*29	East Asian	0.00017527216	33295
+CYP2C19	*29	European		285491
+CYP2C19	*29	Latino		5699
+CYP2C19	*29	Near Eastern		5703
+CYP2C19	*29	Oceanian		6954
+CYP2C19	*29	Sub-Saharan African		5356
+CYP2C19	*3	African American/Afro-Caribbean	0.0027567567	4397
+CYP2C19	*3	American	0.00035169988	1136
+CYP2C19	*3	Central/South Asian	0.015685236	9892
+CYP2C19	*3	East Asian	0.07247335	33295
+CYP2C19	*3	European	0.0016180738	285491
+CYP2C19	*3	Latino	0.00082841824	5699
+CYP2C19	*3	Near Eastern	0.016479162	5703
+CYP2C19	*3	Oceanian	0.14638089	6954
+CYP2C19	*3	Sub-Saharan African	0.0026677323	5356
+CYP2C19	*30	African American/Afro-Caribbean		4397
+CYP2C19	*30	American		1136
+CYP2C19	*30	Central/South Asian		9892
+CYP2C19	*30	East Asian	0.00019440125	33295
+CYP2C19	*30	European		285491
+CYP2C19	*30	Latino		5699
+CYP2C19	*30	Near Eastern		5703
+CYP2C19	*30	Oceanian		6954
+CYP2C19	*30	Sub-Saharan African		5356
+CYP2C19	*31	African American/Afro-Caribbean		4397
+CYP2C19	*31	American		1136
+CYP2C19	*31	Central/South Asian		9892
+CYP2C19	*31	East Asian	0.00019440125	33295
+CYP2C19	*31	European		285491
+CYP2C19	*31	Latino		5699
+CYP2C19	*31	Near Eastern		5703
+CYP2C19	*31	Oceanian		6954
+CYP2C19	*31	Sub-Saharan African		5356
+CYP2C19	*32	African American/Afro-Caribbean		4397
+CYP2C19	*32	American		1136
+CYP2C19	*32	Central/South Asian		9892
+CYP2C19	*32	East Asian	0.00017527216	33295
+CYP2C19	*32	European		285491
+CYP2C19	*32	Latino		5699
+CYP2C19	*32	Near Eastern		5703
+CYP2C19	*32	Oceanian		6954
+CYP2C19	*32	Sub-Saharan African		5356
+CYP2C19	*33	African American/Afro-Caribbean		4397
+CYP2C19	*33	American		1136
+CYP2C19	*33	Central/South Asian		9892
+CYP2C19	*33	East Asian	0.00017527216	33295
+CYP2C19	*33	European		285491
+CYP2C19	*33	Latino		5699
+CYP2C19	*33	Near Eastern		5703
+CYP2C19	*33	Oceanian		6954
+CYP2C19	*33	Sub-Saharan African		5356
+CYP2C19	*34	African American/Afro-Caribbean		4397
+CYP2C19	*34	American		1136
+CYP2C19	*34	Central/South Asian		9892
+CYP2C19	*34	East Asian	0.0	33295
+CYP2C19	*34	European		285491
+CYP2C19	*34	Latino		5699
+CYP2C19	*34	Near Eastern		5703
+CYP2C19	*34	Oceanian		6954
+CYP2C19	*34	Sub-Saharan African		5356
+CYP2C19	*35	African American/Afro-Caribbean	0.015904458	4397
+CYP2C19	*35	American		1136
+CYP2C19	*35	Central/South Asian		9892
+CYP2C19	*35	East Asian	0.0	33295
+CYP2C19	*35	European	0.0	285491
+CYP2C19	*35	Latino		5699
+CYP2C19	*35	Near Eastern		5703
+CYP2C19	*35	Oceanian		6954
+CYP2C19	*35	Sub-Saharan African	0.032099508	5356
+CYP2C19	*36	African American/Afro-Caribbean		2519
+CYP2C19	*36	American		1136
+CYP2C19	*36	Central/South Asian		7100
+CYP2C19	*36	East Asian		32510
+CYP2C19	*36	European		71782
+CYP2C19	*36	Latino		5699
+CYP2C19	*36	Near Eastern		5703
+CYP2C19	*36	Oceanian		6954
+CYP2C19	*36	Sub-Saharan African		4071
+CYP2C19	*37	African American/Afro-Caribbean		2519
+CYP2C19	*37	American		1136
+CYP2C19	*37	Central/South Asian		7100
+CYP2C19	*37	East Asian		32510
+CYP2C19	*37	European		71782
+CYP2C19	*37	Latino		5699
+CYP2C19	*37	Near Eastern		5703
+CYP2C19	*37	Oceanian		6954
+CYP2C19	*37	Sub-Saharan African		4071
+CYP2C19	*38	African American/Afro-Caribbean		4397
+CYP2C19	*38	American		1136
+CYP2C19	*38	Central/South Asian		9892
+CYP2C19	*38	East Asian		33295
+CYP2C19	*38	European		285491
+CYP2C19	*38	Latino		5699
+CYP2C19	*38	Near Eastern		5703
+CYP2C19	*38	Oceanian		6954
+CYP2C19	*38	Sub-Saharan African		5356
+CYP2C19	*39	African American/Afro-Caribbean		4397
+CYP2C19	*39	American		1136
+CYP2C19	*39	Central/South Asian		9892
+CYP2C19	*39	East Asian		33295
+CYP2C19	*39	European		285491
+CYP2C19	*39	Latino		5699
+CYP2C19	*39	Near Eastern		5703
+CYP2C19	*39	Oceanian		6954
+CYP2C19	*39	Sub-Saharan African		5356
+CYP2C19	*4	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*4	American	1.870861e-05	1136
+CYP2C19	*4	Central/South Asian	0.0	9892
+CYP2C19	*4	East Asian	0.00017735043	33295
+CYP2C19	*4	European	0.002359747	285491
+CYP2C19	*4	Latino	0.0005202914	5699
+CYP2C19	*4	Near Eastern	0.0	5703
+CYP2C19	*4	Oceanian		6954
+CYP2C19	*4	Sub-Saharan African	0.0	5356
+CYP2C19	*5	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*5	American	0.0	1136
+CYP2C19	*5	Central/South Asian	0.0	9892
+CYP2C19	*5	East Asian	0.0032252397	33295
+CYP2C19	*5	European	2.8767667e-05	285491
+CYP2C19	*5	Latino	0.0	5699
+CYP2C19	*5	Near Eastern	0.0	5703
+CYP2C19	*5	Oceanian		6954
+CYP2C19	*5	Sub-Saharan African	0.0	5356
+CYP2C19	*6	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*6	American		1136
+CYP2C19	*6	Central/South Asian	0.0	9892
+CYP2C19	*6	East Asian	0.0005600443	33295
+CYP2C19	*6	European	0.00030023712	285491
+CYP2C19	*6	Latino	0.0	5699
+CYP2C19	*6	Near Eastern	0.0	5703
+CYP2C19	*6	Oceanian		6954
+CYP2C19	*6	Sub-Saharan African	0.0	5356
+CYP2C19	*7	African American/Afro-Caribbean	0.0	4397
+CYP2C19	*7	American		1136
+CYP2C19	*7	Central/South Asian	0.0	9892
+CYP2C19	*7	East Asian	0.00011376564	33295
+CYP2C19	*7	European	0.0	285491
+CYP2C19	*7	Latino	0.0	5699
+CYP2C19	*7	Near Eastern		5703
+CYP2C19	*7	Oceanian		6954
+CYP2C19	*7	Sub-Saharan African	0.0	5356
+CYP2C19	*8	African American/Afro-Caribbean	0.0011203007	4397
+CYP2C19	*8	American	0.0	1136
+CYP2C19	*8	Central/South Asian	0.0	9892
+CYP2C19	*8	East Asian	0.0	33295
+CYP2C19	*8	European	0.0033593778	285491
+CYP2C19	*8	Latino	0.0012738854	5699
+CYP2C19	*8	Near Eastern	0.0	5703
+CYP2C19	*8	Oceanian		6954
+CYP2C19	*8	Sub-Saharan African	0.0	5356
+CYP2C19	*9	African American/Afro-Caribbean	0.014347053	4397
+CYP2C19	*9	American		1136
+CYP2C19	*9	Central/South Asian		9892
+CYP2C19	*9	East Asian	0.00011504832	33295
+CYP2C19	*9	European	0.0006602626	285491
+CYP2C19	*9	Latino	0.0008389262	5699
+CYP2C19	*9	Near Eastern		5703
+CYP2C19	*9	Oceanian		6954
+CYP2C19	*9	Sub-Saharan African	0.026961539	5356
+CYP2C9	*1	African American/Afro-Caribbean	0.8710129	7395
+CYP2C9	*1	American	0.9118648	6791
+CYP2C9	*1	Central/South Asian	0.7721189	95690
+CYP2C9	*1	East Asian	0.91534376	28118
+CYP2C9	*1	European	0.79275	1686362
+CYP2C9	*1	Latino	0.86221933	406460
+CYP2C9	*1	Near Eastern	0.7818267	72975
+CYP2C9	*1	Oceanian	0.95511305	1132
+CYP2C9	*1	Sub-Saharan African	0.7255106	5799
+CYP2C9	*10	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*10	American		6791
+CYP2C9	*10	Central/South Asian		95690
+CYP2C9	*10	East Asian		28118
+CYP2C9	*10	European		1686362
+CYP2C9	*10	Latino		406460
+CYP2C9	*10	Near Eastern		72975
+CYP2C9	*10	Oceanian		1132
+CYP2C9	*10	Sub-Saharan African	0.0	5799
+CYP2C9	*11	African American/Afro-Caribbean	0.013860963	7395
+CYP2C9	*11	American	0.0028040742	6791
+CYP2C9	*11	Central/South Asian	0.0010429447	95690
+CYP2C9	*11	East Asian	0.00029316536	28118
+CYP2C9	*11	European	0.0016443896	1686362
+CYP2C9	*11	Latino	0.002901849	406460
+CYP2C9	*11	Near Eastern	0.0	72975
+CYP2C9	*11	Oceanian		1132
+CYP2C9	*11	Sub-Saharan African	0.025685642	5799
+CYP2C9	*12	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*12	American		6791
+CYP2C9	*12	Central/South Asian	0.0	95690
+CYP2C9	*12	East Asian	0.00041809047	28118
+CYP2C9	*12	European		1686362
+CYP2C9	*12	Latino		406460
+CYP2C9	*12	Near Eastern	0.001	72975
+CYP2C9	*12	Oceanian		1132
+CYP2C9	*12	Sub-Saharan African	0.0	5799
+CYP2C9	*13	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*13	American		6791
+CYP2C9	*13	Central/South Asian		95690
+CYP2C9	*13	East Asian	0.0033167014	28118
+CYP2C9	*13	European		1686362
+CYP2C9	*13	Latino		406460
+CYP2C9	*13	Near Eastern	0.0	72975
+CYP2C9	*13	Oceanian		1132
+CYP2C9	*13	Sub-Saharan African		5799
+CYP2C9	*14	African American/Afro-Caribbean		7395
+CYP2C9	*14	American		6791
+CYP2C9	*14	Central/South Asian		95690
+CYP2C9	*14	East Asian	0.00033588216	28118
+CYP2C9	*14	European		1686362
+CYP2C9	*14	Latino		406460
+CYP2C9	*14	Near Eastern	0.001	72975
+CYP2C9	*14	Oceanian		1132
+CYP2C9	*14	Sub-Saharan African		5799
+CYP2C9	*15	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*15	American		6791
+CYP2C9	*15	Central/South Asian		95690
+CYP2C9	*15	East Asian		28118
+CYP2C9	*15	European		1686362
+CYP2C9	*15	Latino		406460
+CYP2C9	*15	Near Eastern		72975
+CYP2C9	*15	Oceanian		1132
+CYP2C9	*15	Sub-Saharan African		5799
+CYP2C9	*16	African American/Afro-Caribbean		7395
+CYP2C9	*16	American		6791
+CYP2C9	*16	Central/South Asian		95690
+CYP2C9	*16	East Asian	0.001877621	28118
+CYP2C9	*16	European		1686362
+CYP2C9	*16	Latino		406460
+CYP2C9	*16	Near Eastern		72975
+CYP2C9	*16	Oceanian		1132
+CYP2C9	*16	Sub-Saharan African		5799
+CYP2C9	*17	African American/Afro-Caribbean		7395
+CYP2C9	*17	American		6791
+CYP2C9	*17	Central/South Asian		95690
+CYP2C9	*17	East Asian		28118
+CYP2C9	*17	European		1686362
+CYP2C9	*17	Latino		406460
+CYP2C9	*17	Near Eastern		72975
+CYP2C9	*17	Oceanian		1132
+CYP2C9	*17	Sub-Saharan African		5799
+CYP2C9	*18	African American/Afro-Caribbean		7395
+CYP2C9	*18	American		6791
+CYP2C9	*18	Central/South Asian		95690
+CYP2C9	*18	East Asian		28118
+CYP2C9	*18	European		1686362
+CYP2C9	*18	Latino		406460
+CYP2C9	*18	Near Eastern		72975
+CYP2C9	*18	Oceanian		1132
+CYP2C9	*18	Sub-Saharan African		5799
+CYP2C9	*19	African American/Afro-Caribbean		7395
+CYP2C9	*19	American		6791
+CYP2C9	*19	Central/South Asian		95690
+CYP2C9	*19	East Asian	0.00047686882	28118
+CYP2C9	*19	European		1686362
+CYP2C9	*19	Latino		406460
+CYP2C9	*19	Near Eastern		72975
+CYP2C9	*19	Oceanian		1132
+CYP2C9	*19	Sub-Saharan African		5799
+CYP2C9	*2	African American/Afro-Caribbean	0.02243724	7395
+CYP2C9	*2	American	0.033402413	6791
+CYP2C9	*2	Central/South Asian	0.11379695	95690
+CYP2C9	*2	East Asian	0.0021256818	28118
+CYP2C9	*2	European	0.1273007	1686362
+CYP2C9	*2	Latino	0.07625658	406460
+CYP2C9	*2	Near Eastern	0.12977302	72975
+CYP2C9	*2	Oceanian	0.029310955	1132
+CYP2C9	*2	Sub-Saharan African	0.013114594	5799
+CYP2C9	*20	African American/Afro-Caribbean		7395
+CYP2C9	*20	American		6791
+CYP2C9	*20	Central/South Asian	0.0	95690
+CYP2C9	*20	East Asian		28118
+CYP2C9	*20	European	0.0	1686362
+CYP2C9	*20	Latino	0.0	406460
+CYP2C9	*20	Near Eastern	0.0	72975
+CYP2C9	*20	Oceanian		1132
+CYP2C9	*20	Sub-Saharan African		5799
+CYP2C9	*21	African American/Afro-Caribbean		7395
+CYP2C9	*21	American		6791
+CYP2C9	*21	Central/South Asian	0.0	95690
+CYP2C9	*21	East Asian		28118
+CYP2C9	*21	European	0.0001	1686362
+CYP2C9	*21	Latino	0.0003	406460
+CYP2C9	*21	Near Eastern	0.0	72975
+CYP2C9	*21	Oceanian		1132
+CYP2C9	*21	Sub-Saharan African		5799
+CYP2C9	*22	African American/Afro-Caribbean		7395
+CYP2C9	*22	American		6791
+CYP2C9	*22	Central/South Asian		95690
+CYP2C9	*22	East Asian		28118
+CYP2C9	*22	European		1686362
+CYP2C9	*22	Latino		406460
+CYP2C9	*22	Near Eastern		72975
+CYP2C9	*22	Oceanian		1132
+CYP2C9	*22	Sub-Saharan African		5799
+CYP2C9	*23	African American/Afro-Caribbean		7395
+CYP2C9	*23	American		6791
+CYP2C9	*23	Central/South Asian		95690
+CYP2C9	*23	East Asian	0.0002119417	28118
+CYP2C9	*23	European		1686362
+CYP2C9	*23	Latino		406460
+CYP2C9	*23	Near Eastern		72975
+CYP2C9	*23	Oceanian		1132
+CYP2C9	*23	Sub-Saharan African		5799
+CYP2C9	*24	African American/Afro-Caribbean		7395
+CYP2C9	*24	American		6791
+CYP2C9	*24	Central/South Asian	0.0	95690
+CYP2C9	*24	East Asian		28118
+CYP2C9	*24	European	0.0	1686362
+CYP2C9	*24	Latino	0.0	406460
+CYP2C9	*24	Near Eastern	0.0	72975
+CYP2C9	*24	Oceanian		1132
+CYP2C9	*24	Sub-Saharan African		5799
+CYP2C9	*25	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*25	American		6791
+CYP2C9	*25	Central/South Asian		95690
+CYP2C9	*25	East Asian	0.002	28118
+CYP2C9	*25	European		1686362
+CYP2C9	*25	Latino		406460
+CYP2C9	*25	Near Eastern		72975
+CYP2C9	*25	Oceanian		1132
+CYP2C9	*25	Sub-Saharan African		5799
+CYP2C9	*26	African American/Afro-Caribbean		7395
+CYP2C9	*26	American		6791
+CYP2C9	*26	Central/South Asian		95690
+CYP2C9	*26	East Asian	0.002	28118
+CYP2C9	*26	European		1686362
+CYP2C9	*26	Latino		406460
+CYP2C9	*26	Near Eastern		72975
+CYP2C9	*26	Oceanian		1132
+CYP2C9	*26	Sub-Saharan African		5799
+CYP2C9	*27	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*27	American		6791
+CYP2C9	*27	Central/South Asian		95690
+CYP2C9	*27	East Asian	0.0016176943	28118
+CYP2C9	*27	European		1686362
+CYP2C9	*27	Latino		406460
+CYP2C9	*27	Near Eastern		72975
+CYP2C9	*27	Oceanian		1132
+CYP2C9	*27	Sub-Saharan African		5799
+CYP2C9	*28	African American/Afro-Caribbean		7395
+CYP2C9	*28	American		6791
+CYP2C9	*28	Central/South Asian		95690
+CYP2C9	*28	East Asian	0.002	28118
+CYP2C9	*28	European		1686362
+CYP2C9	*28	Latino		406460
+CYP2C9	*28	Near Eastern		72975
+CYP2C9	*28	Oceanian		1132
+CYP2C9	*28	Sub-Saharan African		5799
+CYP2C9	*29	African American/Afro-Caribbean		7395
+CYP2C9	*29	American		6791
+CYP2C9	*29	Central/South Asian		95690
+CYP2C9	*29	East Asian	0.0022081658	28118
+CYP2C9	*29	European		1686362
+CYP2C9	*29	Latino		406460
+CYP2C9	*29	Near Eastern		72975
+CYP2C9	*29	Oceanian		1132
+CYP2C9	*29	Sub-Saharan African		5799
+CYP2C9	*3	African American/Afro-Caribbean	0.01350592	7395
+CYP2C9	*3	American	0.030054513	6791
+CYP2C9	*3	Central/South Asian	0.10985958	95690
+CYP2C9	*3	East Asian	0.037616692	28118
+CYP2C9	*3	European	0.07554484	1686362
+CYP2C9	*3	Latino	0.040156696	406460
+CYP2C9	*3	Near Eastern	0.08251466	72975
+CYP2C9	*3	Oceanian	0.015575971	1132
+CYP2C9	*3	Sub-Saharan African	0.011155454	5799
+CYP2C9	*30	African American/Afro-Caribbean		7395
+CYP2C9	*30	American		6791
+CYP2C9	*30	Central/South Asian		95690
+CYP2C9	*30	East Asian	0.0015598785	28118
+CYP2C9	*30	European		1686362
+CYP2C9	*30	Latino		406460
+CYP2C9	*30	Near Eastern		72975
+CYP2C9	*30	Oceanian		1132
+CYP2C9	*30	Sub-Saharan African		5799
+CYP2C9	*31	African American/Afro-Caribbean		7395
+CYP2C9	*31	American		6791
+CYP2C9	*31	Central/South Asian		95690
+CYP2C9	*31	East Asian	0.0016030075	28118
+CYP2C9	*31	European		1686362
+CYP2C9	*31	Latino		406460
+CYP2C9	*31	Near Eastern		72975
+CYP2C9	*31	Oceanian		1132
+CYP2C9	*31	Sub-Saharan African		5799
+CYP2C9	*32	African American/Afro-Caribbean		7395
+CYP2C9	*32	American		6791
+CYP2C9	*32	Central/South Asian		95690
+CYP2C9	*32	East Asian		28118
+CYP2C9	*32	European		1686362
+CYP2C9	*32	Latino		406460
+CYP2C9	*32	Near Eastern		72975
+CYP2C9	*32	Oceanian		1132
+CYP2C9	*32	Sub-Saharan African		5799
+CYP2C9	*33	African American/Afro-Caribbean		7395
+CYP2C9	*33	American		6791
+CYP2C9	*33	Central/South Asian		95690
+CYP2C9	*33	East Asian	0.00065227173	28118
+CYP2C9	*33	European		1686362
+CYP2C9	*33	Latino		406460
+CYP2C9	*33	Near Eastern	0.001	72975
+CYP2C9	*33	Oceanian		1132
+CYP2C9	*33	Sub-Saharan African		5799
+CYP2C9	*34	African American/Afro-Caribbean		7395
+CYP2C9	*34	American		6791
+CYP2C9	*34	Central/South Asian		95690
+CYP2C9	*34	East Asian	0.0002119417	28118
+CYP2C9	*34	European		1686362
+CYP2C9	*34	Latino		406460
+CYP2C9	*34	Near Eastern		72975
+CYP2C9	*34	Oceanian		1132
+CYP2C9	*34	Sub-Saharan African		5799
+CYP2C9	*35	African American/Afro-Caribbean		7395
+CYP2C9	*35	American		6791
+CYP2C9	*35	Central/South Asian		95690
+CYP2C9	*35	East Asian		28118
+CYP2C9	*35	European		1686362
+CYP2C9	*35	Latino		406460
+CYP2C9	*35	Near Eastern		72975
+CYP2C9	*35	Oceanian		1132
+CYP2C9	*35	Sub-Saharan African		5799
+CYP2C9	*36	African American/Afro-Caribbean		7395
+CYP2C9	*36	American		6791
+CYP2C9	*36	Central/South Asian		95690
+CYP2C9	*36	East Asian		28118
+CYP2C9	*36	European		1686362
+CYP2C9	*36	Latino		406460
+CYP2C9	*36	Near Eastern	0.0	72975
+CYP2C9	*36	Oceanian		1132
+CYP2C9	*36	Sub-Saharan African		5799
+CYP2C9	*37	African American/Afro-Caribbean		7395
+CYP2C9	*37	American		6791
+CYP2C9	*37	Central/South Asian	0.0	95690
+CYP2C9	*37	East Asian		28118
+CYP2C9	*37	European	0.0	1686362
+CYP2C9	*37	Latino	0.0	406460
+CYP2C9	*37	Near Eastern	0.0	72975
+CYP2C9	*37	Oceanian		1132
+CYP2C9	*37	Sub-Saharan African		5799
+CYP2C9	*38	African American/Afro-Caribbean		7395
+CYP2C9	*38	American		6791
+CYP2C9	*38	Central/South Asian		95690
+CYP2C9	*38	East Asian		28118
+CYP2C9	*38	European		1686362
+CYP2C9	*38	Latino		406460
+CYP2C9	*38	Near Eastern		72975
+CYP2C9	*38	Oceanian		1132
+CYP2C9	*38	Sub-Saharan African		5799
+CYP2C9	*39	African American/Afro-Caribbean		7395
+CYP2C9	*39	American		6791
+CYP2C9	*39	Central/South Asian	0.0	95690
+CYP2C9	*39	East Asian		28118
+CYP2C9	*39	European	0.0	1686362
+CYP2C9	*39	Latino	0.0	406460
+CYP2C9	*39	Near Eastern	0.0	72975
+CYP2C9	*39	Oceanian		1132
+CYP2C9	*39	Sub-Saharan African		5799
+CYP2C9	*4	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*4	American	0.0	6791
+CYP2C9	*4	Central/South Asian	0.0	95690
+CYP2C9	*4	East Asian	0.0	28118
+CYP2C9	*4	European	0.0	1686362
+CYP2C9	*4	Latino	0.0	406460
+CYP2C9	*4	Near Eastern	0.0011754684	72975
+CYP2C9	*4	Oceanian		1132
+CYP2C9	*4	Sub-Saharan African	0.0	5799
+CYP2C9	*40	African American/Afro-Caribbean		7395
+CYP2C9	*40	American		6791
+CYP2C9	*40	Central/South Asian		95690
+CYP2C9	*40	East Asian		28118
+CYP2C9	*40	European		1686362
+CYP2C9	*40	Latino		406460
+CYP2C9	*40	Near Eastern		72975
+CYP2C9	*40	Oceanian		1132
+CYP2C9	*40	Sub-Saharan African		5799
+CYP2C9	*41	African American/Afro-Caribbean		7395
+CYP2C9	*41	American		6791
+CYP2C9	*41	Central/South Asian	0.0	95690
+CYP2C9	*41	East Asian		28118
+CYP2C9	*41	European	0.0	1686362
+CYP2C9	*41	Latino	0.0	406460
+CYP2C9	*41	Near Eastern	0.0	72975
+CYP2C9	*41	Oceanian		1132
+CYP2C9	*41	Sub-Saharan African		5799
+CYP2C9	*42	African American/Afro-Caribbean		7395
+CYP2C9	*42	American		6791
+CYP2C9	*42	Central/South Asian	0.0	95690
+CYP2C9	*42	East Asian	0.01	28118
+CYP2C9	*42	European	0.0	1686362
+CYP2C9	*42	Latino	0.0001	406460
+CYP2C9	*42	Near Eastern	0.00054534996	72975
+CYP2C9	*42	Oceanian		1132
+CYP2C9	*42	Sub-Saharan African		5799
+CYP2C9	*43	African American/Afro-Caribbean		7395
+CYP2C9	*43	American		6791
+CYP2C9	*43	Central/South Asian	0.0001	95690
+CYP2C9	*43	East Asian		28118
+CYP2C9	*43	European	0.0	1686362
+CYP2C9	*43	Latino	0.0	406460
+CYP2C9	*43	Near Eastern	0.0	72975
+CYP2C9	*43	Oceanian		1132
+CYP2C9	*43	Sub-Saharan African		5799
+CYP2C9	*44	African American/Afro-Caribbean		7395
+CYP2C9	*44	American		6791
+CYP2C9	*44	Central/South Asian	0.0	95690
+CYP2C9	*44	East Asian		28118
+CYP2C9	*44	European	0.0	1686362
+CYP2C9	*44	Latino	0.0003	406460
+CYP2C9	*44	Near Eastern	0.0	72975
+CYP2C9	*44	Oceanian		1132
+CYP2C9	*44	Sub-Saharan African		5799
+CYP2C9	*45	African American/Afro-Caribbean		7395
+CYP2C9	*45	American		6791
+CYP2C9	*45	Central/South Asian	0.0002	95690
+CYP2C9	*45	East Asian		28118
+CYP2C9	*45	European	0.0002	1686362
+CYP2C9	*45	Latino	0.0005	406460
+CYP2C9	*45	Near Eastern	0.0	72975
+CYP2C9	*45	Oceanian		1132
+CYP2C9	*45	Sub-Saharan African		5799
+CYP2C9	*46	African American/Afro-Caribbean		7395
+CYP2C9	*46	American		6791
+CYP2C9	*46	Central/South Asian	0.0	95690
+CYP2C9	*46	East Asian		28118
+CYP2C9	*46	European	0.0	1686362
+CYP2C9	*46	Latino	0.0	406460
+CYP2C9	*46	Near Eastern	0.0	72975
+CYP2C9	*46	Oceanian		1132
+CYP2C9	*46	Sub-Saharan African		5799
+CYP2C9	*47	African American/Afro-Caribbean		7395
+CYP2C9	*47	American		6791
+CYP2C9	*47	Central/South Asian	0.0	95690
+CYP2C9	*47	East Asian		28118
+CYP2C9	*47	European	0.0	1686362
+CYP2C9	*47	Latino	0.0	406460
+CYP2C9	*47	Near Eastern	0.0	72975
+CYP2C9	*47	Oceanian		1132
+CYP2C9	*47	Sub-Saharan African		5799
+CYP2C9	*48	African American/Afro-Caribbean		7395
+CYP2C9	*48	American		6791
+CYP2C9	*48	Central/South Asian	0.0	95690
+CYP2C9	*48	East Asian		28118
+CYP2C9	*48	European	0.0	1686362
+CYP2C9	*48	Latino	0.0	406460
+CYP2C9	*48	Near Eastern	0.0	72975
+CYP2C9	*48	Oceanian		1132
+CYP2C9	*48	Sub-Saharan African		5799
+CYP2C9	*49	African American/Afro-Caribbean		7395
+CYP2C9	*49	American		6791
+CYP2C9	*49	Central/South Asian		95690
+CYP2C9	*49	East Asian		28118
+CYP2C9	*49	European		1686362
+CYP2C9	*49	Latino		406460
+CYP2C9	*49	Near Eastern		72975
+CYP2C9	*49	Oceanian		1132
+CYP2C9	*49	Sub-Saharan African		5799
+CYP2C9	*5	African American/Afro-Caribbean	0.011626912	7395
+CYP2C9	*5	American	0.0014913112	6791
+CYP2C9	*5	Central/South Asian	0.0	95690
+CYP2C9	*5	East Asian	0.0	28118
+CYP2C9	*5	European	0.00017448276	1686362
+CYP2C9	*5	Latino	0.00871987	406460
+CYP2C9	*5	Near Eastern	0.00052266667	72975
+CYP2C9	*5	Oceanian		1132
+CYP2C9	*5	Sub-Saharan African	0.010325842	5799
+CYP2C9	*50	African American/Afro-Caribbean		7395
+CYP2C9	*50	American		6791
+CYP2C9	*50	Central/South Asian		95690
+CYP2C9	*50	East Asian		28118
+CYP2C9	*50	European		1686362
+CYP2C9	*50	Latino		406460
+CYP2C9	*50	Near Eastern		72975
+CYP2C9	*50	Oceanian		1132
+CYP2C9	*50	Sub-Saharan African		5799
+CYP2C9	*51	African American/Afro-Caribbean		7395
+CYP2C9	*51	American		6791
+CYP2C9	*51	Central/South Asian		95690
+CYP2C9	*51	East Asian		28118
+CYP2C9	*51	European		1686362
+CYP2C9	*51	Latino		406460
+CYP2C9	*51	Near Eastern		72975
+CYP2C9	*51	Oceanian		1132
+CYP2C9	*51	Sub-Saharan African		5799
+CYP2C9	*52	African American/Afro-Caribbean		7395
+CYP2C9	*52	American		6791
+CYP2C9	*52	Central/South Asian	0.0	95690
+CYP2C9	*52	East Asian		28118
+CYP2C9	*52	European	0.0	1686362
+CYP2C9	*52	Latino	0.0	406460
+CYP2C9	*52	Near Eastern	0.0	72975
+CYP2C9	*52	Oceanian		1132
+CYP2C9	*52	Sub-Saharan African		5799
+CYP2C9	*53	African American/Afro-Caribbean		7395
+CYP2C9	*53	American		6791
+CYP2C9	*53	Central/South Asian		95690
+CYP2C9	*53	East Asian		28118
+CYP2C9	*53	European		1686362
+CYP2C9	*53	Latino		406460
+CYP2C9	*53	Near Eastern		72975
+CYP2C9	*53	Oceanian		1132
+CYP2C9	*53	Sub-Saharan African		5799
+CYP2C9	*54	African American/Afro-Caribbean		7395
+CYP2C9	*54	American		6791
+CYP2C9	*54	Central/South Asian		95690
+CYP2C9	*54	East Asian		28118
+CYP2C9	*54	European		1686362
+CYP2C9	*54	Latino		406460
+CYP2C9	*54	Near Eastern		72975
+CYP2C9	*54	Oceanian		1132
+CYP2C9	*54	Sub-Saharan African		5799
+CYP2C9	*55	African American/Afro-Caribbean		7395
+CYP2C9	*55	American		6791
+CYP2C9	*55	Central/South Asian	0.0	95690
+CYP2C9	*55	East Asian	0.0104	28118
+CYP2C9	*55	European	0.0	1686362
+CYP2C9	*55	Latino	0.0	406460
+CYP2C9	*55	Near Eastern	0.0	72975
+CYP2C9	*55	Oceanian		1132
+CYP2C9	*55	Sub-Saharan African		5799
+CYP2C9	*56	African American/Afro-Caribbean		7395
+CYP2C9	*56	American		6791
+CYP2C9	*56	Central/South Asian	0.0	95690
+CYP2C9	*56	East Asian		28118
+CYP2C9	*56	European	0.0	1686362
+CYP2C9	*56	Latino	0.0	406460
+CYP2C9	*56	Near Eastern	0.0	72975
+CYP2C9	*56	Oceanian		1132
+CYP2C9	*56	Sub-Saharan African		5799
+CYP2C9	*57	African American/Afro-Caribbean		7395
+CYP2C9	*57	American		6791
+CYP2C9	*57	Central/South Asian		95690
+CYP2C9	*57	East Asian		28118
+CYP2C9	*57	European		1686362
+CYP2C9	*57	Latino		406460
+CYP2C9	*57	Near Eastern		72975
+CYP2C9	*57	Oceanian		1132
+CYP2C9	*57	Sub-Saharan African		5799
+CYP2C9	*58	African American/Afro-Caribbean		7395
+CYP2C9	*58	American		6791
+CYP2C9	*58	Central/South Asian	0.0	95690
+CYP2C9	*58	East Asian		28118
+CYP2C9	*58	European	0.0	1686362
+CYP2C9	*58	Latino	0.0	406460
+CYP2C9	*58	Near Eastern	0.0	72975
+CYP2C9	*58	Oceanian		1132
+CYP2C9	*58	Sub-Saharan African		5799
+CYP2C9	*59	African American/Afro-Caribbean		7395
+CYP2C9	*59	American		6791
+CYP2C9	*59	Central/South Asian		95690
+CYP2C9	*59	East Asian		28118
+CYP2C9	*59	European		1686362
+CYP2C9	*59	Latino		406460
+CYP2C9	*59	Near Eastern		72975
+CYP2C9	*59	Oceanian		1132
+CYP2C9	*59	Sub-Saharan African		5799
+CYP2C9	*6	African American/Afro-Caribbean	0.008521383	7395
+CYP2C9	*6	American	0.0	6791
+CYP2C9	*6	Central/South Asian	0.0	95690
+CYP2C9	*6	East Asian	0.0	28118
+CYP2C9	*6	European	0.00028025627	1686362
+CYP2C9	*6	Latino	0.0009750473	406460
+CYP2C9	*6	Near Eastern	0.0	72975
+CYP2C9	*6	Oceanian		1132
+CYP2C9	*6	Sub-Saharan African	0.008801762	5799
+CYP2C9	*60	African American/Afro-Caribbean		7395
+CYP2C9	*60	American		6791
+CYP2C9	*60	Central/South Asian	0.0	95690
+CYP2C9	*60	East Asian		28118
+CYP2C9	*60	European	0.0	1686362
+CYP2C9	*60	Latino	0.0	406460
+CYP2C9	*60	Near Eastern	0.0	72975
+CYP2C9	*60	Oceanian		1132
+CYP2C9	*60	Sub-Saharan African		5799
+CYP2C9	*61	African American/Afro-Caribbean		7395
+CYP2C9	*61	American		6791
+CYP2C9	*61	Central/South Asian		95690
+CYP2C9	*61	East Asian		28118
+CYP2C9	*61	European		1686362
+CYP2C9	*61	Latino		406460
+CYP2C9	*61	Near Eastern		72975
+CYP2C9	*61	Oceanian		1132
+CYP2C9	*61	Sub-Saharan African		5799
+CYP2C9	*62	African American/Afro-Caribbean		7395
+CYP2C9	*62	American		6791
+CYP2C9	*62	Central/South Asian	0.0	95690
+CYP2C9	*62	East Asian		28118
+CYP2C9	*62	European	0.0001	1686362
+CYP2C9	*62	Latino	0.0001	406460
+CYP2C9	*62	Near Eastern	0.0	72975
+CYP2C9	*62	Oceanian		1132
+CYP2C9	*62	Sub-Saharan African		5799
+CYP2C9	*63	African American/Afro-Caribbean		7395
+CYP2C9	*63	American		6791
+CYP2C9	*63	Central/South Asian	0.0005	95690
+CYP2C9	*63	East Asian		28118
+CYP2C9	*63	European	0.0	1686362
+CYP2C9	*63	Latino	0.0	406460
+CYP2C9	*63	Near Eastern	0.0	72975
+CYP2C9	*63	Oceanian		1132
+CYP2C9	*63	Sub-Saharan African		5799
+CYP2C9	*64	African American/Afro-Caribbean		7395
+CYP2C9	*64	American		6791
+CYP2C9	*64	Central/South Asian		95690
+CYP2C9	*64	East Asian		28118
+CYP2C9	*64	European		1686362
+CYP2C9	*64	Latino		406460
+CYP2C9	*64	Near Eastern		72975
+CYP2C9	*64	Oceanian		1132
+CYP2C9	*64	Sub-Saharan African		5799
+CYP2C9	*65	African American/Afro-Caribbean		7395
+CYP2C9	*65	American		6791
+CYP2C9	*65	Central/South Asian		95690
+CYP2C9	*65	East Asian		28118
+CYP2C9	*65	European		1686362
+CYP2C9	*65	Latino		406460
+CYP2C9	*65	Near Eastern		72975
+CYP2C9	*65	Oceanian		1132
+CYP2C9	*65	Sub-Saharan African		5799
+CYP2C9	*66	African American/Afro-Caribbean		7395
+CYP2C9	*66	American		6791
+CYP2C9	*66	Central/South Asian	0.0008	95690
+CYP2C9	*66	East Asian		28118
+CYP2C9	*66	European	0.0	1686362
+CYP2C9	*66	Latino	0.0	406460
+CYP2C9	*66	Near Eastern	0.0	72975
+CYP2C9	*66	Oceanian		1132
+CYP2C9	*66	Sub-Saharan African		5799
+CYP2C9	*67	African American/Afro-Caribbean		7395
+CYP2C9	*67	American		6791
+CYP2C9	*67	Central/South Asian	0.0002	95690
+CYP2C9	*67	East Asian		28118
+CYP2C9	*67	European	0.0	1686362
+CYP2C9	*67	Latino	0.0001	406460
+CYP2C9	*67	Near Eastern	0.0	72975
+CYP2C9	*67	Oceanian		1132
+CYP2C9	*67	Sub-Saharan African		5799
+CYP2C9	*68	African American/Afro-Caribbean		7395
+CYP2C9	*68	American		6791
+CYP2C9	*68	Central/South Asian		95690
+CYP2C9	*68	East Asian		28118
+CYP2C9	*68	European		1686362
+CYP2C9	*68	Latino		406460
+CYP2C9	*68	Near Eastern		72975
+CYP2C9	*68	Oceanian		1132
+CYP2C9	*68	Sub-Saharan African		5799
+CYP2C9	*69	African American/Afro-Caribbean		7395
+CYP2C9	*69	American		6791
+CYP2C9	*69	Central/South Asian		95690
+CYP2C9	*69	East Asian		28118
+CYP2C9	*69	European		1686362
+CYP2C9	*69	Latino		406460
+CYP2C9	*69	Near Eastern		72975
+CYP2C9	*69	Oceanian		1132
+CYP2C9	*69	Sub-Saharan African		5799
+CYP2C9	*7	African American/Afro-Caribbean		7395
+CYP2C9	*7	American		6791
+CYP2C9	*7	Central/South Asian		95690
+CYP2C9	*7	East Asian		28118
+CYP2C9	*7	European		1686362
+CYP2C9	*7	Latino		406460
+CYP2C9	*7	Near Eastern	0.0	72975
+CYP2C9	*7	Oceanian		1132
+CYP2C9	*7	Sub-Saharan African		5799
+CYP2C9	*70	African American/Afro-Caribbean		7395
+CYP2C9	*70	American		6791
+CYP2C9	*70	Central/South Asian		95690
+CYP2C9	*70	East Asian		28118
+CYP2C9	*70	European		1686362
+CYP2C9	*70	Latino		406460
+CYP2C9	*70	Near Eastern		72975
+CYP2C9	*70	Oceanian		1132
+CYP2C9	*70	Sub-Saharan African		5799
+CYP2C9	*71	African American/Afro-Caribbean		7395
+CYP2C9	*71	American		6791
+CYP2C9	*71	Central/South Asian		95690
+CYP2C9	*71	East Asian		28118
+CYP2C9	*71	European		1686362
+CYP2C9	*71	Latino		406460
+CYP2C9	*71	Near Eastern		72975
+CYP2C9	*71	Oceanian		1132
+CYP2C9	*71	Sub-Saharan African		5799
+CYP2C9	*72	African American/Afro-Caribbean		7395
+CYP2C9	*72	American		6791
+CYP2C9	*72	Central/South Asian	0.0	95690
+CYP2C9	*72	East Asian		28118
+CYP2C9	*72	European	0.0	1686362
+CYP2C9	*72	Latino	0.0	406460
+CYP2C9	*72	Near Eastern	0.0	72975
+CYP2C9	*72	Oceanian		1132
+CYP2C9	*72	Sub-Saharan African		5799
+CYP2C9	*73	African American/Afro-Caribbean		7395
+CYP2C9	*73	American		6791
+CYP2C9	*73	Central/South Asian	0.0004	95690
+CYP2C9	*73	East Asian		28118
+CYP2C9	*73	European	0.0001	1686362
+CYP2C9	*73	Latino	0.0	406460
+CYP2C9	*73	Near Eastern	0.0	72975
+CYP2C9	*73	Oceanian		1132
+CYP2C9	*73	Sub-Saharan African		5799
+CYP2C9	*74	African American/Afro-Caribbean		7395
+CYP2C9	*74	American		6791
+CYP2C9	*74	Central/South Asian		95690
+CYP2C9	*74	East Asian		28118
+CYP2C9	*74	European		1686362
+CYP2C9	*74	Latino		406460
+CYP2C9	*74	Near Eastern		72975
+CYP2C9	*74	Oceanian		1132
+CYP2C9	*74	Sub-Saharan African		5799
+CYP2C9	*75	African American/Afro-Caribbean		7395
+CYP2C9	*75	American		6791
+CYP2C9	*75	Central/South Asian	0.0	95690
+CYP2C9	*75	East Asian		28118
+CYP2C9	*75	European	0.0	1686362
+CYP2C9	*75	Latino	0.0	406460
+CYP2C9	*75	Near Eastern	0.0	72975
+CYP2C9	*75	Oceanian		1132
+CYP2C9	*75	Sub-Saharan African		5799
+CYP2C9	*8	African American/Afro-Caribbean	0.059034664	7395
+CYP2C9	*8	American	0.020382864	6791
+CYP2C9	*8	Central/South Asian	0.0009815951	95690
+CYP2C9	*8	East Asian	0.0037306643	28118
+CYP2C9	*8	European	0.0018053303	1686362
+CYP2C9	*8	Latino	0.0073706377	406460
+CYP2C9	*8	Near Eastern	0.00064213155	72975
+CYP2C9	*8	Oceanian		1132
+CYP2C9	*8	Sub-Saharan African	0.075846866	5799
+CYP2C9	*9	African American/Afro-Caribbean	0.0	7395
+CYP2C9	*9	American		6791
+CYP2C9	*9	Central/South Asian	0.0	95690
+CYP2C9	*9	East Asian	0.0	28118
+CYP2C9	*9	European		1686362
+CYP2C9	*9	Latino		406460
+CYP2C9	*9	Near Eastern	0.0	72975
+CYP2C9	*9	Oceanian		1132
+CYP2C9	*9	Sub-Saharan African	0.1295592	5799
+CYP2D6	*1	African American/Afro-Caribbean	0.21115738	13439
+CYP2D6	*1	American	0.5164585	5036
+CYP2D6	*1	Central/South Asian	0.29324096	7008
+CYP2D6	*1	East Asian	0.25353962	21506
+CYP2D6	*1	European	0.28500712	136685
+CYP2D6	*1	Latino	0.36455274	9347
+CYP2D6	*1	Near Eastern	0.24876314	3254
+CYP2D6	*1	Oceanian	0.6170194	999
+CYP2D6	*1	Sub-Saharan African	0.15676576	3895
+CYP2D6	*10	African American/Afro-Caribbean	0.038160447	13439
+CYP2D6	*10	American	0.014500251	5036
+CYP2D6	*10	Central/South Asian	0.07559443	7008
+CYP2D6	*10	East Asian	0.4284454	21506
+CYP2D6	*10	European	0.01571283	136685
+CYP2D6	*10	Latino	0.026291614	9347
+CYP2D6	*10	Near Eastern	0.06769364	3254
+CYP2D6	*10	Oceanian	0.05713253	999
+CYP2D6	*10	Sub-Saharan African	0.048626088	3895
+CYP2D6	*100	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*100	American		5036
+CYP2D6	*100	Central/South Asian	0.003	7008
+CYP2D6	*100	East Asian		21506
+CYP2D6	*100	European		136685
+CYP2D6	*100	Latino		9347
+CYP2D6	*100	Near Eastern		3254
+CYP2D6	*100	Oceanian		999
+CYP2D6	*100	Sub-Saharan African		3895
+CYP2D6	*101	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*101	American		5036
+CYP2D6	*101	Central/South Asian	0.003	7008
+CYP2D6	*101	East Asian		21506
+CYP2D6	*101	European		136685
+CYP2D6	*101	Latino		9347
+CYP2D6	*101	Near Eastern		3254
+CYP2D6	*101	Oceanian		999
+CYP2D6	*101	Sub-Saharan African		3895
+CYP2D6	*102	African American/Afro-Caribbean		13439
+CYP2D6	*102	American		5036
+CYP2D6	*102	Central/South Asian		7008
+CYP2D6	*102	East Asian	0.0	21506
+CYP2D6	*102	European		136685
+CYP2D6	*102	Latino		9347
+CYP2D6	*102	Near Eastern	0.0033	3254
+CYP2D6	*102	Oceanian		999
+CYP2D6	*102	Sub-Saharan African		3895
+CYP2D6	*103	African American/Afro-Caribbean		13439
+CYP2D6	*103	American		5036
+CYP2D6	*103	Central/South Asian		7008
+CYP2D6	*103	East Asian	0.0	21506
+CYP2D6	*103	European		136685
+CYP2D6	*103	Latino		9347
+CYP2D6	*103	Near Eastern	0.0033	3254
+CYP2D6	*103	Oceanian		999
+CYP2D6	*103	Sub-Saharan African		3895
+CYP2D6	*104	African American/Afro-Caribbean		13439
+CYP2D6	*104	American		5036
+CYP2D6	*104	Central/South Asian		7008
+CYP2D6	*104	East Asian	0.0	21506
+CYP2D6	*104	European		136685
+CYP2D6	*104	Latino		9347
+CYP2D6	*104	Near Eastern	0.0033	3254
+CYP2D6	*104	Oceanian		999
+CYP2D6	*104	Sub-Saharan African		3895
+CYP2D6	*105	African American/Afro-Caribbean		13439
+CYP2D6	*105	American		5036
+CYP2D6	*105	Central/South Asian		7008
+CYP2D6	*105	East Asian	0.0	21506
+CYP2D6	*105	European		136685
+CYP2D6	*105	Latino		9347
+CYP2D6	*105	Near Eastern	0.006	3254
+CYP2D6	*105	Oceanian		999
+CYP2D6	*105	Sub-Saharan African		3895
+CYP2D6	*106	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*106	American	0.001	5036
+CYP2D6	*106	Central/South Asian	0.0	7008
+CYP2D6	*106	East Asian	0.0	21506
+CYP2D6	*106	European	0.0	136685
+CYP2D6	*106	Latino		9347
+CYP2D6	*106	Near Eastern		3254
+CYP2D6	*106	Oceanian		999
+CYP2D6	*106	Sub-Saharan African	0.015	3895
+CYP2D6	*107	African American/Afro-Caribbean		13439
+CYP2D6	*107	American		5036
+CYP2D6	*107	Central/South Asian		7008
+CYP2D6	*107	East Asian		21506
+CYP2D6	*107	European		136685
+CYP2D6	*107	Latino		9347
+CYP2D6	*107	Near Eastern		3254
+CYP2D6	*107	Oceanian		999
+CYP2D6	*107	Sub-Saharan African		3895
+CYP2D6	*108	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*108	American	0.0	5036
+CYP2D6	*108	Central/South Asian	0.0	7008
+CYP2D6	*108	East Asian	0.0	21506
+CYP2D6	*108	European	0.003	136685
+CYP2D6	*108	Latino		9347
+CYP2D6	*108	Near Eastern		3254
+CYP2D6	*108	Oceanian		999
+CYP2D6	*108	Sub-Saharan African	0.0	3895
+CYP2D6	*109	African American/Afro-Caribbean		13439
+CYP2D6	*109	American		5036
+CYP2D6	*109	Central/South Asian		7008
+CYP2D6	*109	East Asian		21506
+CYP2D6	*109	European		136685
+CYP2D6	*109	Latino		9347
+CYP2D6	*109	Near Eastern		3254
+CYP2D6	*109	Oceanian		999
+CYP2D6	*109	Sub-Saharan African		3895
+CYP2D6	*10x2	African American/Afro-Caribbean	0.0011707664	12165
+CYP2D6	*10x2	American	0.0	5036
+CYP2D6	*10x2	Central/South Asian	0.0	4208
+CYP2D6	*10x2	East Asian	0.005851049	21185
+CYP2D6	*10x2	European	0.0001068211	65090
+CYP2D6	*10x2	Latino	0.0016659324	9347
+CYP2D6	*10x2	Near Eastern	0.0022595506	3254
+CYP2D6	*10x2	Oceanian	0.0	999
+CYP2D6	*10x2	Sub-Saharan African	0.0	3209
+CYP2D6	*11	African American/Afro-Caribbean	0.00028528165	13439
+CYP2D6	*11	American	0.0	5036
+CYP2D6	*11	Central/South Asian	0.0	7008
+CYP2D6	*11	East Asian	0.0	21506
+CYP2D6	*11	European	0.000148423	136685
+CYP2D6	*11	Latino	0.0	9347
+CYP2D6	*11	Near Eastern	0.0	3254
+CYP2D6	*11	Oceanian	0.0	999
+CYP2D6	*11	Sub-Saharan African	0.0	3895
+CYP2D6	*110	African American/Afro-Caribbean		13439
+CYP2D6	*110	American		5036
+CYP2D6	*110	Central/South Asian		7008
+CYP2D6	*110	East Asian		21506
+CYP2D6	*110	European		136685
+CYP2D6	*110	Latino		9347
+CYP2D6	*110	Near Eastern		3254
+CYP2D6	*110	Oceanian		999
+CYP2D6	*110	Sub-Saharan African		3895
+CYP2D6	*111	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*111	American	0.0	5036
+CYP2D6	*111	Central/South Asian	0.008	7008
+CYP2D6	*111	East Asian	0.0	21506
+CYP2D6	*111	European	0.004	136685
+CYP2D6	*111	Latino		9347
+CYP2D6	*111	Near Eastern		3254
+CYP2D6	*111	Oceanian		999
+CYP2D6	*111	Sub-Saharan African	0.0	3895
+CYP2D6	*112	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*112	American	0.0	5036
+CYP2D6	*112	Central/South Asian	0.002	7008
+CYP2D6	*112	East Asian	0.0	21506
+CYP2D6	*112	European	0.0	136685
+CYP2D6	*112	Latino		9347
+CYP2D6	*112	Near Eastern		3254
+CYP2D6	*112	Oceanian		999
+CYP2D6	*112	Sub-Saharan African	0.0	3895
+CYP2D6	*113	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*113	American	0.0	5036
+CYP2D6	*113	Central/South Asian	0.008	7008
+CYP2D6	*113	East Asian	0.0	21506
+CYP2D6	*113	European	0.0	136685
+CYP2D6	*113	Latino		9347
+CYP2D6	*113	Near Eastern		3254
+CYP2D6	*113	Oceanian		999
+CYP2D6	*113	Sub-Saharan African	0.0	3895
+CYP2D6	*114	African American/Afro-Caribbean		13439
+CYP2D6	*114	American		5036
+CYP2D6	*114	Central/South Asian		7008
+CYP2D6	*114	East Asian	0.0007862866	21506
+CYP2D6	*114	European		136685
+CYP2D6	*114	Latino		9347
+CYP2D6	*114	Near Eastern		3254
+CYP2D6	*114	Oceanian		999
+CYP2D6	*114	Sub-Saharan African		3895
+CYP2D6	*115	African American/Afro-Caribbean		13439
+CYP2D6	*115	American		5036
+CYP2D6	*115	Central/South Asian		7008
+CYP2D6	*115	East Asian		21506
+CYP2D6	*115	European		136685
+CYP2D6	*115	Latino		9347
+CYP2D6	*115	Near Eastern		3254
+CYP2D6	*115	Oceanian		999
+CYP2D6	*115	Sub-Saharan African		3895
+CYP2D6	*116	African American/Afro-Caribbean		13439
+CYP2D6	*116	American		5036
+CYP2D6	*116	Central/South Asian		7008
+CYP2D6	*116	East Asian		21506
+CYP2D6	*116	European		136685
+CYP2D6	*116	Latino		9347
+CYP2D6	*116	Near Eastern		3254
+CYP2D6	*116	Oceanian		999
+CYP2D6	*116	Sub-Saharan African		3895
+CYP2D6	*117	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*117	American	0.0	5036
+CYP2D6	*117	Central/South Asian	0.0	7008
+CYP2D6	*117	East Asian	0.0	21506
+CYP2D6	*117	European	0.004	136685
+CYP2D6	*117	Latino		9347
+CYP2D6	*117	Near Eastern		3254
+CYP2D6	*117	Oceanian		999
+CYP2D6	*117	Sub-Saharan African	0.0	3895
+CYP2D6	*118	African American/Afro-Caribbean		13439
+CYP2D6	*118	American		5036
+CYP2D6	*118	Central/South Asian		7008
+CYP2D6	*118	East Asian		21506
+CYP2D6	*118	European		136685
+CYP2D6	*118	Latino		9347
+CYP2D6	*118	Near Eastern		3254
+CYP2D6	*118	Oceanian		999
+CYP2D6	*118	Sub-Saharan African		3895
+CYP2D6	*119	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*119	American	0.0	5036
+CYP2D6	*119	Central/South Asian	0.0	7008
+CYP2D6	*119	East Asian	0.001	21506
+CYP2D6	*119	European	0.0	136685
+CYP2D6	*119	Latino		9347
+CYP2D6	*119	Near Eastern		3254
+CYP2D6	*119	Oceanian		999
+CYP2D6	*119	Sub-Saharan African	0.0	3895
+CYP2D6	*12	African American/Afro-Caribbean	0.00066490064	13439
+CYP2D6	*12	American	0.0063913045	5036
+CYP2D6	*12	Central/South Asian	0.0	7008
+CYP2D6	*12	East Asian	0.0	21506
+CYP2D6	*12	European	0.00013778963	136685
+CYP2D6	*12	Latino		9347
+CYP2D6	*12	Near Eastern	0.0	3254
+CYP2D6	*12	Oceanian		999
+CYP2D6	*12	Sub-Saharan African	0.002101211	3895
+CYP2D6	*120	African American/Afro-Caribbean		13439
+CYP2D6	*120	American		5036
+CYP2D6	*120	Central/South Asian		7008
+CYP2D6	*120	East Asian		21506
+CYP2D6	*120	European		136685
+CYP2D6	*120	Latino		9347
+CYP2D6	*120	Near Eastern		3254
+CYP2D6	*120	Oceanian		999
+CYP2D6	*120	Sub-Saharan African		3895
+CYP2D6	*121	African American/Afro-Caribbean	0.003	13439
+CYP2D6	*121	American	0.0	5036
+CYP2D6	*121	Central/South Asian	0.0	7008
+CYP2D6	*121	East Asian	0.0	21506
+CYP2D6	*121	European	0.0	136685
+CYP2D6	*121	Latino		9347
+CYP2D6	*121	Near Eastern		3254
+CYP2D6	*121	Oceanian		999
+CYP2D6	*121	Sub-Saharan African	0.0	3895
+CYP2D6	*122	African American/Afro-Caribbean	0.003	13439
+CYP2D6	*122	American	0.0	5036
+CYP2D6	*122	Central/South Asian	0.0	7008
+CYP2D6	*122	East Asian	0.0	21506
+CYP2D6	*122	European	0.0	136685
+CYP2D6	*122	Latino		9347
+CYP2D6	*122	Near Eastern		3254
+CYP2D6	*122	Oceanian		999
+CYP2D6	*122	Sub-Saharan African	0.001	3895
+CYP2D6	*123	African American/Afro-Caribbean		13439
+CYP2D6	*123	American		5036
+CYP2D6	*123	Central/South Asian		7008
+CYP2D6	*123	East Asian		21506
+CYP2D6	*123	European		136685
+CYP2D6	*123	Latino		9347
+CYP2D6	*123	Near Eastern		3254
+CYP2D6	*123	Oceanian		999
+CYP2D6	*123	Sub-Saharan African		3895
+CYP2D6	*124	African American/Afro-Caribbean		13439
+CYP2D6	*124	American		5036
+CYP2D6	*124	Central/South Asian		7008
+CYP2D6	*124	East Asian		21506
+CYP2D6	*124	European		136685
+CYP2D6	*124	Latino		9347
+CYP2D6	*124	Near Eastern		3254
+CYP2D6	*124	Oceanian		999
+CYP2D6	*124	Sub-Saharan African		3895
+CYP2D6	*125	African American/Afro-Caribbean	0.003	13439
+CYP2D6	*125	American	0.0	5036
+CYP2D6	*125	Central/South Asian	0.0	7008
+CYP2D6	*125	East Asian	0.0	21506
+CYP2D6	*125	European	0.0	136685
+CYP2D6	*125	Latino		9347
+CYP2D6	*125	Near Eastern		3254
+CYP2D6	*125	Oceanian		999
+CYP2D6	*125	Sub-Saharan African	0.003	3895
+CYP2D6	*126	African American/Afro-Caribbean		13439
+CYP2D6	*126	American		5036
+CYP2D6	*126	Central/South Asian		7008
+CYP2D6	*126	East Asian		21506
+CYP2D6	*126	European		136685
+CYP2D6	*126	Latino		9347
+CYP2D6	*126	Near Eastern		3254
+CYP2D6	*126	Oceanian		999
+CYP2D6	*126	Sub-Saharan African		3895
+CYP2D6	*127	African American/Afro-Caribbean		13439
+CYP2D6	*127	American		5036
+CYP2D6	*127	Central/South Asian		7008
+CYP2D6	*127	East Asian		21506
+CYP2D6	*127	European		136685
+CYP2D6	*127	Latino		9347
+CYP2D6	*127	Near Eastern		3254
+CYP2D6	*127	Oceanian		999
+CYP2D6	*127	Sub-Saharan African		3895
+CYP2D6	*128	African American/Afro-Caribbean		13439
+CYP2D6	*128	American		5036
+CYP2D6	*128	Central/South Asian		7008
+CYP2D6	*128	East Asian		21506
+CYP2D6	*128	European		136685
+CYP2D6	*128	Latino		9347
+CYP2D6	*128	Near Eastern		3254
+CYP2D6	*128	Oceanian		999
+CYP2D6	*128	Sub-Saharan African		3895
+CYP2D6	*129	African American/Afro-Caribbean		13439
+CYP2D6	*129	American		5036
+CYP2D6	*129	Central/South Asian		7008
+CYP2D6	*129	East Asian		21506
+CYP2D6	*129	European		136685
+CYP2D6	*129	Latino		9347
+CYP2D6	*129	Near Eastern		3254
+CYP2D6	*129	Oceanian		999
+CYP2D6	*129	Sub-Saharan African		3895
+CYP2D6	*13	African American/Afro-Caribbean	0.000562724	12165
+CYP2D6	*13	American	0.001	5036
+CYP2D6	*13	Central/South Asian	0.00074228394	4208
+CYP2D6	*13	East Asian	0.0012615201	21185
+CYP2D6	*13	European	0.00091628334	65090
+CYP2D6	*13	Latino		9347
+CYP2D6	*13	Near Eastern		3254
+CYP2D6	*13	Oceanian		999
+CYP2D6	*13	Sub-Saharan African	0.001	3209
+CYP2D6	*130	African American/Afro-Caribbean		13439
+CYP2D6	*130	American		5036
+CYP2D6	*130	Central/South Asian		7008
+CYP2D6	*130	East Asian		21506
+CYP2D6	*130	European		136685
+CYP2D6	*130	Latino		9347
+CYP2D6	*130	Near Eastern		3254
+CYP2D6	*130	Oceanian		999
+CYP2D6	*130	Sub-Saharan African		3895
+CYP2D6	*131	African American/Afro-Caribbean		13439
+CYP2D6	*131	American		5036
+CYP2D6	*131	Central/South Asian		7008
+CYP2D6	*131	East Asian		21506
+CYP2D6	*131	European		136685
+CYP2D6	*131	Latino		9347
+CYP2D6	*131	Near Eastern		3254
+CYP2D6	*131	Oceanian		999
+CYP2D6	*131	Sub-Saharan African		3895
+CYP2D6	*132	African American/Afro-Caribbean		13439
+CYP2D6	*132	American		5036
+CYP2D6	*132	Central/South Asian		7008
+CYP2D6	*132	East Asian		21506
+CYP2D6	*132	European		136685
+CYP2D6	*132	Latino		9347
+CYP2D6	*132	Near Eastern		3254
+CYP2D6	*132	Oceanian		999
+CYP2D6	*132	Sub-Saharan African		3895
+CYP2D6	*133	African American/Afro-Caribbean		13439
+CYP2D6	*133	American		5036
+CYP2D6	*133	Central/South Asian		7008
+CYP2D6	*133	East Asian		21506
+CYP2D6	*133	European		136685
+CYP2D6	*133	Latino		9347
+CYP2D6	*133	Near Eastern		3254
+CYP2D6	*133	Oceanian		999
+CYP2D6	*133	Sub-Saharan African		3895
+CYP2D6	*134	African American/Afro-Caribbean		13439
+CYP2D6	*134	American		5036
+CYP2D6	*134	Central/South Asian		7008
+CYP2D6	*134	East Asian		21506
+CYP2D6	*134	European		136685
+CYP2D6	*134	Latino		9347
+CYP2D6	*134	Near Eastern		3254
+CYP2D6	*134	Oceanian		999
+CYP2D6	*134	Sub-Saharan African		3895
+CYP2D6	*135	African American/Afro-Caribbean		13439
+CYP2D6	*135	American		5036
+CYP2D6	*135	Central/South Asian		7008
+CYP2D6	*135	East Asian		21506
+CYP2D6	*135	European		136685
+CYP2D6	*135	Latino		9347
+CYP2D6	*135	Near Eastern		3254
+CYP2D6	*135	Oceanian		999
+CYP2D6	*135	Sub-Saharan African		3895
+CYP2D6	*136	African American/Afro-Caribbean		13439
+CYP2D6	*136	American		5036
+CYP2D6	*136	Central/South Asian		7008
+CYP2D6	*136	East Asian		21506
+CYP2D6	*136	European		136685
+CYP2D6	*136	Latino		9347
+CYP2D6	*136	Near Eastern		3254
+CYP2D6	*136	Oceanian		999
+CYP2D6	*136	Sub-Saharan African		3895
+CYP2D6	*137	African American/Afro-Caribbean		13439
+CYP2D6	*137	American		5036
+CYP2D6	*137	Central/South Asian		7008
+CYP2D6	*137	East Asian		21506
+CYP2D6	*137	European		136685
+CYP2D6	*137	Latino		9347
+CYP2D6	*137	Near Eastern		3254
+CYP2D6	*137	Oceanian		999
+CYP2D6	*137	Sub-Saharan African		3895
+CYP2D6	*138	African American/Afro-Caribbean		13439
+CYP2D6	*138	American		5036
+CYP2D6	*138	Central/South Asian		7008
+CYP2D6	*138	East Asian		21506
+CYP2D6	*138	European		136685
+CYP2D6	*138	Latino		9347
+CYP2D6	*138	Near Eastern		3254
+CYP2D6	*138	Oceanian		999
+CYP2D6	*138	Sub-Saharan African		3895
+CYP2D6	*139	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*139	American	0.0	5036
+CYP2D6	*139	Central/South Asian	0.001	7008
+CYP2D6	*139	East Asian	0.0	21506
+CYP2D6	*139	European	0.0	136685
+CYP2D6	*139	Latino		9347
+CYP2D6	*139	Near Eastern		3254
+CYP2D6	*139	Oceanian		999
+CYP2D6	*139	Sub-Saharan African	0.001	3895
+CYP2D6	*14	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*14	American	0.0	5036
+CYP2D6	*14	Central/South Asian	0.0	7008
+CYP2D6	*14	East Asian	0.004713944	21506
+CYP2D6	*14	European	0.0	136685
+CYP2D6	*14	Latino	0.0	9347
+CYP2D6	*14	Near Eastern		3254
+CYP2D6	*14	Oceanian	0.0	999
+CYP2D6	*14	Sub-Saharan African	0.0	3895
+CYP2D6	*140	African American/Afro-Caribbean		13439
+CYP2D6	*140	American		5036
+CYP2D6	*140	Central/South Asian		7008
+CYP2D6	*140	East Asian		21506
+CYP2D6	*140	European		136685
+CYP2D6	*140	Latino		9347
+CYP2D6	*140	Near Eastern		3254
+CYP2D6	*140	Oceanian		999
+CYP2D6	*140	Sub-Saharan African		3895
+CYP2D6	*141	African American/Afro-Caribbean		13439
+CYP2D6	*141	American		5036
+CYP2D6	*141	Central/South Asian		7008
+CYP2D6	*141	East Asian		21506
+CYP2D6	*141	European		136685
+CYP2D6	*141	Latino		9347
+CYP2D6	*141	Near Eastern		3254
+CYP2D6	*141	Oceanian		999
+CYP2D6	*141	Sub-Saharan African		3895
+CYP2D6	*142	African American/Afro-Caribbean		13439
+CYP2D6	*142	American		5036
+CYP2D6	*142	Central/South Asian		7008
+CYP2D6	*142	East Asian		21506
+CYP2D6	*142	European		136685
+CYP2D6	*142	Latino		9347
+CYP2D6	*142	Near Eastern		3254
+CYP2D6	*142	Oceanian		999
+CYP2D6	*142	Sub-Saharan African		3895
+CYP2D6	*143	African American/Afro-Caribbean		13439
+CYP2D6	*143	American		5036
+CYP2D6	*143	Central/South Asian		7008
+CYP2D6	*143	East Asian		21506
+CYP2D6	*143	European		136685
+CYP2D6	*143	Latino		9347
+CYP2D6	*143	Near Eastern		3254
+CYP2D6	*143	Oceanian		999
+CYP2D6	*143	Sub-Saharan African		3895
+CYP2D6	*144	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*144	American	0.0	5036
+CYP2D6	*144	Central/South Asian	0.0	7008
+CYP2D6	*144	East Asian	0.001	21506
+CYP2D6	*144	European	0.0	136685
+CYP2D6	*144	Latino		9347
+CYP2D6	*144	Near Eastern		3254
+CYP2D6	*144	Oceanian		999
+CYP2D6	*144	Sub-Saharan African	0.0	3895
+CYP2D6	*145	African American/Afro-Caribbean		13439
+CYP2D6	*145	American		5036
+CYP2D6	*145	Central/South Asian		7008
+CYP2D6	*145	East Asian		21506
+CYP2D6	*145	European		136685
+CYP2D6	*145	Latino		9347
+CYP2D6	*145	Near Eastern		3254
+CYP2D6	*145	Oceanian		999
+CYP2D6	*145	Sub-Saharan African		3895
+CYP2D6	*146	African American/Afro-Caribbean		13439
+CYP2D6	*146	American		5036
+CYP2D6	*146	Central/South Asian		7008
+CYP2D6	*146	East Asian		21506
+CYP2D6	*146	European		136685
+CYP2D6	*146	Latino		9347
+CYP2D6	*146	Near Eastern		3254
+CYP2D6	*146	Oceanian		999
+CYP2D6	*146	Sub-Saharan African		3895
+CYP2D6	*146x2	African American/Afro-Caribbean		12165
+CYP2D6	*146x2	American		5036
+CYP2D6	*146x2	Central/South Asian		4208
+CYP2D6	*146x2	East Asian		21185
+CYP2D6	*146x2	European		65090
+CYP2D6	*146x2	Latino		9347
+CYP2D6	*146x2	Near Eastern		3254
+CYP2D6	*146x2	Oceanian		999
+CYP2D6	*146x2	Sub-Saharan African	0.00052	3209
+CYP2D6	*147	African American/Afro-Caribbean		13439
+CYP2D6	*147	American		5036
+CYP2D6	*147	Central/South Asian		7008
+CYP2D6	*147	East Asian		21506
+CYP2D6	*147	European		136685
+CYP2D6	*147	Latino		9347
+CYP2D6	*147	Near Eastern		3254
+CYP2D6	*147	Oceanian		999
+CYP2D6	*147	Sub-Saharan African		3895
+CYP2D6	*148	African American/Afro-Caribbean		13439
+CYP2D6	*148	American		5036
+CYP2D6	*148	Central/South Asian		7008
+CYP2D6	*148	East Asian		21506
+CYP2D6	*148	European		136685
+CYP2D6	*148	Latino		9347
+CYP2D6	*148	Near Eastern		3254
+CYP2D6	*148	Oceanian		999
+CYP2D6	*148	Sub-Saharan African		3895
+CYP2D6	*149	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*149	American	0.0	5036
+CYP2D6	*149	Central/South Asian	0.0	7008
+CYP2D6	*149	East Asian	0.001	21506
+CYP2D6	*149	European	0.0	136685
+CYP2D6	*149	Latino		9347
+CYP2D6	*149	Near Eastern		3254
+CYP2D6	*149	Oceanian		999
+CYP2D6	*149	Sub-Saharan African	0.0026	3895
+CYP2D6	*15	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*15	American	0.0009130435	5036
+CYP2D6	*15	Central/South Asian	0.0	7008
+CYP2D6	*15	East Asian	9.106044e-05	21506
+CYP2D6	*15	European	0.0004858789	136685
+CYP2D6	*15	Latino	0.0	9347
+CYP2D6	*15	Near Eastern	0.0	3254
+CYP2D6	*15	Oceanian	0.0	999
+CYP2D6	*15	Sub-Saharan African	0.0023071566	3895
+CYP2D6	*152	African American/Afro-Caribbean		13439
+CYP2D6	*152	American		5036
+CYP2D6	*152	Central/South Asian		7008
+CYP2D6	*152	East Asian		21506
+CYP2D6	*152	European		136685
+CYP2D6	*152	Latino		9347
+CYP2D6	*152	Near Eastern		3254
+CYP2D6	*152	Oceanian		999
+CYP2D6	*152	Sub-Saharan African	0.00052	3895
+CYP2D6	*153	African American/Afro-Caribbean		13439
+CYP2D6	*153	American		5036
+CYP2D6	*153	Central/South Asian		7008
+CYP2D6	*153	East Asian		21506
+CYP2D6	*153	European		136685
+CYP2D6	*153	Latino		9347
+CYP2D6	*153	Near Eastern		3254
+CYP2D6	*153	Oceanian		999
+CYP2D6	*153	Sub-Saharan African	0.00052	3895
+CYP2D6	*154	African American/Afro-Caribbean		13439
+CYP2D6	*154	American		5036
+CYP2D6	*154	Central/South Asian		7008
+CYP2D6	*154	East Asian		21506
+CYP2D6	*154	European		136685
+CYP2D6	*154	Latino		9347
+CYP2D6	*154	Near Eastern		3254
+CYP2D6	*154	Oceanian		999
+CYP2D6	*154	Sub-Saharan African	0.00052	3895
+CYP2D6	*155	African American/Afro-Caribbean		13439
+CYP2D6	*155	American		5036
+CYP2D6	*155	Central/South Asian		7008
+CYP2D6	*155	East Asian		21506
+CYP2D6	*155	European		136685
+CYP2D6	*155	Latino		9347
+CYP2D6	*155	Near Eastern		3254
+CYP2D6	*155	Oceanian		999
+CYP2D6	*155	Sub-Saharan African	0.00104	3895
+CYP2D6	*156	African American/Afro-Caribbean		13439
+CYP2D6	*156	American		5036
+CYP2D6	*156	Central/South Asian		7008
+CYP2D6	*156	East Asian		21506
+CYP2D6	*156	European		136685
+CYP2D6	*156	Latino		9347
+CYP2D6	*156	Near Eastern		3254
+CYP2D6	*156	Oceanian		999
+CYP2D6	*156	Sub-Saharan African	0.00104	3895
+CYP2D6	*157	African American/Afro-Caribbean		13439
+CYP2D6	*157	American		5036
+CYP2D6	*157	Central/South Asian		7008
+CYP2D6	*157	East Asian		21506
+CYP2D6	*157	European		136685
+CYP2D6	*157	Latino		9347
+CYP2D6	*157	Near Eastern		3254
+CYP2D6	*157	Oceanian		999
+CYP2D6	*157	Sub-Saharan African	0.00052	3895
+CYP2D6	*158	African American/Afro-Caribbean		13439
+CYP2D6	*158	American		5036
+CYP2D6	*158	Central/South Asian		7008
+CYP2D6	*158	East Asian		21506
+CYP2D6	*158	European		136685
+CYP2D6	*158	Latino		9347
+CYP2D6	*158	Near Eastern		3254
+CYP2D6	*158	Oceanian		999
+CYP2D6	*158	Sub-Saharan African	0.00208	3895
+CYP2D6	*159	African American/Afro-Caribbean		13439
+CYP2D6	*159	American		5036
+CYP2D6	*159	Central/South Asian		7008
+CYP2D6	*159	East Asian		21506
+CYP2D6	*159	European		136685
+CYP2D6	*159	Latino		9347
+CYP2D6	*159	Near Eastern		3254
+CYP2D6	*159	Oceanian		999
+CYP2D6	*159	Sub-Saharan African	0.00052	3895
+CYP2D6	*160	African American/Afro-Caribbean		13439
+CYP2D6	*160	American		5036
+CYP2D6	*160	Central/South Asian		7008
+CYP2D6	*160	East Asian		21506
+CYP2D6	*160	European		136685
+CYP2D6	*160	Latino		9347
+CYP2D6	*160	Near Eastern		3254
+CYP2D6	*160	Oceanian		999
+CYP2D6	*160	Sub-Saharan African	0.00052	3895
+CYP2D6	*161	African American/Afro-Caribbean		13439
+CYP2D6	*161	American		5036
+CYP2D6	*161	Central/South Asian		7008
+CYP2D6	*161	East Asian		21506
+CYP2D6	*161	European		136685
+CYP2D6	*161	Latino		9347
+CYP2D6	*161	Near Eastern		3254
+CYP2D6	*161	Oceanian		999
+CYP2D6	*161	Sub-Saharan African	0.00208	3895
+CYP2D6	*162	African American/Afro-Caribbean		13439
+CYP2D6	*162	American		5036
+CYP2D6	*162	Central/South Asian		7008
+CYP2D6	*162	East Asian		21506
+CYP2D6	*162	European		136685
+CYP2D6	*162	Latino		9347
+CYP2D6	*162	Near Eastern		3254
+CYP2D6	*162	Oceanian		999
+CYP2D6	*162	Sub-Saharan African	0.00052	3895
+CYP2D6	*163	African American/Afro-Caribbean		13439
+CYP2D6	*163	American		5036
+CYP2D6	*163	Central/South Asian		7008
+CYP2D6	*163	East Asian		21506
+CYP2D6	*163	European		136685
+CYP2D6	*163	Latino		9347
+CYP2D6	*163	Near Eastern		3254
+CYP2D6	*163	Oceanian		999
+CYP2D6	*163	Sub-Saharan African	0.00052	3895
+CYP2D6	*17	African American/Afro-Caribbean	0.16882424	13439
+CYP2D6	*17	American	0.0052698795	5036
+CYP2D6	*17	Central/South Asian	0.0004806022	7008
+CYP2D6	*17	East Asian	9.343609e-05	21506
+CYP2D6	*17	European	0.0039216722	136685
+CYP2D6	*17	Latino	0.023261126	9347
+CYP2D6	*17	Near Eastern	0.030970177	3254
+CYP2D6	*17	Oceanian	0.0010413943	999
+CYP2D6	*17	Sub-Saharan African	0.19355686	3895
+CYP2D6	*17x2	African American/Afro-Caribbean	0.0019977347	12165
+CYP2D6	*17x2	American	0.0	5036
+CYP2D6	*17x2	Central/South Asian	0.0	4208
+CYP2D6	*17x2	East Asian	0.0	21185
+CYP2D6	*17x2	European	0.0	65090
+CYP2D6	*17x2	Latino	0.008826584	9347
+CYP2D6	*17x2	Near Eastern	0.0	3254
+CYP2D6	*17x2	Oceanian		999
+CYP2D6	*17x2	Sub-Saharan African	0.002	3209
+CYP2D6	*18	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*18	American		5036
+CYP2D6	*18	Central/South Asian		7008
+CYP2D6	*18	East Asian	0.0013486103	21506
+CYP2D6	*18	European	0.0	136685
+CYP2D6	*18	Latino		9347
+CYP2D6	*18	Near Eastern	0.0	3254
+CYP2D6	*18	Oceanian		999
+CYP2D6	*18	Sub-Saharan African		3895
+CYP2D6	*19	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*19	American		5036
+CYP2D6	*19	Central/South Asian		7008
+CYP2D6	*19	East Asian	0.0	21506
+CYP2D6	*19	European	0.0003139269	136685
+CYP2D6	*19	Latino		9347
+CYP2D6	*19	Near Eastern	0.0	3254
+CYP2D6	*19	Oceanian	0.002224	999
+CYP2D6	*19	Sub-Saharan African	0.0	3895
+CYP2D6	*1x2	African American/Afro-Caribbean	0.007974796	12165
+CYP2D6	*1x2	American	0.025994705	5036
+CYP2D6	*1x2	Central/South Asian	0.005793713	4208
+CYP2D6	*1x2	East Asian	0.0033543645	21185
+CYP2D6	*1x2	European	0.008242789	65090
+CYP2D6	*1x2	Latino	0.015091962	9347
+CYP2D6	*1x2	Near Eastern	0.031482305	3254
+CYP2D6	*1x2	Oceanian	0.118886255	999
+CYP2D6	*1x2	Sub-Saharan African	0.0057788896	3209
+CYP2D6	*1x≥3	African American/Afro-Caribbean	0.0	12165
+CYP2D6	*1x≥3	American	0.001	5036
+CYP2D6	*1x≥3	Central/South Asian	0.0	4208
+CYP2D6	*1x≥3	East Asian	0.0	21185
+CYP2D6	*1x≥3	European	0.0006873065	65090
+CYP2D6	*1x≥3	Latino	0.0005	9347
+CYP2D6	*1x≥3	Near Eastern		3254
+CYP2D6	*1x≥3	Oceanian		999
+CYP2D6	*1x≥3	Sub-Saharan African	0.002	3209
+CYP2D6	*2	African American/Afro-Caribbean	0.15468602	13439
+CYP2D6	*2	American	0.217449	5036
+CYP2D6	*2	Central/South Asian	0.27445427	7008
+CYP2D6	*2	East Asian	0.1191732	21506
+CYP2D6	*2	European	0.18536054	136685
+CYP2D6	*2	Latino	0.22684056	9347
+CYP2D6	*2	Near Eastern	0.19004925	3254
+CYP2D6	*2	Oceanian	0.0611197	999
+CYP2D6	*2	Sub-Saharan African	0.1738963	3895
+CYP2D6	*20	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*20	American	0.0	5036
+CYP2D6	*20	Central/South Asian	0.0	7008
+CYP2D6	*20	East Asian	0.00011437685	21506
+CYP2D6	*20	European	0.0	136685
+CYP2D6	*20	Latino		9347
+CYP2D6	*20	Near Eastern	0.0	3254
+CYP2D6	*20	Oceanian	0.0	999
+CYP2D6	*20	Sub-Saharan African	0.0	3895
+CYP2D6	*21	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*21	American	0.0	5036
+CYP2D6	*21	Central/South Asian	0.0	7008
+CYP2D6	*21	East Asian	0.0035356972	21506
+CYP2D6	*21	European	0.0	136685
+CYP2D6	*21	Latino		9347
+CYP2D6	*21	Near Eastern	0.0	3254
+CYP2D6	*21	Oceanian		999
+CYP2D6	*21	Sub-Saharan African	0.0	3895
+CYP2D6	*22	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*22	American	0.0	5036
+CYP2D6	*22	Central/South Asian	0.0	7008
+CYP2D6	*22	East Asian	0.0	21506
+CYP2D6	*22	European	0.003	136685
+CYP2D6	*22	Latino		9347
+CYP2D6	*22	Near Eastern	0.0	3254
+CYP2D6	*22	Oceanian		999
+CYP2D6	*22	Sub-Saharan African	0.0	3895
+CYP2D6	*23	African American/Afro-Caribbean		13439
+CYP2D6	*23	American		5036
+CYP2D6	*23	Central/South Asian		7008
+CYP2D6	*23	East Asian	0.0	21506
+CYP2D6	*23	European		136685
+CYP2D6	*23	Latino		9347
+CYP2D6	*23	Near Eastern	0.0	3254
+CYP2D6	*23	Oceanian		999
+CYP2D6	*23	Sub-Saharan African		3895
+CYP2D6	*24	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*24	American		5036
+CYP2D6	*24	Central/South Asian		7008
+CYP2D6	*24	East Asian	0.0	21506
+CYP2D6	*24	European		136685
+CYP2D6	*24	Latino		9347
+CYP2D6	*24	Near Eastern	0.0	3254
+CYP2D6	*24	Oceanian		999
+CYP2D6	*24	Sub-Saharan African		3895
+CYP2D6	*25	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*25	American		5036
+CYP2D6	*25	Central/South Asian		7008
+CYP2D6	*25	East Asian	0.0	21506
+CYP2D6	*25	European	0.0	136685
+CYP2D6	*25	Latino		9347
+CYP2D6	*25	Near Eastern	0.0	3254
+CYP2D6	*25	Oceanian	0.0	999
+CYP2D6	*25	Sub-Saharan African		3895
+CYP2D6	*26	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*26	American		5036
+CYP2D6	*26	Central/South Asian		7008
+CYP2D6	*26	East Asian	0.0	21506
+CYP2D6	*26	European	0.0	136685
+CYP2D6	*26	Latino		9347
+CYP2D6	*26	Near Eastern	0.0	3254
+CYP2D6	*26	Oceanian	0.0	999
+CYP2D6	*26	Sub-Saharan African		3895
+CYP2D6	*27	African American/Afro-Caribbean	0.003	13439
+CYP2D6	*27	American	0.003	5036
+CYP2D6	*27	Central/South Asian	0.0	7008
+CYP2D6	*27	East Asian	0.00056961953	21506
+CYP2D6	*27	European	0.0	136685
+CYP2D6	*27	Latino		9347
+CYP2D6	*27	Near Eastern	0.007	3254
+CYP2D6	*27	Oceanian		999
+CYP2D6	*27	Sub-Saharan African	0.0033542388	3895
+CYP2D6	*28	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*28	American	0.0009319079	5036
+CYP2D6	*28	Central/South Asian	0.0	7008
+CYP2D6	*28	East Asian	0.00021425438	21506
+CYP2D6	*28	European	0.004213198	136685
+CYP2D6	*28	Latino		9347
+CYP2D6	*28	Near Eastern	0.0	3254
+CYP2D6	*28	Oceanian		999
+CYP2D6	*28	Sub-Saharan African	0.0	3895
+CYP2D6	*29	African American/Afro-Caribbean	0.08743822	13439
+CYP2D6	*29	American	0.0020174354	5036
+CYP2D6	*29	Central/South Asian	0.0016065163	7008
+CYP2D6	*29	East Asian	9.7904944e-05	21506
+CYP2D6	*29	European	0.0010464214	136685
+CYP2D6	*29	Latino	0.0152478125	9347
+CYP2D6	*29	Near Eastern	0.0077560195	3254
+CYP2D6	*29	Oceanian	0.0	999
+CYP2D6	*29	Sub-Saharan African	0.10825595	3895
+CYP2D6	*29x2	African American/Afro-Caribbean	0.0010999363	12165
+CYP2D6	*29x2	American	0.0	5036
+CYP2D6	*29x2	Central/South Asian	0.0	4208
+CYP2D6	*29x2	East Asian	0.0	21185
+CYP2D6	*29x2	European	0.0	65090
+CYP2D6	*29x2	Latino	0.00018922375	9347
+CYP2D6	*29x2	Near Eastern		3254
+CYP2D6	*29x2	Oceanian		999
+CYP2D6	*29x2	Sub-Saharan African	0.003	3209
+CYP2D6	*2x2	African American/Afro-Caribbean	0.01866399	12165
+CYP2D6	*2x2	American	0.0060559562	5036
+CYP2D6	*2x2	Central/South Asian	0.0069125737	4208
+CYP2D6	*2x2	East Asian	0.0045895264	21185
+CYP2D6	*2x2	European	0.008509548	65090
+CYP2D6	*2x2	Latino	0.011836204	9347
+CYP2D6	*2x2	Near Eastern	0.03314872	3254
+CYP2D6	*2x2	Oceanian	0.0	999
+CYP2D6	*2x2	Sub-Saharan African	0.018582173	3209
+CYP2D6	*2x≥3	African American/Afro-Caribbean	0.0	12165
+CYP2D6	*2x≥3	American	0.0	5036
+CYP2D6	*2x≥3	Central/South Asian	0.0	4208
+CYP2D6	*2x≥3	East Asian	0.001	21185
+CYP2D6	*2x≥3	European	0.001	65090
+CYP2D6	*2x≥3	Latino	0.0005	9347
+CYP2D6	*2x≥3	Near Eastern		3254
+CYP2D6	*2x≥3	Oceanian		999
+CYP2D6	*2x≥3	Sub-Saharan African	0.003	3209
+CYP2D6	*3	African American/Afro-Caribbean	0.0032821998	13439
+CYP2D6	*3	American	0.000654978	5036
+CYP2D6	*3	Central/South Asian	0.0012986185	7008
+CYP2D6	*3	East Asian	5.56167e-05	21506
+CYP2D6	*3	European	0.015922716	136685
+CYP2D6	*3	Latino	0.0071793622	9347
+CYP2D6	*3	Near Eastern	0.0043491097	3254
+CYP2D6	*3	Oceanian	0.0010404624	999
+CYP2D6	*3	Sub-Saharan African	0.0009698735	3895
+CYP2D6	*30	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*30	American		5036
+CYP2D6	*30	Central/South Asian		7008
+CYP2D6	*30	East Asian	0.0	21506
+CYP2D6	*30	European	0.0	136685
+CYP2D6	*30	Latino		9347
+CYP2D6	*30	Near Eastern	0.0	3254
+CYP2D6	*30	Oceanian	0.0	999
+CYP2D6	*30	Sub-Saharan African	0.0	3895
+CYP2D6	*31	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*31	American	0.006	5036
+CYP2D6	*31	Central/South Asian	0.0	7008
+CYP2D6	*31	East Asian	0.0	21506
+CYP2D6	*31	European	0.001476514	136685
+CYP2D6	*31	Latino	0.007475	9347
+CYP2D6	*31	Near Eastern	0.0	3254
+CYP2D6	*31	Oceanian	0.0	999
+CYP2D6	*31	Sub-Saharan African	0.0	3895
+CYP2D6	*32	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*32	American	0.0	5036
+CYP2D6	*32	Central/South Asian	0.002	7008
+CYP2D6	*32	East Asian	0.0	21506
+CYP2D6	*32	European	0.003	136685
+CYP2D6	*32	Latino		9347
+CYP2D6	*32	Near Eastern	0.0	3254
+CYP2D6	*32	Oceanian		999
+CYP2D6	*32	Sub-Saharan African	0.0004385813	3895
+CYP2D6	*33	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*33	American	0.0022216009	5036
+CYP2D6	*33	Central/South Asian	0.002	7008
+CYP2D6	*33	East Asian	0.00021425438	21506
+CYP2D6	*33	European	0.009507331	136685
+CYP2D6	*33	Latino		9347
+CYP2D6	*33	Near Eastern	0.0	3254
+CYP2D6	*33	Oceanian		999
+CYP2D6	*33	Sub-Saharan African	0.0	3895
+CYP2D6	*34	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*34	American	0.0	5036
+CYP2D6	*34	Central/South Asian	0.0	7008
+CYP2D6	*34	East Asian	0.008890849	21506
+CYP2D6	*34	European	0.010744718	136685
+CYP2D6	*34	Latino	0.0005	9347
+CYP2D6	*34	Near Eastern		3254
+CYP2D6	*34	Oceanian	0.0018	999
+CYP2D6	*34	Sub-Saharan African	0.001	3895
+CYP2D6	*35	African American/Afro-Caribbean	0.008867127	13439
+CYP2D6	*35	American	0.011335291	5036
+CYP2D6	*35	Central/South Asian	0.008267974	7008
+CYP2D6	*35	East Asian	0.0005036332	21506
+CYP2D6	*35	European	0.05468046	136685
+CYP2D6	*35	Latino	0.026583293	9347
+CYP2D6	*35	Near Eastern	0.022185262	3254
+CYP2D6	*35	Oceanian	0.003691906	999
+CYP2D6	*35	Sub-Saharan African	0.0	3895
+CYP2D6	*35x2	African American/Afro-Caribbean	9.041316e-05	12165
+CYP2D6	*35x2	American	0.00020282187	5036
+CYP2D6	*35x2	Central/South Asian	0.0	4208
+CYP2D6	*35x2	East Asian	0.0	21185
+CYP2D6	*35x2	European	0.00057484733	65090
+CYP2D6	*35x2	Latino	0.00093648373	9347
+CYP2D6	*35x2	Near Eastern	0.0	3254
+CYP2D6	*35x2	Oceanian		999
+CYP2D6	*35x2	Sub-Saharan African	0.0	3209
+CYP2D6	*36	African American/Afro-Caribbean	0.005231697	13439
+CYP2D6	*36	American	0.0	5036
+CYP2D6	*36	Central/South Asian	0.0	7008
+CYP2D6	*36	East Asian	0.011395853	21506
+CYP2D6	*36	European	0.00017518068	136685
+CYP2D6	*36	Latino	0.002	9347
+CYP2D6	*36	Near Eastern	0.0	3254
+CYP2D6	*36	Oceanian	0.0	999
+CYP2D6	*36	Sub-Saharan African	0.004	3895
+CYP2D6	*36x2	African American/Afro-Caribbean	9.2301394e-05	12165
+CYP2D6	*36x2	American	0.0	5036
+CYP2D6	*36x2	Central/South Asian	0.0	4208
+CYP2D6	*36x2	East Asian	0.004052432	21185
+CYP2D6	*36x2	European	0.0	65090
+CYP2D6	*36x2	Latino	0.0005	9347
+CYP2D6	*36x2	Near Eastern		3254
+CYP2D6	*36x2	Oceanian		999
+CYP2D6	*36x2	Sub-Saharan African	0.0	3209
+CYP2D6	*37	African American/Afro-Caribbean		13439
+CYP2D6	*37	American		5036
+CYP2D6	*37	Central/South Asian		7008
+CYP2D6	*37	East Asian	0.0	21506
+CYP2D6	*37	European		136685
+CYP2D6	*37	Latino		9347
+CYP2D6	*37	Near Eastern	0.0	3254
+CYP2D6	*37	Oceanian		999
+CYP2D6	*37	Sub-Saharan African		3895
+CYP2D6	*38	African American/Afro-Caribbean		13439
+CYP2D6	*38	American		5036
+CYP2D6	*38	Central/South Asian		7008
+CYP2D6	*38	East Asian	0.0	21506
+CYP2D6	*38	European	0.0	136685
+CYP2D6	*38	Latino		9347
+CYP2D6	*38	Near Eastern	0.0	3254
+CYP2D6	*38	Oceanian		999
+CYP2D6	*38	Sub-Saharan African		3895
+CYP2D6	*39	African American/Afro-Caribbean	0.020066908	13439
+CYP2D6	*39	American	0.001	5036
+CYP2D6	*39	Central/South Asian	0.0033921853	7008
+CYP2D6	*39	East Asian	0.0056442493	21506
+CYP2D6	*39	European	0.014010031	136685
+CYP2D6	*39	Latino	0.008	9347
+CYP2D6	*39	Near Eastern	0.026844444	3254
+CYP2D6	*39	Oceanian	0.0063141957	999
+CYP2D6	*39	Sub-Saharan African	0.00080620806	3895
+CYP2D6	*3x2	African American/Afro-Caribbean	0.0	12165
+CYP2D6	*3x2	American		5036
+CYP2D6	*3x2	Central/South Asian		4208
+CYP2D6	*3x2	East Asian		21185
+CYP2D6	*3x2	European	0.0001	65090
+CYP2D6	*3x2	Latino	0.0005	9347
+CYP2D6	*3x2	Near Eastern		3254
+CYP2D6	*3x2	Oceanian		999
+CYP2D6	*3x2	Sub-Saharan African		3209
+CYP2D6	*4	African American/Afro-Caribbean	0.048111428	13439
+CYP2D6	*4	American	0.10194215	5036
+CYP2D6	*4	Central/South Asian	0.089567736	7008
+CYP2D6	*4	East Asian	0.005269325	21506
+CYP2D6	*4	European	0.1848476	136685
+CYP2D6	*4	Latino	0.12051356	9347
+CYP2D6	*4	Near Eastern	0.11405941	3254
+CYP2D6	*4	Oceanian	0.017797798	999
+CYP2D6	*4	Sub-Saharan African	0.028676093	3895
+CYP2D6	*40	African American/Afro-Caribbean	0.004642406	13439
+CYP2D6	*40	American	0.0	5036
+CYP2D6	*40	Central/South Asian	0.0	7008
+CYP2D6	*40	East Asian	0.0	21506
+CYP2D6	*40	European	0.00069944287	136685
+CYP2D6	*40	Latino		9347
+CYP2D6	*40	Near Eastern	0.0	3254
+CYP2D6	*40	Oceanian	0.0	999
+CYP2D6	*40	Sub-Saharan African	0.013845487	3895
+CYP2D6	*41	African American/Afro-Caribbean	0.037086975	13439
+CYP2D6	*41	American	0.027095573	5036
+CYP2D6	*41	Central/South Asian	0.11927969	7008
+CYP2D6	*41	East Asian	0.023172446	21506
+CYP2D6	*41	European	0.09237511	136685
+CYP2D6	*41	Latino	0.051015634	9347
+CYP2D6	*41	Near Eastern	0.15358411	3254
+CYP2D6	*41	Oceanian	0.032435685	999
+CYP2D6	*41	Sub-Saharan African	0.044932652	3895
+CYP2D6	*41x2	African American/Afro-Caribbean	0.00059508317	12165
+CYP2D6	*41x2	American	0.0	5036
+CYP2D6	*41x2	Central/South Asian	0.00049214147	4208
+CYP2D6	*41x2	East Asian	0.00022746579	21185
+CYP2D6	*41x2	European	0.00033715033	65090
+CYP2D6	*41x2	Latino	8.218229e-05	9347
+CYP2D6	*41x2	Near Eastern	0.004381261	3254
+CYP2D6	*41x2	Oceanian	0.0	999
+CYP2D6	*41x2	Sub-Saharan African	0.00042204256	3209
+CYP2D6	*41x3	African American/Afro-Caribbean		12165
+CYP2D6	*41x3	American		5036
+CYP2D6	*41x3	Central/South Asian		4208
+CYP2D6	*41x3	East Asian		21185
+CYP2D6	*41x3	European		65090
+CYP2D6	*41x3	Latino		9347
+CYP2D6	*41x3	Near Eastern		3254
+CYP2D6	*41x3	Oceanian		999
+CYP2D6	*41x3	Sub-Saharan African		3209
+CYP2D6	*42	African American/Afro-Caribbean	0.0036646896	13439
+CYP2D6	*42	American	0.0	5036
+CYP2D6	*42	Central/South Asian	0.00077314815	7008
+CYP2D6	*42	East Asian	0.0	21506
+CYP2D6	*42	European	0.0	136685
+CYP2D6	*42	Latino		9347
+CYP2D6	*42	Near Eastern	0.0	3254
+CYP2D6	*42	Oceanian		999
+CYP2D6	*42	Sub-Saharan African	0.001	3895
+CYP2D6	*43	African American/Afro-Caribbean	0.006397251	13439
+CYP2D6	*43	American	0.0	5036
+CYP2D6	*43	Central/South Asian	0.01	7008
+CYP2D6	*43	East Asian	0.00038300423	21506
+CYP2D6	*43	European	0.00058934913	136685
+CYP2D6	*43	Latino		9347
+CYP2D6	*43	Near Eastern	0.003	3254
+CYP2D6	*43	Oceanian	0.002	999
+CYP2D6	*43	Sub-Saharan African	0.0100665875	3895
+CYP2D6	*43x2	African American/Afro-Caribbean	0.0	12165
+CYP2D6	*43x2	American	0.001	5036
+CYP2D6	*43x2	Central/South Asian	0.0	4208
+CYP2D6	*43x2	East Asian	0.0	21185
+CYP2D6	*43x2	European	0.0	65090
+CYP2D6	*43x2	Latino		9347
+CYP2D6	*43x2	Near Eastern		3254
+CYP2D6	*43x2	Oceanian		999
+CYP2D6	*43x2	Sub-Saharan African	0.001	3209
+CYP2D6	*44	African American/Afro-Caribbean		13439
+CYP2D6	*44	American		5036
+CYP2D6	*44	Central/South Asian		7008
+CYP2D6	*44	East Asian	0.00041258382	21506
+CYP2D6	*44	European	0.0	136685
+CYP2D6	*44	Latino		9347
+CYP2D6	*44	Near Eastern	0.0	3254
+CYP2D6	*44	Oceanian		999
+CYP2D6	*44	Sub-Saharan African		3895
+CYP2D6	*45	African American/Afro-Caribbean	0.05011446	13439
+CYP2D6	*45	American	0.003	5036
+CYP2D6	*45	Central/South Asian	0.0	7008
+CYP2D6	*45	East Asian	0.0	21506
+CYP2D6	*45	European	0.0	136685
+CYP2D6	*45	Latino		9347
+CYP2D6	*45	Near Eastern	0.0	3254
+CYP2D6	*45	Oceanian		999
+CYP2D6	*45	Sub-Saharan African	0.038135953	3895
+CYP2D6	*45x2	African American/Afro-Caribbean	0.0010954796	12165
+CYP2D6	*45x2	American	0.0	5036
+CYP2D6	*45x2	Central/South Asian	0.0	4208
+CYP2D6	*45x2	East Asian	0.0	21185
+CYP2D6	*45x2	European	0.0	65090
+CYP2D6	*45x2	Latino	0.0	9347
+CYP2D6	*45x2	Near Eastern		3254
+CYP2D6	*45x2	Oceanian		999
+CYP2D6	*45x2	Sub-Saharan African	0.001	3209
+CYP2D6	*46	African American/Afro-Caribbean	0.010738235	13439
+CYP2D6	*46	American	0.001	5036
+CYP2D6	*46	Central/South Asian	0.0	7008
+CYP2D6	*46	East Asian	0.0	21506
+CYP2D6	*46	European	0.0	136685
+CYP2D6	*46	Latino		9347
+CYP2D6	*46	Near Eastern	0.003	3254
+CYP2D6	*46	Oceanian		999
+CYP2D6	*46	Sub-Saharan African	0.004215873	3895
+CYP2D6	*47	African American/Afro-Caribbean		13439
+CYP2D6	*47	American		5036
+CYP2D6	*47	Central/South Asian		7008
+CYP2D6	*47	East Asian	0.0003937946	21506
+CYP2D6	*47	European		136685
+CYP2D6	*47	Latino		9347
+CYP2D6	*47	Near Eastern	0.0	3254
+CYP2D6	*47	Oceanian		999
+CYP2D6	*47	Sub-Saharan African		3895
+CYP2D6	*48	African American/Afro-Caribbean		13439
+CYP2D6	*48	American		5036
+CYP2D6	*48	Central/South Asian		7008
+CYP2D6	*48	East Asian	0.00024301164	21506
+CYP2D6	*48	European		136685
+CYP2D6	*48	Latino		9347
+CYP2D6	*48	Near Eastern	0.0	3254
+CYP2D6	*48	Oceanian		999
+CYP2D6	*48	Sub-Saharan African		3895
+CYP2D6	*49	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*49	American	0.0	5036
+CYP2D6	*49	Central/South Asian	0.0	7008
+CYP2D6	*49	East Asian	0.009911487	21506
+CYP2D6	*49	European	0.0	136685
+CYP2D6	*49	Latino		9347
+CYP2D6	*49	Near Eastern	0.0	3254
+CYP2D6	*49	Oceanian		999
+CYP2D6	*49	Sub-Saharan African	0.0	3895
+CYP2D6	*4x2	African American/Afro-Caribbean	0.026700884	12165
+CYP2D6	*4x2	American	0.0010676404	5036
+CYP2D6	*4x2	Central/South Asian	0.00047151276	4208
+CYP2D6	*4x2	East Asian	0.0	21185
+CYP2D6	*4x2	European	0.0065507535	65090
+CYP2D6	*4x2	Latino	0.0040316023	9347
+CYP2D6	*4x2	Near Eastern	0.0032411083	3254
+CYP2D6	*4x2	Oceanian	0.0	999
+CYP2D6	*4x2	Sub-Saharan African	0.019609926	3209
+CYP2D6	*4x≥3	African American/Afro-Caribbean	0.001	12165
+CYP2D6	*4x≥3	American	0.0	5036
+CYP2D6	*4x≥3	Central/South Asian	0.0	4208
+CYP2D6	*4x≥3	East Asian	0.0	21185
+CYP2D6	*4x≥3	European	0.0	65090
+CYP2D6	*4x≥3	Latino		9347
+CYP2D6	*4x≥3	Near Eastern		3254
+CYP2D6	*4x≥3	Oceanian		999
+CYP2D6	*4x≥3	Sub-Saharan African	0.001	3209
+CYP2D6	*5	African American/Afro-Caribbean	0.054194603	12165
+CYP2D6	*5	American	0.01643337	5036
+CYP2D6	*5	Central/South Asian	0.041759778	4208
+CYP2D6	*5	East Asian	0.0482394	21185
+CYP2D6	*5	European	0.029482473	65090
+CYP2D6	*5	Latino	0.02915789	9347
+CYP2D6	*5	Near Eastern	0.018235605	3254
+CYP2D6	*5	Oceanian	0.03483003	999
+CYP2D6	*5	Sub-Saharan African	0.06219285	3209
+CYP2D6	*50	African American/Afro-Caribbean		13439
+CYP2D6	*50	American		5036
+CYP2D6	*50	Central/South Asian		7008
+CYP2D6	*50	East Asian	0.00039791822	21506
+CYP2D6	*50	European	0.0	136685
+CYP2D6	*50	Latino		9347
+CYP2D6	*50	Near Eastern	0.0	3254
+CYP2D6	*50	Oceanian		999
+CYP2D6	*50	Sub-Saharan African	0.0	3895
+CYP2D6	*51	African American/Afro-Caribbean		13439
+CYP2D6	*51	American		5036
+CYP2D6	*51	Central/South Asian		7008
+CYP2D6	*51	East Asian	0.00048685525	21506
+CYP2D6	*51	European		136685
+CYP2D6	*51	Latino		9347
+CYP2D6	*51	Near Eastern	0.0	3254
+CYP2D6	*51	Oceanian		999
+CYP2D6	*51	Sub-Saharan African		3895
+CYP2D6	*52	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*52	American	0.0	5036
+CYP2D6	*52	Central/South Asian	0.0	7008
+CYP2D6	*52	East Asian	0.0016893354	21506
+CYP2D6	*52	European	0.0	136685
+CYP2D6	*52	Latino		9347
+CYP2D6	*52	Near Eastern	0.0	3254
+CYP2D6	*52	Oceanian		999
+CYP2D6	*52	Sub-Saharan African	0.0012988754	3895
+CYP2D6	*53	African American/Afro-Caribbean		13439
+CYP2D6	*53	American		5036
+CYP2D6	*53	Central/South Asian		7008
+CYP2D6	*53	East Asian	0.00019958949	21506
+CYP2D6	*53	European		136685
+CYP2D6	*53	Latino	0.005	9347
+CYP2D6	*53	Near Eastern	0.0	3254
+CYP2D6	*53	Oceanian		999
+CYP2D6	*53	Sub-Saharan African	0.0	3895
+CYP2D6	*54	African American/Afro-Caribbean		13439
+CYP2D6	*54	American		5036
+CYP2D6	*54	Central/South Asian		7008
+CYP2D6	*54	East Asian	0.0004402299	21506
+CYP2D6	*54	European	0.0	136685
+CYP2D6	*54	Latino		9347
+CYP2D6	*54	Near Eastern	0.0	3254
+CYP2D6	*54	Oceanian		999
+CYP2D6	*54	Sub-Saharan African		3895
+CYP2D6	*55	African American/Afro-Caribbean		13439
+CYP2D6	*55	American		5036
+CYP2D6	*55	Central/South Asian		7008
+CYP2D6	*55	East Asian	0.00019958949	21506
+CYP2D6	*55	European		136685
+CYP2D6	*55	Latino		9347
+CYP2D6	*55	Near Eastern	0.0	3254
+CYP2D6	*55	Oceanian		999
+CYP2D6	*55	Sub-Saharan African		3895
+CYP2D6	*56	African American/Afro-Caribbean	0.0015748427	13439
+CYP2D6	*56	American	0.0	5036
+CYP2D6	*56	Central/South Asian	0.0	7008
+CYP2D6	*56	East Asian	0.0	21506
+CYP2D6	*56	European	0.0008093927	136685
+CYP2D6	*56	Latino		9347
+CYP2D6	*56	Near Eastern	0.0	3254
+CYP2D6	*56	Oceanian		999
+CYP2D6	*56	Sub-Saharan African	0.002	3895
+CYP2D6	*58	African American/Afro-Caribbean	0.0012297297	13439
+CYP2D6	*58	American		5036
+CYP2D6	*58	Central/South Asian		7008
+CYP2D6	*58	East Asian	0.0	21506
+CYP2D6	*58	European	0.0	136685
+CYP2D6	*58	Latino		9347
+CYP2D6	*58	Near Eastern	0.0	3254
+CYP2D6	*58	Oceanian		999
+CYP2D6	*58	Sub-Saharan African	0.0	3895
+CYP2D6	*59	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*59	American	0.001	5036
+CYP2D6	*59	Central/South Asian	0.0	7008
+CYP2D6	*59	East Asian	0.0	21506
+CYP2D6	*59	European	0.003719603	136685
+CYP2D6	*59	Latino		9347
+CYP2D6	*59	Near Eastern	0.0	3254
+CYP2D6	*59	Oceanian		999
+CYP2D6	*59	Sub-Saharan African	0.0	3895
+CYP2D6	*6	African American/Afro-Caribbean	0.0028887512	13439
+CYP2D6	*6	American	0.0025018877	5036
+CYP2D6	*6	Central/South Asian	0.00040183793	7008
+CYP2D6	*6	East Asian	0.00015815398	21506
+CYP2D6	*6	European	0.011197059	136685
+CYP2D6	*6	Latino	0.0051102643	9347
+CYP2D6	*6	Near Eastern	0.00543274	3254
+CYP2D6	*6	Oceanian	0.0	999
+CYP2D6	*6	Sub-Saharan African	0.0	3895
+CYP2D6	*60	African American/Afro-Caribbean		13439
+CYP2D6	*60	American		5036
+CYP2D6	*60	Central/South Asian		7008
+CYP2D6	*60	East Asian	0.0014483429	21506
+CYP2D6	*60	European		136685
+CYP2D6	*60	Latino		9347
+CYP2D6	*60	Near Eastern	0.0	3254
+CYP2D6	*60	Oceanian		999
+CYP2D6	*60	Sub-Saharan African		3895
+CYP2D6	*61	African American/Afro-Caribbean		12165
+CYP2D6	*61	American		5036
+CYP2D6	*61	Central/South Asian		4208
+CYP2D6	*61	East Asian	0.0	21185
+CYP2D6	*61	European		65090
+CYP2D6	*61	Latino		9347
+CYP2D6	*61	Near Eastern		3254
+CYP2D6	*61	Oceanian		999
+CYP2D6	*61	Sub-Saharan African		3209
+CYP2D6	*62	African American/Afro-Caribbean		13439
+CYP2D6	*62	American		5036
+CYP2D6	*62	Central/South Asian		7008
+CYP2D6	*62	East Asian		21506
+CYP2D6	*62	European		136685
+CYP2D6	*62	Latino		9347
+CYP2D6	*62	Near Eastern		3254
+CYP2D6	*62	Oceanian		999
+CYP2D6	*62	Sub-Saharan African		3895
+CYP2D6	*63	African American/Afro-Caribbean		12165
+CYP2D6	*63	American		5036
+CYP2D6	*63	Central/South Asian		4208
+CYP2D6	*63	East Asian	0.00028595122	21185
+CYP2D6	*63	European		65090
+CYP2D6	*63	Latino		9347
+CYP2D6	*63	Near Eastern		3254
+CYP2D6	*63	Oceanian		999
+CYP2D6	*63	Sub-Saharan African		3209
+CYP2D6	*64	African American/Afro-Caribbean		13439
+CYP2D6	*64	American		5036
+CYP2D6	*64	Central/South Asian		7008
+CYP2D6	*64	East Asian	0.0	21506
+CYP2D6	*64	European		136685
+CYP2D6	*64	Latino		9347
+CYP2D6	*64	Near Eastern	0.0	3254
+CYP2D6	*64	Oceanian		999
+CYP2D6	*64	Sub-Saharan African	0.0	3895
+CYP2D6	*65	African American/Afro-Caribbean		13439
+CYP2D6	*65	American		5036
+CYP2D6	*65	Central/South Asian		7008
+CYP2D6	*65	East Asian	0.029529046	21506
+CYP2D6	*65	European		136685
+CYP2D6	*65	Latino		9347
+CYP2D6	*65	Near Eastern	0.0	3254
+CYP2D6	*65	Oceanian		999
+CYP2D6	*65	Sub-Saharan African	0.0	3895
+CYP2D6	*68	African American/Afro-Caribbean	0.0	12165
+CYP2D6	*68	American	0.001	5036
+CYP2D6	*68	Central/South Asian	0.001	4208
+CYP2D6	*68	East Asian	0.0	21185
+CYP2D6	*68	European	0.0	65090
+CYP2D6	*68	Latino		9347
+CYP2D6	*68	Near Eastern		3254
+CYP2D6	*68	Oceanian		999
+CYP2D6	*68	Sub-Saharan African	0.0	3209
+CYP2D6	*69	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*69	American	0.0	5036
+CYP2D6	*69	Central/South Asian	0.002	7008
+CYP2D6	*69	East Asian	0.010007915	21506
+CYP2D6	*69	European	0.001	136685
+CYP2D6	*69	Latino		9347
+CYP2D6	*69	Near Eastern	0.0	3254
+CYP2D6	*69	Oceanian		999
+CYP2D6	*69	Sub-Saharan African	0.001	3895
+CYP2D6	*6x2	African American/Afro-Caribbean	6.7795685e-05	12165
+CYP2D6	*6x2	American	0.0	5036
+CYP2D6	*6x2	Central/South Asian		4208
+CYP2D6	*6x2	East Asian	0.0	21185
+CYP2D6	*6x2	European	0.0	65090
+CYP2D6	*6x2	Latino	0.00011035591	9347
+CYP2D6	*6x2	Near Eastern	0.0	3254
+CYP2D6	*6x2	Oceanian		999
+CYP2D6	*6x2	Sub-Saharan African		3209
+CYP2D6	*7	African American/Afro-Caribbean	0.0002489224	13439
+CYP2D6	*7	American	0.0030718232	5036
+CYP2D6	*7	Central/South Asian	0.0073079397	7008
+CYP2D6	*7	East Asian	7.3912495e-05	21506
+CYP2D6	*7	European	0.0005116425	136685
+CYP2D6	*7	Latino	0.0	9347
+CYP2D6	*7	Near Eastern	0.00286119	3254
+CYP2D6	*7	Oceanian	0.0	999
+CYP2D6	*7	Sub-Saharan African	0.0	3895
+CYP2D6	*70	African American/Afro-Caribbean		13439
+CYP2D6	*70	American		5036
+CYP2D6	*70	Central/South Asian		7008
+CYP2D6	*70	East Asian	0.0	21506
+CYP2D6	*70	European	0.0	136685
+CYP2D6	*70	Latino		9347
+CYP2D6	*70	Near Eastern	0.0	3254
+CYP2D6	*70	Oceanian		999
+CYP2D6	*70	Sub-Saharan African	0.0	3895
+CYP2D6	*71	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*71	American	0.0	5036
+CYP2D6	*71	Central/South Asian	0.0	7008
+CYP2D6	*71	East Asian	0.0020697587	21506
+CYP2D6	*71	European	0.0	136685
+CYP2D6	*71	Latino		9347
+CYP2D6	*71	Near Eastern	0.0	3254
+CYP2D6	*71	Oceanian	0.042666666	999
+CYP2D6	*71	Sub-Saharan African	0.0	3895
+CYP2D6	*72	African American/Afro-Caribbean		13439
+CYP2D6	*72	American		5036
+CYP2D6	*72	Central/South Asian		7008
+CYP2D6	*72	East Asian		21506
+CYP2D6	*72	European		136685
+CYP2D6	*72	Latino		9347
+CYP2D6	*72	Near Eastern		3254
+CYP2D6	*72	Oceanian		999
+CYP2D6	*72	Sub-Saharan African		3895
+CYP2D6	*73	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*73	American	0.0	5036
+CYP2D6	*73	Central/South Asian	0.0	7008
+CYP2D6	*73	East Asian	0.0	21506
+CYP2D6	*73	European	0.0	136685
+CYP2D6	*73	Latino		9347
+CYP2D6	*73	Near Eastern	0.0	3254
+CYP2D6	*73	Oceanian		999
+CYP2D6	*73	Sub-Saharan African	0.0022734273	3895
+CYP2D6	*74	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*74	American	0.0	5036
+CYP2D6	*74	Central/South Asian	0.0	7008
+CYP2D6	*74	East Asian	0.0	21506
+CYP2D6	*74	European	0.0	136685
+CYP2D6	*74	Latino		9347
+CYP2D6	*74	Near Eastern	0.0	3254
+CYP2D6	*74	Oceanian		999
+CYP2D6	*74	Sub-Saharan African	0.0013710798	3895
+CYP2D6	*75	African American/Afro-Caribbean		13439
+CYP2D6	*75	American		5036
+CYP2D6	*75	Central/South Asian		7008
+CYP2D6	*75	East Asian	0.00029222333	21506
+CYP2D6	*75	European		136685
+CYP2D6	*75	Latino		9347
+CYP2D6	*75	Near Eastern		3254
+CYP2D6	*75	Oceanian		999
+CYP2D6	*75	Sub-Saharan African		3895
+CYP2D6	*8	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*8	American	0.0010120482	5036
+CYP2D6	*8	Central/South Asian	0.0	7008
+CYP2D6	*8	East Asian	0.0	21506
+CYP2D6	*8	European	0.00022450546	136685
+CYP2D6	*8	Latino	0.0	9347
+CYP2D6	*8	Near Eastern	0.0	3254
+CYP2D6	*8	Oceanian	0.0	999
+CYP2D6	*8	Sub-Saharan African	0.0	3895
+CYP2D6	*81	African American/Afro-Caribbean		13439
+CYP2D6	*81	American		5036
+CYP2D6	*81	Central/South Asian		7008
+CYP2D6	*81	East Asian		21506
+CYP2D6	*81	European		136685
+CYP2D6	*81	Latino		9347
+CYP2D6	*81	Near Eastern		3254
+CYP2D6	*81	Oceanian		999
+CYP2D6	*81	Sub-Saharan African		3895
+CYP2D6	*82	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*82	American	0.009419355	5036
+CYP2D6	*82	Central/South Asian	0.00089590444	7008
+CYP2D6	*82	East Asian	0.0	21506
+CYP2D6	*82	European	0.0	136685
+CYP2D6	*82	Latino	0.021	9347
+CYP2D6	*82	Near Eastern	0.0	3254
+CYP2D6	*82	Oceanian		999
+CYP2D6	*82	Sub-Saharan African	0.0	3895
+CYP2D6	*83	African American/Afro-Caribbean		13439
+CYP2D6	*83	American		5036
+CYP2D6	*83	Central/South Asian		7008
+CYP2D6	*83	East Asian		21506
+CYP2D6	*83	European		136685
+CYP2D6	*83	Latino		9347
+CYP2D6	*83	Near Eastern		3254
+CYP2D6	*83	Oceanian		999
+CYP2D6	*83	Sub-Saharan African		3895
+CYP2D6	*84	African American/Afro-Caribbean	0.003	13439
+CYP2D6	*84	American	0.0	5036
+CYP2D6	*84	Central/South Asian	0.0	7008
+CYP2D6	*84	East Asian	0.0	21506
+CYP2D6	*84	European	0.0	136685
+CYP2D6	*84	Latino		9347
+CYP2D6	*84	Near Eastern		3254
+CYP2D6	*84	Oceanian		999
+CYP2D6	*84	Sub-Saharan African	0.001	3895
+CYP2D6	*85	African American/Afro-Caribbean		13439
+CYP2D6	*85	American		5036
+CYP2D6	*85	Central/South Asian		7008
+CYP2D6	*85	East Asian	0.0	21506
+CYP2D6	*85	European		136685
+CYP2D6	*85	Latino		9347
+CYP2D6	*85	Near Eastern		3254
+CYP2D6	*85	Oceanian		999
+CYP2D6	*85	Sub-Saharan African		3895
+CYP2D6	*86	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*86	American	0.0	5036
+CYP2D6	*86	Central/South Asian	0.021387372	7008
+CYP2D6	*86	East Asian	0.0001941358	21506
+CYP2D6	*86	European	0.0	136685
+CYP2D6	*86	Latino		9347
+CYP2D6	*86	Near Eastern		3254
+CYP2D6	*86	Oceanian		999
+CYP2D6	*86	Sub-Saharan African	0.0	3895
+CYP2D6	*87	African American/Afro-Caribbean		13439
+CYP2D6	*87	American		5036
+CYP2D6	*87	Central/South Asian		7008
+CYP2D6	*87	East Asian		21506
+CYP2D6	*87	European		136685
+CYP2D6	*87	Latino		9347
+CYP2D6	*87	Near Eastern		3254
+CYP2D6	*87	Oceanian		999
+CYP2D6	*87	Sub-Saharan African		3895
+CYP2D6	*88	African American/Afro-Caribbean		13439
+CYP2D6	*88	American		5036
+CYP2D6	*88	Central/South Asian		7008
+CYP2D6	*88	East Asian		21506
+CYP2D6	*88	European		136685
+CYP2D6	*88	Latino		9347
+CYP2D6	*88	Near Eastern		3254
+CYP2D6	*88	Oceanian		999
+CYP2D6	*88	Sub-Saharan African		3895
+CYP2D6	*89	African American/Afro-Caribbean		13439
+CYP2D6	*89	American		5036
+CYP2D6	*89	Central/South Asian		7008
+CYP2D6	*89	East Asian		21506
+CYP2D6	*89	European		136685
+CYP2D6	*89	Latino		9347
+CYP2D6	*89	Near Eastern		3254
+CYP2D6	*89	Oceanian		999
+CYP2D6	*89	Sub-Saharan African		3895
+CYP2D6	*9	African American/Afro-Caribbean	0.0043313783	13439
+CYP2D6	*9	American	0.007059503	5036
+CYP2D6	*9	Central/South Asian	0.0018789063	7008
+CYP2D6	*9	East Asian	0.0017375742	21506
+CYP2D6	*9	European	0.02754178	136685
+CYP2D6	*9	Latino	0.015500509	9347
+CYP2D6	*9	Near Eastern	0.0038028897	3254
+CYP2D6	*9	Oceanian	0.0	999
+CYP2D6	*9	Sub-Saharan African	0.0	3895
+CYP2D6	*90	African American/Afro-Caribbean		13439
+CYP2D6	*90	American		5036
+CYP2D6	*90	Central/South Asian		7008
+CYP2D6	*90	East Asian		21506
+CYP2D6	*90	European		136685
+CYP2D6	*90	Latino		9347
+CYP2D6	*90	Near Eastern		3254
+CYP2D6	*90	Oceanian		999
+CYP2D6	*90	Sub-Saharan African		3895
+CYP2D6	*91	African American/Afro-Caribbean		13439
+CYP2D6	*91	American		5036
+CYP2D6	*91	Central/South Asian		7008
+CYP2D6	*91	East Asian		21506
+CYP2D6	*91	European		136685
+CYP2D6	*91	Latino		9347
+CYP2D6	*91	Near Eastern		3254
+CYP2D6	*91	Oceanian		999
+CYP2D6	*91	Sub-Saharan African		3895
+CYP2D6	*92	African American/Afro-Caribbean		13439
+CYP2D6	*92	American		5036
+CYP2D6	*92	Central/South Asian		7008
+CYP2D6	*92	East Asian		21506
+CYP2D6	*92	European		136685
+CYP2D6	*92	Latino		9347
+CYP2D6	*92	Near Eastern		3254
+CYP2D6	*92	Oceanian		999
+CYP2D6	*92	Sub-Saharan African		3895
+CYP2D6	*93	African American/Afro-Caribbean		13439
+CYP2D6	*93	American		5036
+CYP2D6	*93	Central/South Asian		7008
+CYP2D6	*93	East Asian		21506
+CYP2D6	*93	European		136685
+CYP2D6	*93	Latino		9347
+CYP2D6	*93	Near Eastern		3254
+CYP2D6	*93	Oceanian		999
+CYP2D6	*93	Sub-Saharan African		3895
+CYP2D6	*94	African American/Afro-Caribbean		13439
+CYP2D6	*94	American		5036
+CYP2D6	*94	Central/South Asian		7008
+CYP2D6	*94	East Asian		21506
+CYP2D6	*94	European		136685
+CYP2D6	*94	Latino		9347
+CYP2D6	*94	Near Eastern		3254
+CYP2D6	*94	Oceanian		999
+CYP2D6	*94	Sub-Saharan African		3895
+CYP2D6	*95	African American/Afro-Caribbean		13439
+CYP2D6	*95	American		5036
+CYP2D6	*95	Central/South Asian		7008
+CYP2D6	*95	East Asian		21506
+CYP2D6	*95	European		136685
+CYP2D6	*95	Latino		9347
+CYP2D6	*95	Near Eastern		3254
+CYP2D6	*95	Oceanian		999
+CYP2D6	*95	Sub-Saharan African		3895
+CYP2D6	*96	African American/Afro-Caribbean		13439
+CYP2D6	*96	American		5036
+CYP2D6	*96	Central/South Asian		7008
+CYP2D6	*96	East Asian		21506
+CYP2D6	*96	European		136685
+CYP2D6	*96	Latino		9347
+CYP2D6	*96	Near Eastern		3254
+CYP2D6	*96	Oceanian		999
+CYP2D6	*96	Sub-Saharan African		3895
+CYP2D6	*97	African American/Afro-Caribbean		13439
+CYP2D6	*97	American		5036
+CYP2D6	*97	Central/South Asian		7008
+CYP2D6	*97	East Asian		21506
+CYP2D6	*97	European		136685
+CYP2D6	*97	Latino		9347
+CYP2D6	*97	Near Eastern		3254
+CYP2D6	*97	Oceanian		999
+CYP2D6	*97	Sub-Saharan African		3895
+CYP2D6	*98	African American/Afro-Caribbean		13439
+CYP2D6	*98	American		5036
+CYP2D6	*98	Central/South Asian		7008
+CYP2D6	*98	East Asian		21506
+CYP2D6	*98	European		136685
+CYP2D6	*98	Latino		9347
+CYP2D6	*98	Near Eastern		3254
+CYP2D6	*98	Oceanian		999
+CYP2D6	*98	Sub-Saharan African		3895
+CYP2D6	*99	African American/Afro-Caribbean	0.0	13439
+CYP2D6	*99	American	0.0	5036
+CYP2D6	*99	Central/South Asian	0.002	7008
+CYP2D6	*99	East Asian	0.0	21506
+CYP2D6	*99	European	0.0	136685
+CYP2D6	*99	Latino		9347
+CYP2D6	*99	Near Eastern		3254
+CYP2D6	*99	Oceanian		999
+CYP2D6	*99	Sub-Saharan African	0.0	3895
+CYP2D6	*9x2	African American/Afro-Caribbean	0.0	12165
+CYP2D6	*9x2	American	0.0	5036
+CYP2D6	*9x2	Central/South Asian	0.0	4208
+CYP2D6	*9x2	East Asian	0.0	21185
+CYP2D6	*9x2	European	0.000111773355	65090
+CYP2D6	*9x2	Latino	0.0	9347
+CYP2D6	*9x2	Near Eastern		3254
+CYP2D6	*9x2	Oceanian		999
+CYP2D6	*9x2	Sub-Saharan African	0.0	3209
+DPYD	c.1003G>T (*11)	African American/Afro-Caribbean		314
+DPYD	c.1003G>T (*11)	Central/South Asian	0.0	309833
+DPYD	c.1003G>T (*11)	East Asian	0.0001	205294
+DPYD	c.1003G>T (*11)	European	0.0	2365202
+DPYD	c.1003G>T (*11)	Latino	0.0	349333
+DPYD	c.1003G>T (*11)	Sub-Saharan African		1008
+DPYD	c.1024G>A	African American/Afro-Caribbean	0.0031082802	314
+DPYD	c.1024G>A	Central/South Asian	0.0	309833
+DPYD	c.1024G>A	East Asian	0.0	205294
+DPYD	c.1024G>A	European	0.0	2365202
+DPYD	c.1024G>A	Latino	0.0	349333
+DPYD	c.1024G>A	Sub-Saharan African	0.0	1008
+DPYD	c.1057C>T	African American/Afro-Caribbean		314
+DPYD	c.1057C>T	Central/South Asian		309833
+DPYD	c.1057C>T	East Asian		205294
+DPYD	c.1057C>T	European		2365202
+DPYD	c.1057C>T	Latino		349333
+DPYD	c.1057C>T	Sub-Saharan African		1008
+DPYD	c.1108A>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.1108A>G	Central/South Asian	0.00028279895	309833
+DPYD	c.1108A>G	East Asian	0.0	205294
+DPYD	c.1108A>G	European	0.0	2365202
+DPYD	c.1108A>G	Latino	0.0	349333
+DPYD	c.1108A>G	Sub-Saharan African	0.0	1008
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	African American/Afro-Caribbean	0.0031082802	314
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	Central/South Asian	0.019658487	309833
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	East Asian	0.0	205294
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	European	0.023735587	2365202
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	Latino	0.005925072	349333
+DPYD	c.1129-5923C>G, c.1236G>A (HapB3)	Sub-Saharan African	0.0	1008
+DPYD	c.1156G>T (*12)	African American/Afro-Caribbean		314
+DPYD	c.1156G>T (*12)	Central/South Asian		309833
+DPYD	c.1156G>T (*12)	East Asian		205294
+DPYD	c.1156G>T (*12)	European		2365202
+DPYD	c.1156G>T (*12)	Latino		349333
+DPYD	c.1156G>T (*12)	Sub-Saharan African		1008
+DPYD	c.1180C>T	African American/Afro-Caribbean		314
+DPYD	c.1180C>T	Central/South Asian	0.0	309833
+DPYD	c.1180C>T	East Asian	0.0	205294
+DPYD	c.1180C>T	European	0.0	2365202
+DPYD	c.1180C>T	Latino	0.0001	349333
+DPYD	c.1180C>T	Sub-Saharan African		1008
+DPYD	c.1181G>T	African American/Afro-Caribbean	0.0	314
+DPYD	c.1181G>T	Central/South Asian	0.0	309833
+DPYD	c.1181G>T	East Asian	0.0	205294
+DPYD	c.1181G>T	European	1.32841415e-05	2365202
+DPYD	c.1181G>T	Latino	0.0	349333
+DPYD	c.1181G>T	Sub-Saharan African	0.0008968254	1008
+DPYD	c.1218G>A	African American/Afro-Caribbean	0.06372611	314
+DPYD	c.1218G>A	Central/South Asian	0.00017881053	309833
+DPYD	c.1218G>A	East Asian	0.0	205294
+DPYD	c.1218G>A	European	0.0002832076	2365202
+DPYD	c.1218G>A	Latino	0.0022634026	349333
+DPYD	c.1218G>A	Sub-Saharan African	0.08245437	1008
+DPYD	c.1260T>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.1260T>A	Central/South Asian	0.0	309833
+DPYD	c.1260T>A	East Asian	0.0	205294
+DPYD	c.1260T>A	European	0.0005544641	2365202
+DPYD	c.1260T>A	Latino	0.0	349333
+DPYD	c.1260T>A	Sub-Saharan African	0.0	1008
+DPYD	c.1278G>T	African American/Afro-Caribbean		314
+DPYD	c.1278G>T	Central/South Asian	0.0	309833
+DPYD	c.1278G>T	East Asian	0.0	205294
+DPYD	c.1278G>T	European	1.3647595e-05	2365202
+DPYD	c.1278G>T	Latino	0.0	349333
+DPYD	c.1278G>T	Sub-Saharan African		1008
+DPYD	c.1294G>A	African American/Afro-Caribbean		314
+DPYD	c.1294G>A	Central/South Asian	0.0	309833
+DPYD	c.1294G>A	East Asian	0.0	205294
+DPYD	c.1294G>A	European	0.0	2365202
+DPYD	c.1294G>A	Latino	0.0001	349333
+DPYD	c.1294G>A	Sub-Saharan African		1008
+DPYD	c.1314T>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.1314T>G	Central/South Asian	0.0	309833
+DPYD	c.1314T>G	East Asian	0.00068351155	205294
+DPYD	c.1314T>G	European	0.0	2365202
+DPYD	c.1314T>G	Latino	0.0	349333
+DPYD	c.1314T>G	Sub-Saharan African	0.0	1008
+DPYD	c.1349C>T	African American/Afro-Caribbean	0.0	314
+DPYD	c.1349C>T	Central/South Asian	0.0	309833
+DPYD	c.1349C>T	East Asian	0.0	205294
+DPYD	c.1349C>T	European	0.0	2365202
+DPYD	c.1349C>T	Latino	8.888889e-05	349333
+DPYD	c.1349C>T	Sub-Saharan African	0.003892857	1008
+DPYD	c.1358C>G	African American/Afro-Caribbean	0.0030573248	314
+DPYD	c.1358C>G	Central/South Asian	0.0	309833
+DPYD	c.1358C>G	East Asian	0.0	205294
+DPYD	c.1358C>G	European	0.0	2365202
+DPYD	c.1358C>G	Latino	0.0	349333
+DPYD	c.1358C>G	Sub-Saharan African	0.002017857	1008
+DPYD	c.1371C>T	African American/Afro-Caribbean	0.015828025	314
+DPYD	c.1371C>T	Central/South Asian	8.935568e-05	309833
+DPYD	c.1371C>T	East Asian	0.0	205294
+DPYD	c.1371C>T	European	0.00017700421	2365202
+DPYD	c.1371C>T	Latino	0.00071320933	349333
+DPYD	c.1371C>T	Sub-Saharan African	0.020694444	1008
+DPYD	c.1403C>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.1403C>A	Central/South Asian	0.0	309833
+DPYD	c.1403C>A	East Asian	0.0	205294
+DPYD	c.1403C>A	European	3.9617094e-05	2365202
+DPYD	c.1403C>A	Latino	0.0	349333
+DPYD	c.1403C>A	Sub-Saharan African	0.0	1008
+DPYD	c.1475C>T	African American/Afro-Caribbean		314
+DPYD	c.1475C>T	Central/South Asian	0.0002	309833
+DPYD	c.1475C>T	East Asian	0.0	205294
+DPYD	c.1475C>T	European	0.0	2365202
+DPYD	c.1475C>T	Latino	0.0	349333
+DPYD	c.1475C>T	Sub-Saharan African		1008
+DPYD	c.1484A>G	African American/Afro-Caribbean		314
+DPYD	c.1484A>G	Central/South Asian		309833
+DPYD	c.1484A>G	East Asian		205294
+DPYD	c.1484A>G	European		2365202
+DPYD	c.1484A>G	Latino		349333
+DPYD	c.1484A>G	Sub-Saharan African		1008
+DPYD	c.1519G>A	African American/Afro-Caribbean		314
+DPYD	c.1519G>A	Central/South Asian	0.0	309833
+DPYD	c.1519G>A	East Asian	0.0	205294
+DPYD	c.1519G>A	European	1.3648505e-05	2365202
+DPYD	c.1519G>A	Latino	0.0	349333
+DPYD	c.1519G>A	Sub-Saharan African		1008
+DPYD	c.1543G>A	African American/Afro-Caribbean		314
+DPYD	c.1543G>A	Central/South Asian	0.0	309833
+DPYD	c.1543G>A	East Asian	0.0	205294
+DPYD	c.1543G>A	European	9.100371e-05	2365202
+DPYD	c.1543G>A	Latino	0.0	349333
+DPYD	c.1543G>A	Sub-Saharan African		1008
+DPYD	c.1577C>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.1577C>G	Central/South Asian	0.0	309833
+DPYD	c.1577C>G	East Asian	0.0	205294
+DPYD	c.1577C>G	European	0.0	2365202
+DPYD	c.1577C>G	Latino	0.0003390512	349333
+DPYD	c.1577C>G	Sub-Saharan African	0.0	1008
+DPYD	c.1601G>A (*4)	African American/Afro-Caribbean	0.009713376	314
+DPYD	c.1601G>A (*4)	Central/South Asian	0.008595228	309833
+DPYD	c.1601G>A (*4)	East Asian	0.0	205294
+DPYD	c.1601G>A (*4)	European	0.019760394	2365202
+DPYD	c.1601G>A (*4)	Latino	0.009438756	349333
+DPYD	c.1601G>A (*4)	Sub-Saharan African	0.0	1008
+DPYD	c.1615G>A	African American/Afro-Caribbean	0.0031082802	314
+DPYD	c.1615G>A	Central/South Asian	0.0	309833
+DPYD	c.1615G>A	East Asian	0.0	205294
+DPYD	c.1615G>A	European	1.3374884e-05	2365202
+DPYD	c.1615G>A	Latino	0.0	349333
+DPYD	c.1615G>A	Sub-Saharan African	0.0041011903	1008
+DPYD	c.1627A>G (*5)	African American/Afro-Caribbean	0.14005096	314
+DPYD	c.1627A>G (*5)	Central/South Asian	0.09372777	309833
+DPYD	c.1627A>G (*5)	East Asian	0.25466427	205294
+DPYD	c.1627A>G (*5)	European	0.19492984	2365202
+DPYD	c.1627A>G (*5)	Latino	0.3070716	349333
+DPYD	c.1627A>G (*5)	Sub-Saharan African	0.157875	1008
+DPYD	c.1679T>G (*13)	African American/Afro-Caribbean	0.0	314
+DPYD	c.1679T>G (*13)	Central/South Asian	0.0	309833
+DPYD	c.1679T>G (*13)	East Asian	0.0	205294
+DPYD	c.1679T>G (*13)	European	0.00055783015	2365202
+DPYD	c.1679T>G (*13)	Latino	0.0	349333
+DPYD	c.1679T>G (*13)	Sub-Saharan African	0.0	1008
+DPYD	c.1682G>T	African American/Afro-Caribbean		314
+DPYD	c.1682G>T	Central/South Asian	0.0001	309833
+DPYD	c.1682G>T	East Asian	0.0	205294
+DPYD	c.1682G>T	European	1.3742599e-05	2365202
+DPYD	c.1682G>T	Latino	0.0001	349333
+DPYD	c.1682G>T	Sub-Saharan African		1008
+DPYD	c.1774C>T	African American/Afro-Caribbean	0.0	314
+DPYD	c.1774C>T	Central/South Asian	0.0	309833
+DPYD	c.1774C>T	East Asian	0.0015735973	205294
+DPYD	c.1774C>T	European	1.3284529e-05	2365202
+DPYD	c.1774C>T	Latino	0.0	349333
+DPYD	c.1774C>T	Sub-Saharan African	0.0	1008
+DPYD	c.1775G>A	African American/Afro-Caribbean		314
+DPYD	c.1775G>A	Central/South Asian	0.0	309833
+DPYD	c.1775G>A	East Asian	0.0	205294
+DPYD	c.1775G>A	European	0.0	2365202
+DPYD	c.1775G>A	Latino	0.0	349333
+DPYD	c.1775G>A	Sub-Saharan African		1008
+DPYD	c.1777G>A	African American/Afro-Caribbean		314
+DPYD	c.1777G>A	Central/South Asian	0.0	309833
+DPYD	c.1777G>A	East Asian	0.0	205294
+DPYD	c.1777G>A	European	1.365011e-05	2365202
+DPYD	c.1777G>A	Latino	0.0	349333
+DPYD	c.1777G>A	Sub-Saharan African		1008
+DPYD	c.1796T>C	African American/Afro-Caribbean		314
+DPYD	c.1796T>C	Central/South Asian	0.0	309833
+DPYD	c.1796T>C	East Asian	0.0	205294
+DPYD	c.1796T>C	European	9.0990965e-05	2365202
+DPYD	c.1796T>C	Latino	0.0	349333
+DPYD	c.1796T>C	Sub-Saharan African		1008
+DPYD	c.1896T>C	African American/Afro-Caribbean	0.03187898	314
+DPYD	c.1896T>C	Central/South Asian	0.03587631	309833
+DPYD	c.1896T>C	East Asian	0.12373856	205294
+DPYD	c.1896T>C	European	0.03787994	2365202
+DPYD	c.1896T>C	Latino	0.08113257	349333
+DPYD	c.1896T>C	Sub-Saharan African	0.007970238	1008
+DPYD	c.1898delC (*3)	African American/Afro-Caribbean		314
+DPYD	c.1898delC (*3)	Central/South Asian		309833
+DPYD	c.1898delC (*3)	East Asian		205294
+DPYD	c.1898delC (*3)	European		2365202
+DPYD	c.1898delC (*3)	Latino		349333
+DPYD	c.1898delC (*3)	Sub-Saharan African		1008
+DPYD	c.1905+1G>A (*2A)	African American/Afro-Caribbean	0.0031082802	314
+DPYD	c.1905+1G>A (*2A)	Central/South Asian	0.005076194	309833
+DPYD	c.1905+1G>A (*2A)	East Asian	0.0	205294
+DPYD	c.1905+1G>A (*2A)	European	0.007917321	2365202
+DPYD	c.1905+1G>A (*2A)	Latino	0.00078298897	349333
+DPYD	c.1905+1G>A (*2A)	Sub-Saharan African	0.0	1008
+DPYD	c.1905C>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.1905C>G	Central/South Asian	0.0	309833
+DPYD	c.1905C>G	East Asian	0.0	205294
+DPYD	c.1905C>G	European	5.4979286e-05	2365202
+DPYD	c.1905C>G	Latino	0.0	349333
+DPYD	c.1905C>G	Sub-Saharan African	0.0	1008
+DPYD	c.1906A>C	African American/Afro-Caribbean		314
+DPYD	c.1906A>C	Central/South Asian	0.0	309833
+DPYD	c.1906A>C	East Asian	0.0	205294
+DPYD	c.1906A>C	European	0.0	2365202
+DPYD	c.1906A>C	Latino	0.0002	349333
+DPYD	c.1906A>C	Sub-Saharan African		1008
+DPYD	c.1990G>T	African American/Afro-Caribbean		314
+DPYD	c.1990G>T	Central/South Asian	0.0	309833
+DPYD	c.1990G>T	East Asian	0.0	205294
+DPYD	c.1990G>T	European	0.0	2365202
+DPYD	c.1990G>T	Latino	0.0	349333
+DPYD	c.1990G>T	Sub-Saharan African		1008
+DPYD	c.2021G>A	African American/Afro-Caribbean		314
+DPYD	c.2021G>A	Central/South Asian	0.0	309833
+DPYD	c.2021G>A	East Asian	0.0	205294
+DPYD	c.2021G>A	European	0.0	2365202
+DPYD	c.2021G>A	Latino	0.0	349333
+DPYD	c.2021G>A	Sub-Saharan African		1008
+DPYD	c.2161G>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.2161G>A	Central/South Asian	8.9406414e-05	309833
+DPYD	c.2161G>A	East Asian	0.0	205294
+DPYD	c.2161G>A	European	0.0001946586	2365202
+DPYD	c.2161G>A	Latino	0.00023592282	349333
+DPYD	c.2161G>A	Sub-Saharan African	0.0009821429	1008
+DPYD	c.2186C>T	African American/Afro-Caribbean		314
+DPYD	c.2186C>T	Central/South Asian	0.0	309833
+DPYD	c.2186C>T	East Asian	0.0	205294
+DPYD	c.2186C>T	European	1.364734e-05	2365202
+DPYD	c.2186C>T	Latino	0.0	349333
+DPYD	c.2186C>T	Sub-Saharan African		1008
+DPYD	c.2194G>A (*6)	African American/Afro-Caribbean	0.016	314
+DPYD	c.2194G>A (*6)	Central/South Asian	0.09505568	309833
+DPYD	c.2194G>A (*6)	East Asian	0.018249057	205294
+DPYD	c.2194G>A (*6)	European	0.044963934	2365202
+DPYD	c.2194G>A (*6)	Latino	0.027319003	349333
+DPYD	c.2194G>A (*6)	Sub-Saharan African	0.02695635	1008
+DPYD	c.2195T>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.2195T>G	Central/South Asian	0.0	309833
+DPYD	c.2195T>G	East Asian	0.0	205294
+DPYD	c.2195T>G	European	0.0	2365202
+DPYD	c.2195T>G	Latino	0.0	349333
+DPYD	c.2195T>G	Sub-Saharan African	0.0019285714	1008
+DPYD	c.2279C>T	African American/Afro-Caribbean	0.0	314
+DPYD	c.2279C>T	Central/South Asian	0.0060296794	309833
+DPYD	c.2279C>T	East Asian	0.0	205294
+DPYD	c.2279C>T	European	0.0	2365202
+DPYD	c.2279C>T	Latino	0.0	349333
+DPYD	c.2279C>T	Sub-Saharan African	0.0	1008
+DPYD	c.2303C>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.2303C>A	Central/South Asian	0.0	309833
+DPYD	c.2303C>A	East Asian	0.0018162305	205294
+DPYD	c.2303C>A	European	0.0	2365202
+DPYD	c.2303C>A	Latino	0.0	349333
+DPYD	c.2303C>A	Sub-Saharan African	0.0	1008
+DPYD	c.2336C>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.2336C>A	Central/South Asian	0.0	309833
+DPYD	c.2336C>A	East Asian	0.0010211836	205294
+DPYD	c.2336C>A	European	1.3281931e-05	2365202
+DPYD	c.2336C>A	Latino	0.0	349333
+DPYD	c.2336C>A	Sub-Saharan African	0.0	1008
+DPYD	c.2482G>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.2482G>A	Central/South Asian	8.9115194e-05	309833
+DPYD	c.2482G>A	East Asian	0.0	205294
+DPYD	c.2482G>A	European	0.0001131909	2365202
+DPYD	c.2482G>A	Latino	0.0	349333
+DPYD	c.2482G>A	Sub-Saharan African	0.0	1008
+DPYD	c.2582A>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.2582A>G	Central/South Asian	0.00029061755	309833
+DPYD	c.2582A>G	East Asian	0.0	205294
+DPYD	c.2582A>G	European	0.0	2365202
+DPYD	c.2582A>G	Latino	0.0	349333
+DPYD	c.2582A>G	Sub-Saharan African	0.0	1008
+DPYD	c.2623A>C	African American/Afro-Caribbean	0.0	314
+DPYD	c.2623A>C	Central/South Asian	0.0	309833
+DPYD	c.2623A>C	East Asian	0.00028225806	205294
+DPYD	c.2623A>C	European	0.0	2365202
+DPYD	c.2623A>C	Latino	0.0	349333
+DPYD	c.2623A>C	Sub-Saharan African	0.0	1008
+DPYD	c.2639G>T	African American/Afro-Caribbean		314
+DPYD	c.2639G>T	Central/South Asian	0.0007	309833
+DPYD	c.2639G>T	East Asian	0.0	205294
+DPYD	c.2639G>T	European	0.0	2365202
+DPYD	c.2639G>T	Latino	0.0	349333
+DPYD	c.2639G>T	Sub-Saharan African		1008
+DPYD	c.2656C>T	African American/Afro-Caribbean		314
+DPYD	c.2656C>T	Central/South Asian	0.001	309833
+DPYD	c.2656C>T	East Asian	0.0001	205294
+DPYD	c.2656C>T	European	0.00036403185	2365202
+DPYD	c.2656C>T	Latino	0.0001	349333
+DPYD	c.2656C>T	Sub-Saharan African		1008
+DPYD	c.2657G>A (*9B)	African American/Afro-Caribbean	0.0	314
+DPYD	c.2657G>A (*9B)	Central/South Asian	0.00016493561	309833
+DPYD	c.2657G>A (*9B)	East Asian	0.00032379513	205294
+DPYD	c.2657G>A (*9B)	European	1.3373986e-05	2365202
+DPYD	c.2657G>A (*9B)	Latino	0.0	349333
+DPYD	c.2657G>A (*9B)	Sub-Saharan African	0.0	1008
+DPYD	c.2846A>T	African American/Afro-Caribbean	0.0031082802	314
+DPYD	c.2846A>T	Central/South Asian	0.000640429	309833
+DPYD	c.2846A>T	East Asian	0.0	205294
+DPYD	c.2846A>T	European	0.0037400308	2365202
+DPYD	c.2846A>T	Latino	0.0020888615	349333
+DPYD	c.2846A>T	Sub-Saharan African	0.0	1008
+DPYD	c.2872A>G	African American/Afro-Caribbean		314
+DPYD	c.2872A>G	Central/South Asian	0.0	309833
+DPYD	c.2872A>G	East Asian	0.0	205294
+DPYD	c.2872A>G	European	1.364737e-05	2365202
+DPYD	c.2872A>G	Latino	0.0	349333
+DPYD	c.2872A>G	Sub-Saharan African		1008
+DPYD	c.2915A>G	African American/Afro-Caribbean	0.00922293	314
+DPYD	c.2915A>G	Central/South Asian	0.0	309833
+DPYD	c.2915A>G	East Asian	0.0	205294
+DPYD	c.2915A>G	European	0.0	2365202
+DPYD	c.2915A>G	Latino	8.924864e-05	349333
+DPYD	c.2915A>G	Sub-Saharan African	0.0	1008
+DPYD	c.2921A>T	African American/Afro-Caribbean		314
+DPYD	c.2921A>T	Central/South Asian		309833
+DPYD	c.2921A>T	East Asian		205294
+DPYD	c.2921A>T	European		2365202
+DPYD	c.2921A>T	Latino		349333
+DPYD	c.2921A>T	Sub-Saharan African		1008
+DPYD	c.2933A>G	African American/Afro-Caribbean		314
+DPYD	c.2933A>G	Central/South Asian		309833
+DPYD	c.2933A>G	East Asian		205294
+DPYD	c.2933A>G	European		2365202
+DPYD	c.2933A>G	Latino		349333
+DPYD	c.2933A>G	Sub-Saharan African		1008
+DPYD	c.295_298delTCAT (*7)	African American/Afro-Caribbean		314
+DPYD	c.295_298delTCAT (*7)	Central/South Asian	0.0	309833
+DPYD	c.295_298delTCAT (*7)	East Asian	0.0	205294
+DPYD	c.295_298delTCAT (*7)	European	0.00018195312	2365202
+DPYD	c.295_298delTCAT (*7)	Latino	0.0001	349333
+DPYD	c.295_298delTCAT (*7)	Sub-Saharan African		1008
+DPYD	c.2977C>T	African American/Afro-Caribbean	0.0	314
+DPYD	c.2977C>T	Central/South Asian	0.0	309833
+DPYD	c.2977C>T	East Asian	0.0	205294
+DPYD	c.2977C>T	European	0.0	2365202
+DPYD	c.2977C>T	Latino	0.0005154524	349333
+DPYD	c.2977C>T	Sub-Saharan African	0.0	1008
+DPYD	c.2978T>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.2978T>G	Central/South Asian	0.0	309833
+DPYD	c.2978T>G	East Asian	0.0	205294
+DPYD	c.2978T>G	European	0.0	2365202
+DPYD	c.2978T>G	Latino	0.0	349333
+DPYD	c.2978T>G	Sub-Saharan African	0.0019285714	1008
+DPYD	c.2983G>T (*10)	African American/Afro-Caribbean		314
+DPYD	c.2983G>T (*10)	Central/South Asian		309833
+DPYD	c.2983G>T (*10)	East Asian		205294
+DPYD	c.2983G>T (*10)	European		2365202
+DPYD	c.2983G>T (*10)	Latino		349333
+DPYD	c.2983G>T (*10)	Sub-Saharan African		1008
+DPYD	c.3049G>A	African American/Afro-Caribbean		314
+DPYD	c.3049G>A	Central/South Asian	0.0	309833
+DPYD	c.3049G>A	East Asian	0.0	205294
+DPYD	c.3049G>A	European	1.364737e-05	2365202
+DPYD	c.3049G>A	Latino	0.0	349333
+DPYD	c.3049G>A	Sub-Saharan African		1008
+DPYD	c.3061G>C	African American/Afro-Caribbean		314
+DPYD	c.3061G>C	Central/South Asian	0.0001	309833
+DPYD	c.3061G>C	East Asian	0.0	205294
+DPYD	c.3061G>C	European	9.0985195e-05	2365202
+DPYD	c.3061G>C	Latino	0.0	349333
+DPYD	c.3061G>C	Sub-Saharan African		1008
+DPYD	c.3067C>A	African American/Afro-Caribbean	0.044617835	314
+DPYD	c.3067C>A	Central/South Asian	0.0	309833
+DPYD	c.3067C>A	East Asian	0.0	205294
+DPYD	c.3067C>A	European	1.3283348e-05	2365202
+DPYD	c.3067C>A	Latino	0.00089275226	349333
+DPYD	c.3067C>A	Sub-Saharan African	0.034825396	1008
+DPYD	c.313G>A	African American/Afro-Caribbean		314
+DPYD	c.313G>A	Central/South Asian	0.0	309833
+DPYD	c.313G>A	East Asian	0.0	205294
+DPYD	c.313G>A	European	1.36468225e-05	2365202
+DPYD	c.313G>A	Latino	0.0	349333
+DPYD	c.313G>A	Sub-Saharan African		1008
+DPYD	c.343A>G	African American/Afro-Caribbean		314
+DPYD	c.343A>G	Central/South Asian	0.0	309833
+DPYD	c.343A>G	East Asian	0.0	205294
+DPYD	c.343A>G	European	1.3736458e-05	2365202
+DPYD	c.343A>G	Latino	0.0	349333
+DPYD	c.343A>G	Sub-Saharan African		1008
+DPYD	c.451A>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.451A>G	Central/South Asian	0.0	309833
+DPYD	c.451A>G	East Asian	0.00035729833	205294
+DPYD	c.451A>G	European	1.3283231e-05	2365202
+DPYD	c.451A>G	Latino	0.011174424	349333
+DPYD	c.451A>G	Sub-Saharan African	0.0	1008
+DPYD	c.46C>G	African American/Afro-Caribbean		314
+DPYD	c.46C>G	Central/South Asian	0.0	309833
+DPYD	c.46C>G	East Asian	0.0	205294
+DPYD	c.46C>G	European	1.3740047e-05	2365202
+DPYD	c.46C>G	Latino	0.0	349333
+DPYD	c.46C>G	Sub-Saharan African		1008
+DPYD	c.496A>G	African American/Afro-Caribbean	0.03187898	314
+DPYD	c.496A>G	Central/South Asian	0.085167445	309833
+DPYD	c.496A>G	East Asian	0.015562055	205294
+DPYD	c.496A>G	European	0.11037259	2365202
+DPYD	c.496A>G	Latino	0.036260653	349333
+DPYD	c.496A>G	Sub-Saharan African	0.03082738	1008
+DPYD	c.498G>A	African American/Afro-Caribbean		314
+DPYD	c.498G>A	Central/South Asian		309833
+DPYD	c.498G>A	East Asian		205294
+DPYD	c.498G>A	European		2365202
+DPYD	c.498G>A	Latino		349333
+DPYD	c.498G>A	Sub-Saharan African		1008
+DPYD	c.525G>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.525G>A	Central/South Asian	0.0	309833
+DPYD	c.525G>A	East Asian	8.1102364e-05	205294
+DPYD	c.525G>A	European	0.0	2365202
+DPYD	c.525G>A	Latino	0.00014510652	349333
+DPYD	c.525G>A	Sub-Saharan African	0.0019642857	1008
+DPYD	c.557A>G	African American/Afro-Caribbean	0.01233121	314
+DPYD	c.557A>G	Central/South Asian	0.0	309833
+DPYD	c.557A>G	East Asian	0.0	205294
+DPYD	c.557A>G	European	8.854784e-05	2365202
+DPYD	c.557A>G	Latino	0.0012139219	349333
+DPYD	c.557A>G	Sub-Saharan African	0.025914682	1008
+DPYD	c.601A>C	African American/Afro-Caribbean		314
+DPYD	c.601A>C	Central/South Asian	0.0	309833
+DPYD	c.601A>C	East Asian	0.0	205294
+DPYD	c.601A>C	European	4.094045e-05	2365202
+DPYD	c.601A>C	Latino	0.0	349333
+DPYD	c.601A>C	Sub-Saharan African		1008
+DPYD	c.61C>T	African American/Afro-Caribbean		0
+DPYD	c.61C>T	Central/South Asian		0
+DPYD	c.61C>T	East Asian		0
+DPYD	c.61C>T	European		0
+DPYD	c.61C>T	Sub-Saharan African		0
+DPYD	c.62G>A	African American/Afro-Caribbean		314
+DPYD	c.62G>A	Central/South Asian	0.0	309833
+DPYD	c.62G>A	East Asian	0.0	205294
+DPYD	c.62G>A	European	3.7312337e-05	2365202
+DPYD	c.62G>A	Latino	0.0	349333
+DPYD	c.62G>A	Sub-Saharan African		1008
+DPYD	c.632A>G	African American/Afro-Caribbean		314
+DPYD	c.632A>G	Central/South Asian	0.0	309833
+DPYD	c.632A>G	East Asian	0.0	205294
+DPYD	c.632A>G	European	1.3646893e-05	2365202
+DPYD	c.632A>G	Latino	0.0	349333
+DPYD	c.632A>G	Sub-Saharan African		1008
+DPYD	c.703C>T (*8)	African American/Afro-Caribbean		314
+DPYD	c.703C>T (*8)	Central/South Asian	0.0002	309833
+DPYD	c.703C>T (*8)	East Asian	0.0	205294
+DPYD	c.703C>T (*8)	European	9.098349e-05	2365202
+DPYD	c.703C>T (*8)	Latino	0.0	349333
+DPYD	c.703C>T (*8)	Sub-Saharan African		1008
+DPYD	c.775A>G	African American/Afro-Caribbean	0.0030573248	314
+DPYD	c.775A>G	Central/South Asian	0.0068804934	309833
+DPYD	c.775A>G	East Asian	0.0	205294
+DPYD	c.775A>G	European	0.015303651	2365202
+DPYD	c.775A>G	Latino	0.007314514	349333
+DPYD	c.775A>G	Sub-Saharan African	0.0	1008
+DPYD	c.85T>C (*9A)	African American/Afro-Caribbean	0.42713377	314
+DPYD	c.85T>C (*9A)	Central/South Asian	0.25525716	309833
+DPYD	c.85T>C (*9A)	East Asian	0.076328315	205294
+DPYD	c.85T>C (*9A)	European	0.22749932	2365202
+DPYD	c.85T>C (*9A)	Latino	0.20892397	349333
+DPYD	c.85T>C (*9A)	Sub-Saharan African	0.4464008	1008
+DPYD	c.868A>G	African American/Afro-Caribbean	0.0	314
+DPYD	c.868A>G	Central/South Asian	0.0	309833
+DPYD	c.868A>G	East Asian	0.0	205294
+DPYD	c.868A>G	European	0.0	2365202
+DPYD	c.868A>G	Latino	0.00033666822	349333
+DPYD	c.868A>G	Sub-Saharan African	0.002017857	1008
+DPYD	c.929T>C	African American/Afro-Caribbean		314
+DPYD	c.929T>C	Central/South Asian	0.0	309833
+DPYD	c.929T>C	East Asian	0.0	205294
+DPYD	c.929T>C	European	1.3648342e-05	2365202
+DPYD	c.929T>C	Latino	0.0	349333
+DPYD	c.929T>C	Sub-Saharan African		1008
+DPYD	c.934C>T	African American/Afro-Caribbean		314
+DPYD	c.934C>T	Central/South Asian	0.0	309833
+DPYD	c.934C>T	East Asian	0.0	205294
+DPYD	c.934C>T	European	1.3648715e-05	2365202
+DPYD	c.934C>T	Latino	0.0	349333
+DPYD	c.934C>T	Sub-Saharan African		1008
+DPYD	c.967G>A	African American/Afro-Caribbean	0.0	314
+DPYD	c.967G>A	Central/South Asian	0.00017881511	309833
+DPYD	c.967G>A	East Asian	0.0	205294
+DPYD	c.967G>A	European	4.1703854e-05	2365202
+DPYD	c.967G>A	Latino	0.0	349333
+DPYD	c.967G>A	Sub-Saharan African	0.0	1008
+SLCO1B1	*1	African American/Afro-Caribbean	0.23000002	1135
+SLCO1B1	*1	American	0.37	64
+SLCO1B1	*1	Central/South Asian	0.46972018	80757
+SLCO1B1	*1	East Asian	0.25522262	70751
+SLCO1B1	*1	European	0.4027496	710230
+SLCO1B1	*1	Near Eastern	0.49	162
+SLCO1B1	*1	Oceanian	0.33999997	28
+SLCO1B1	*1	Sub-Saharan African	0.17130345	1206
+SLCO1B1	*10	African American/Afro-Caribbean		1135
+SLCO1B1	*10	American		64
+SLCO1B1	*10	Central/South Asian		80757
+SLCO1B1	*10	East Asian		70751
+SLCO1B1	*10	European		710230
+SLCO1B1	*10	Near Eastern		162
+SLCO1B1	*10	Oceanian		28
+SLCO1B1	*10	Sub-Saharan African		1206
+SLCO1B1	*11	African American/Afro-Caribbean		1135
+SLCO1B1	*11	American		64
+SLCO1B1	*11	Central/South Asian		80757
+SLCO1B1	*11	East Asian		70751
+SLCO1B1	*11	European		710230
+SLCO1B1	*11	Near Eastern		162
+SLCO1B1	*11	Oceanian		28
+SLCO1B1	*11	Sub-Saharan African		1206
+SLCO1B1	*14	African American/Afro-Caribbean		1135
+SLCO1B1	*14	American		64
+SLCO1B1	*14	Central/South Asian		80757
+SLCO1B1	*14	East Asian		70751
+SLCO1B1	*14	European	0.135571	710230
+SLCO1B1	*14	Near Eastern		162
+SLCO1B1	*14	Oceanian		28
+SLCO1B1	*14	Sub-Saharan African	0.0	1206
+SLCO1B1	*15	African American/Afro-Caribbean	0.01	1135
+SLCO1B1	*15	American	0.24	64
+SLCO1B1	*15	Central/South Asian	0.065170676	80757
+SLCO1B1	*15	East Asian	0.12453574	70751
+SLCO1B1	*15	European	0.15017298	710230
+SLCO1B1	*15	Near Eastern	0.15	162
+SLCO1B1	*15	Oceanian	0.0	28
+SLCO1B1	*15	Sub-Saharan African	0.027934482	1206
+SLCO1B1	*16	African American/Afro-Caribbean		1135
+SLCO1B1	*16	American		64
+SLCO1B1	*16	Central/South Asian	0.0	80757
+SLCO1B1	*16	East Asian	0.0045032115	70751
+SLCO1B1	*16	European	0.0005718263	710230
+SLCO1B1	*16	Near Eastern		162
+SLCO1B1	*16	Oceanian		28
+SLCO1B1	*16	Sub-Saharan African		1206
+SLCO1B1	*19	African American/Afro-Caribbean		1135
+SLCO1B1	*19	American		64
+SLCO1B1	*19	Central/South Asian		80757
+SLCO1B1	*19	East Asian		70751
+SLCO1B1	*19	European		710230
+SLCO1B1	*19	Near Eastern		162
+SLCO1B1	*19	Oceanian		28
+SLCO1B1	*19	Sub-Saharan African		1206
+SLCO1B1	*2	African American/Afro-Caribbean		1135
+SLCO1B1	*2	American		64
+SLCO1B1	*2	Central/South Asian		80757
+SLCO1B1	*2	East Asian		70751
+SLCO1B1	*2	European		710230
+SLCO1B1	*2	Near Eastern		162
+SLCO1B1	*2	Oceanian		28
+SLCO1B1	*2	Sub-Saharan African		1206
+SLCO1B1	*20	African American/Afro-Caribbean		1135
+SLCO1B1	*20	American		64
+SLCO1B1	*20	Central/South Asian		80757
+SLCO1B1	*20	East Asian		70751
+SLCO1B1	*20	European	0.037392758	710230
+SLCO1B1	*20	Near Eastern		162
+SLCO1B1	*20	Oceanian		28
+SLCO1B1	*20	Sub-Saharan African		1206
+SLCO1B1	*23	African American/Afro-Caribbean		1135
+SLCO1B1	*23	American		64
+SLCO1B1	*23	Central/South Asian	0.0001	80757
+SLCO1B1	*23	East Asian	0.0	70751
+SLCO1B1	*23	European	0.0001	710230
+SLCO1B1	*23	Near Eastern		162
+SLCO1B1	*23	Oceanian		28
+SLCO1B1	*23	Sub-Saharan African		1206
+SLCO1B1	*24	African American/Afro-Caribbean		1135
+SLCO1B1	*24	American		64
+SLCO1B1	*24	Central/South Asian		80757
+SLCO1B1	*24	East Asian		70751
+SLCO1B1	*24	European		710230
+SLCO1B1	*24	Near Eastern		162
+SLCO1B1	*24	Oceanian		28
+SLCO1B1	*24	Sub-Saharan African		1206
+SLCO1B1	*25	African American/Afro-Caribbean		1135
+SLCO1B1	*25	American		64
+SLCO1B1	*25	Central/South Asian		80757
+SLCO1B1	*25	East Asian		70751
+SLCO1B1	*25	European		710230
+SLCO1B1	*25	Near Eastern		162
+SLCO1B1	*25	Oceanian		28
+SLCO1B1	*25	Sub-Saharan African		1206
+SLCO1B1	*26	African American/Afro-Caribbean		1135
+SLCO1B1	*26	American		64
+SLCO1B1	*26	Central/South Asian	0.0003	80757
+SLCO1B1	*26	East Asian		70751
+SLCO1B1	*26	European	0.0002	710230
+SLCO1B1	*26	Near Eastern		162
+SLCO1B1	*26	Oceanian		28
+SLCO1B1	*26	Sub-Saharan African		1206
+SLCO1B1	*27	African American/Afro-Caribbean		1135
+SLCO1B1	*27	American		64
+SLCO1B1	*27	Central/South Asian		80757
+SLCO1B1	*27	East Asian	0.0	70751
+SLCO1B1	*27	European		710230
+SLCO1B1	*27	Near Eastern		162
+SLCO1B1	*27	Oceanian		28
+SLCO1B1	*27	Sub-Saharan African		1206
+SLCO1B1	*28	African American/Afro-Caribbean		1135
+SLCO1B1	*28	American		64
+SLCO1B1	*28	Central/South Asian		80757
+SLCO1B1	*28	East Asian		70751
+SLCO1B1	*28	European		710230
+SLCO1B1	*28	Near Eastern		162
+SLCO1B1	*28	Oceanian		28
+SLCO1B1	*28	Sub-Saharan African		1206
+SLCO1B1	*29	African American/Afro-Caribbean		1135
+SLCO1B1	*29	American		64
+SLCO1B1	*29	Central/South Asian		80757
+SLCO1B1	*29	East Asian		70751
+SLCO1B1	*29	European		710230
+SLCO1B1	*29	Near Eastern		162
+SLCO1B1	*29	Oceanian		28
+SLCO1B1	*29	Sub-Saharan African		1206
+SLCO1B1	*30	African American/Afro-Caribbean		1135
+SLCO1B1	*30	American		64
+SLCO1B1	*30	Central/South Asian		80757
+SLCO1B1	*30	East Asian		70751
+SLCO1B1	*30	European		710230
+SLCO1B1	*30	Near Eastern		162
+SLCO1B1	*30	Oceanian		28
+SLCO1B1	*30	Sub-Saharan African		1206
+SLCO1B1	*31	African American/Afro-Caribbean		1135
+SLCO1B1	*31	American		64
+SLCO1B1	*31	Central/South Asian		80757
+SLCO1B1	*31	East Asian		70751
+SLCO1B1	*31	European		710230
+SLCO1B1	*31	Near Eastern		162
+SLCO1B1	*31	Oceanian		28
+SLCO1B1	*31	Sub-Saharan African		1206
+SLCO1B1	*32	African American/Afro-Caribbean		1135
+SLCO1B1	*32	American		64
+SLCO1B1	*32	Central/South Asian		80757
+SLCO1B1	*32	East Asian		70751
+SLCO1B1	*32	European		710230
+SLCO1B1	*32	Near Eastern		162
+SLCO1B1	*32	Oceanian		28
+SLCO1B1	*32	Sub-Saharan African		1206
+SLCO1B1	*33	African American/Afro-Caribbean		1135
+SLCO1B1	*33	American		64
+SLCO1B1	*33	Central/South Asian		80757
+SLCO1B1	*33	East Asian		70751
+SLCO1B1	*33	European		710230
+SLCO1B1	*33	Near Eastern		162
+SLCO1B1	*33	Oceanian		28
+SLCO1B1	*33	Sub-Saharan African		1206
+SLCO1B1	*34	African American/Afro-Caribbean		1135
+SLCO1B1	*34	American		64
+SLCO1B1	*34	Central/South Asian	0.0	80757
+SLCO1B1	*34	East Asian	0.0	70751
+SLCO1B1	*34	European	0.0	710230
+SLCO1B1	*34	Near Eastern		162
+SLCO1B1	*34	Oceanian		28
+SLCO1B1	*34	Sub-Saharan African		1206
+SLCO1B1	*36	African American/Afro-Caribbean		1135
+SLCO1B1	*36	American		64
+SLCO1B1	*36	Central/South Asian	0.0	80757
+SLCO1B1	*36	East Asian	0.0	70751
+SLCO1B1	*36	European	0.0	710230
+SLCO1B1	*36	Near Eastern		162
+SLCO1B1	*36	Oceanian		28
+SLCO1B1	*36	Sub-Saharan African		1206
+SLCO1B1	*37	African American/Afro-Caribbean	0.76	1135
+SLCO1B1	*37	American	0.39	64
+SLCO1B1	*37	Central/South Asian	0.46023798	80757
+SLCO1B1	*37	East Asian	0.6147381	70751
+SLCO1B1	*37	European	0.25273752	710230
+SLCO1B1	*37	Near Eastern	0.31	162
+SLCO1B1	*37	Oceanian	0.66	28
+SLCO1B1	*37	Sub-Saharan African	0.80076206	1206
+SLCO1B1	*39	African American/Afro-Caribbean		1135
+SLCO1B1	*39	American		64
+SLCO1B1	*39	Central/South Asian		80757
+SLCO1B1	*39	East Asian		70751
+SLCO1B1	*39	European		710230
+SLCO1B1	*39	Near Eastern		162
+SLCO1B1	*39	Oceanian		28
+SLCO1B1	*39	Sub-Saharan African		1206
+SLCO1B1	*4	African American/Afro-Caribbean		1135
+SLCO1B1	*4	American		64
+SLCO1B1	*4	Central/South Asian		80757
+SLCO1B1	*4	East Asian		70751
+SLCO1B1	*4	European		710230
+SLCO1B1	*4	Near Eastern		162
+SLCO1B1	*4	Oceanian		28
+SLCO1B1	*4	Sub-Saharan African		1206
+SLCO1B1	*40	African American/Afro-Caribbean		1135
+SLCO1B1	*40	American		64
+SLCO1B1	*40	Central/South Asian		80757
+SLCO1B1	*40	East Asian		70751
+SLCO1B1	*40	European		710230
+SLCO1B1	*40	Near Eastern		162
+SLCO1B1	*40	Oceanian		28
+SLCO1B1	*40	Sub-Saharan African		1206
+SLCO1B1	*41	African American/Afro-Caribbean		1135
+SLCO1B1	*41	American		64
+SLCO1B1	*41	Central/South Asian	0.0	80757
+SLCO1B1	*41	East Asian	0.0	70751
+SLCO1B1	*41	European	0.0001	710230
+SLCO1B1	*41	Near Eastern		162
+SLCO1B1	*41	Oceanian		28
+SLCO1B1	*41	Sub-Saharan African		1206
+SLCO1B1	*42	African American/Afro-Caribbean		1135
+SLCO1B1	*42	American		64
+SLCO1B1	*42	Central/South Asian		80757
+SLCO1B1	*42	East Asian		70751
+SLCO1B1	*42	European		710230
+SLCO1B1	*42	Near Eastern		162
+SLCO1B1	*42	Oceanian		28
+SLCO1B1	*42	Sub-Saharan African		1206
+SLCO1B1	*43	African American/Afro-Caribbean		1135
+SLCO1B1	*43	American		64
+SLCO1B1	*43	Central/South Asian		80757
+SLCO1B1	*43	East Asian		70751
+SLCO1B1	*43	European		710230
+SLCO1B1	*43	Near Eastern		162
+SLCO1B1	*43	Oceanian		28
+SLCO1B1	*43	Sub-Saharan African		1206
+SLCO1B1	*44	African American/Afro-Caribbean		1135
+SLCO1B1	*44	American		64
+SLCO1B1	*44	Central/South Asian		80757
+SLCO1B1	*44	East Asian		70751
+SLCO1B1	*44	European		710230
+SLCO1B1	*44	Near Eastern		162
+SLCO1B1	*44	Oceanian		28
+SLCO1B1	*44	Sub-Saharan African		1206
+SLCO1B1	*45	African American/Afro-Caribbean		1135
+SLCO1B1	*45	American		64
+SLCO1B1	*45	Central/South Asian		80757
+SLCO1B1	*45	East Asian		70751
+SLCO1B1	*45	European		710230
+SLCO1B1	*45	Near Eastern		162
+SLCO1B1	*45	Oceanian		28
+SLCO1B1	*45	Sub-Saharan African		1206
+SLCO1B1	*47	African American/Afro-Caribbean		1135
+SLCO1B1	*47	American		64
+SLCO1B1	*47	Central/South Asian		80757
+SLCO1B1	*47	East Asian		70751
+SLCO1B1	*47	European		710230
+SLCO1B1	*47	Near Eastern		162
+SLCO1B1	*47	Oceanian		28
+SLCO1B1	*47	Sub-Saharan African		1206
+SLCO1B1	*48	African American/Afro-Caribbean		38
+SLCO1B1	*48	American		64
+SLCO1B1	*48	Central/South Asian		76853
+SLCO1B1	*48	East Asian		70313
+SLCO1B1	*48	European		487283
+SLCO1B1	*48	Near Eastern		162
+SLCO1B1	*48	Oceanian		28
+SLCO1B1	*48	Sub-Saharan African		580
+SLCO1B1	*49	African American/Afro-Caribbean		38
+SLCO1B1	*49	American		64
+SLCO1B1	*49	Central/South Asian		76853
+SLCO1B1	*49	East Asian		70313
+SLCO1B1	*49	European		487283
+SLCO1B1	*49	Near Eastern		162
+SLCO1B1	*49	Oceanian		28
+SLCO1B1	*49	Sub-Saharan African		580
+SLCO1B1	*5	African American/Afro-Caribbean	0.0	1135
+SLCO1B1	*5	American	0.0	64
+SLCO1B1	*5	Central/South Asian	0.004471154	80757
+SLCO1B1	*5	East Asian	0.0010003184	70751
+SLCO1B1	*5	European	0.02040433	710230
+SLCO1B1	*5	Near Eastern	0.05	162
+SLCO1B1	*5	Oceanian	0.0	28
+SLCO1B1	*5	Sub-Saharan African	0.0	1206
+SLCO1B1	*6	African American/Afro-Caribbean		1135
+SLCO1B1	*6	American		64
+SLCO1B1	*6	Central/South Asian	0.0	80757
+SLCO1B1	*6	East Asian	0.0	70751
+SLCO1B1	*6	European	0.0	710230
+SLCO1B1	*6	Near Eastern		162
+SLCO1B1	*6	Oceanian		28
+SLCO1B1	*6	Sub-Saharan African		1206
+SLCO1B1	*8	African American/Afro-Caribbean		1135
+SLCO1B1	*8	American		64
+SLCO1B1	*8	Central/South Asian	0.0	80757
+SLCO1B1	*8	East Asian	0.0	70751
+SLCO1B1	*8	European	0.0	710230
+SLCO1B1	*8	Near Eastern		162
+SLCO1B1	*8	Oceanian		28
+SLCO1B1	*8	Sub-Saharan African		1206
+SLCO1B1	*9	African American/Afro-Caribbean		1135
+SLCO1B1	*9	American		64
+SLCO1B1	*9	Central/South Asian		80757
+SLCO1B1	*9	East Asian		70751
+SLCO1B1	*9	European		710230
+SLCO1B1	*9	Near Eastern		162
+SLCO1B1	*9	Oceanian		28
+SLCO1B1	*9	Sub-Saharan African		1206
+TPMT	*1	African American/Afro-Caribbean	0.92341334	6017
+TPMT	*1	Central/South Asian	0.9813701	393783
+TPMT	*1	East Asian	0.979625	238850
+TPMT	*1	European	0.9534313	1823221
+TPMT	*1	Latino	0.94345534	427495
+TPMT	*1	Near Eastern	0.96561086	4816
+TPMT	*1	Sub-Saharan African	0.9214915	3976
+TPMT	*10	African American/Afro-Caribbean		6017
+TPMT	*10	Central/South Asian		393783
+TPMT	*10	East Asian		238850
+TPMT	*10	European		1823221
+TPMT	*10	Latino		427495
+TPMT	*10	Near Eastern		4816
+TPMT	*10	Sub-Saharan African		3976
+TPMT	*11	African American/Afro-Caribbean		6017
+TPMT	*11	Central/South Asian		393783
+TPMT	*11	East Asian		238850
+TPMT	*11	European	0.00024325753	1823221
+TPMT	*11	Latino		427495
+TPMT	*11	Near Eastern		4816
+TPMT	*11	Sub-Saharan African		3976
+TPMT	*12	African American/Afro-Caribbean	0.0	6017
+TPMT	*12	Central/South Asian	0.0	393783
+TPMT	*12	East Asian	5.31e-05	238850
+TPMT	*12	European		1823221
+TPMT	*12	Latino	8.733e-05	427495
+TPMT	*12	Near Eastern		4816
+TPMT	*12	Sub-Saharan African		3976
+TPMT	*13	African American/Afro-Caribbean		6017
+TPMT	*13	Central/South Asian		393783
+TPMT	*13	East Asian		238850
+TPMT	*13	European		1823221
+TPMT	*13	Latino		427495
+TPMT	*13	Near Eastern		4816
+TPMT	*13	Sub-Saharan African		3976
+TPMT	*14	African American/Afro-Caribbean		6017
+TPMT	*14	Central/South Asian		393783
+TPMT	*14	East Asian	0.0	238850
+TPMT	*14	European	0.0	1823221
+TPMT	*14	Latino		427495
+TPMT	*14	Near Eastern		4816
+TPMT	*14	Sub-Saharan African	0.0	3976
+TPMT	*15	African American/Afro-Caribbean		6017
+TPMT	*15	Central/South Asian	0.0	393783
+TPMT	*15	East Asian	0.0	238850
+TPMT	*15	European	4.5666697e-05	1823221
+TPMT	*15	Latino	0.0	427495
+TPMT	*15	Near Eastern		4816
+TPMT	*15	Sub-Saharan African		3976
+TPMT	*16	African American/Afro-Caribbean	0.0	6017
+TPMT	*16	Central/South Asian	0.0005212	393783
+TPMT	*16	East Asian	0.00020803267	238850
+TPMT	*16	European	0.0010142878	1823221
+TPMT	*16	Latino	5.819e-05	427495
+TPMT	*16	Near Eastern		4816
+TPMT	*16	Sub-Saharan African		3976
+TPMT	*17	African American/Afro-Caribbean		6017
+TPMT	*17	Central/South Asian		393783
+TPMT	*17	East Asian		238850
+TPMT	*17	European	0.0004	1823221
+TPMT	*17	Latino		427495
+TPMT	*17	Near Eastern		4816
+TPMT	*17	Sub-Saharan African		3976
+TPMT	*18	African American/Afro-Caribbean		6017
+TPMT	*18	Central/South Asian	0.0	393783
+TPMT	*18	East Asian	0.0	238850
+TPMT	*18	European	1.1514104e-05	1823221
+TPMT	*18	Latino	0.0	427495
+TPMT	*18	Near Eastern		4816
+TPMT	*18	Sub-Saharan African		3976
+TPMT	*19	African American/Afro-Caribbean		6017
+TPMT	*19	Central/South Asian		393783
+TPMT	*19	East Asian		238850
+TPMT	*19	European		1823221
+TPMT	*19	Latino		427495
+TPMT	*19	Near Eastern		4816
+TPMT	*19	Sub-Saharan African		3976
+TPMT	*2	African American/Afro-Caribbean	0.0053066667	6017
+TPMT	*2	Central/South Asian	0.00022537795	393783
+TPMT	*2	East Asian	8.490133e-05	238850
+TPMT	*2	European	0.0020584913	1823221
+TPMT	*2	Latino	0.0034579393	427495
+TPMT	*2	Near Eastern	0.007194246	4816
+TPMT	*2	Sub-Saharan African	0.0	3976
+TPMT	*20	African American/Afro-Caribbean		6017
+TPMT	*20	Central/South Asian	0.0	393783
+TPMT	*20	East Asian	0.0	238850
+TPMT	*20	European	5.133778e-05	1823221
+TPMT	*20	Latino	0.0	427495
+TPMT	*20	Near Eastern		4816
+TPMT	*20	Sub-Saharan African		3976
+TPMT	*21	African American/Afro-Caribbean	0.0	6017
+TPMT	*21	Central/South Asian	0.0	393783
+TPMT	*21	East Asian	0.0	238850
+TPMT	*21	European	5.822823e-05	1823221
+TPMT	*21	Latino	0.0	427495
+TPMT	*21	Near Eastern		4816
+TPMT	*21	Sub-Saharan African		3976
+TPMT	*22	African American/Afro-Caribbean		6017
+TPMT	*22	Central/South Asian		393783
+TPMT	*22	East Asian		238850
+TPMT	*22	European	0.0	1823221
+TPMT	*22	Latino		427495
+TPMT	*22	Near Eastern		4816
+TPMT	*22	Sub-Saharan African		3976
+TPMT	*23	African American/Afro-Caribbean		6017
+TPMT	*23	Central/South Asian	0.0	393783
+TPMT	*23	East Asian	0.0	238850
+TPMT	*23	European	2.6239319e-05	1823221
+TPMT	*23	Latino	0.0	427495
+TPMT	*23	Near Eastern		4816
+TPMT	*23	Sub-Saharan African		3976
+TPMT	*24	African American/Afro-Caribbean	0.0328	6017
+TPMT	*24	Central/South Asian	0.0	393783
+TPMT	*24	East Asian	0.0	238850
+TPMT	*24	European	2.6354577e-05	1823221
+TPMT	*24	Latino	0.001137	427495
+TPMT	*24	Near Eastern		4816
+TPMT	*24	Sub-Saharan African		3976
+TPMT	*25	African American/Afro-Caribbean	0.0	6017
+TPMT	*25	Central/South Asian		393783
+TPMT	*25	East Asian		238850
+TPMT	*25	European	0.0001	1823221
+TPMT	*25	Latino		427495
+TPMT	*25	Near Eastern		4816
+TPMT	*25	Sub-Saharan African		3976
+TPMT	*26	African American/Afro-Caribbean		6017
+TPMT	*26	Central/South Asian	0.0	393783
+TPMT	*26	East Asian	0.0003479	238850
+TPMT	*26	European	0.0	1823221
+TPMT	*26	Latino	0.0	427495
+TPMT	*26	Near Eastern		4816
+TPMT	*26	Sub-Saharan African		3976
+TPMT	*27	African American/Afro-Caribbean		6017
+TPMT	*27	Central/South Asian		393783
+TPMT	*27	East Asian		238850
+TPMT	*27	European		1823221
+TPMT	*27	Latino		427495
+TPMT	*27	Near Eastern		4816
+TPMT	*27	Sub-Saharan African		3976
+TPMT	*28	African American/Afro-Caribbean		6017
+TPMT	*28	Central/South Asian		393783
+TPMT	*28	East Asian		238850
+TPMT	*28	European		1823221
+TPMT	*28	Latino		427495
+TPMT	*28	Near Eastern		4816
+TPMT	*28	Sub-Saharan African		3976
+TPMT	*29	African American/Afro-Caribbean		6017
+TPMT	*29	Central/South Asian	0.0	393783
+TPMT	*29	East Asian	0.0002899	238850
+TPMT	*29	European	0.0	1823221
+TPMT	*29	Latino	0.0	427495
+TPMT	*29	Near Eastern		4816
+TPMT	*29	Sub-Saharan African		3976
+TPMT	*30	African American/Afro-Caribbean		6017
+TPMT	*30	Central/South Asian	0.0	393783
+TPMT	*30	East Asian	0.0	238850
+TPMT	*30	European	1.4929322e-05	1823221
+TPMT	*30	Latino	0.0001489	427495
+TPMT	*30	Near Eastern		4816
+TPMT	*30	Sub-Saharan African		3976
+TPMT	*31	African American/Afro-Caribbean		6017
+TPMT	*31	Central/South Asian	0.0	393783
+TPMT	*31	East Asian	0.0	238850
+TPMT	*31	European	7.4631716e-06	1823221
+TPMT	*31	Latino	0.0	427495
+TPMT	*31	Near Eastern		4816
+TPMT	*31	Sub-Saharan African		3976
+TPMT	*32	African American/Afro-Caribbean		6017
+TPMT	*32	Central/South Asian	0.0	393783
+TPMT	*32	East Asian	0.0	238850
+TPMT	*32	European	2.9890569e-05	1823221
+TPMT	*32	Latino	0.0	427495
+TPMT	*32	Near Eastern		4816
+TPMT	*32	Sub-Saharan African		3976
+TPMT	*33	African American/Afro-Caribbean		6017
+TPMT	*33	Central/South Asian	3.256e-05	393783
+TPMT	*33	East Asian	0.0	238850
+TPMT	*33	European	3.9384588e-05	1823221
+TPMT	*33	Latino	8.729e-05	427495
+TPMT	*33	Near Eastern		4816
+TPMT	*33	Sub-Saharan African		3976
+TPMT	*34	African American/Afro-Caribbean	0.0	6017
+TPMT	*34	Central/South Asian	0.0005848	393783
+TPMT	*34	East Asian	0.0	238850
+TPMT	*34	European	7.4709346e-06	1823221
+TPMT	*34	Latino	0.0	427495
+TPMT	*34	Near Eastern		4816
+TPMT	*34	Sub-Saharan African		3976
+TPMT	*35	African American/Afro-Caribbean		6017
+TPMT	*35	Central/South Asian		393783
+TPMT	*35	East Asian		238850
+TPMT	*35	European		1823221
+TPMT	*35	Latino		427495
+TPMT	*35	Near Eastern		4816
+TPMT	*35	Sub-Saharan African		3976
+TPMT	*36	African American/Afro-Caribbean		6017
+TPMT	*36	Central/South Asian		393783
+TPMT	*36	East Asian		238850
+TPMT	*36	European		1823221
+TPMT	*36	Latino		427495
+TPMT	*36	Near Eastern		4816
+TPMT	*36	Sub-Saharan African		3976
+TPMT	*37	African American/Afro-Caribbean		6017
+TPMT	*37	Central/South Asian	0.0	393783
+TPMT	*37	East Asian	0.0	238850
+TPMT	*37	European	3.731825e-05	1823221
+TPMT	*37	Latino	8.934e-05	427495
+TPMT	*37	Near Eastern		4816
+TPMT	*37	Sub-Saharan African		3976
+TPMT	*38	African American/Afro-Caribbean		6017
+TPMT	*38	Central/South Asian	0.0	393783
+TPMT	*38	East Asian	0.0004059	238850
+TPMT	*38	European	0.0	1823221
+TPMT	*38	Latino	0.0	427495
+TPMT	*38	Near Eastern		4816
+TPMT	*38	Sub-Saharan African		3976
+TPMT	*39	African American/Afro-Caribbean		6017
+TPMT	*39	Central/South Asian	0.0	393783
+TPMT	*39	East Asian	0.000106	238850
+TPMT	*39	European	6.562125e-06	1823221
+TPMT	*39	Latino	0.0	427495
+TPMT	*39	Near Eastern		4816
+TPMT	*39	Sub-Saharan African		3976
+TPMT	*3A	African American/Afro-Caribbean	0.008	6017
+TPMT	*3A	Central/South Asian	0.0042245653	393783
+TPMT	*3A	East Asian	0.00030599828	238850
+TPMT	*3A	European	0.033840433	1823221
+TPMT	*3A	Latino	0.041727107	427495
+TPMT	*3A	Near Eastern	0.0130693065	4816
+TPMT	*3A	Sub-Saharan African	0.0016235898	3976
+TPMT	*3B	African American/Afro-Caribbean	0.0	6017
+TPMT	*3B	Central/South Asian	0.0017308706	393783
+TPMT	*3B	East Asian	0.0	238850
+TPMT	*3B	European	0.0028341785	1823221
+TPMT	*3B	Latino	0.002382896	427495
+TPMT	*3B	Near Eastern	0.004721087	4816
+TPMT	*3B	Sub-Saharan African	0.0	3976
+TPMT	*3C	African American/Afro-Caribbean	0.024	6017
+TPMT	*3C	Central/South Asian	0.011216759	393783
+TPMT	*3C	East Asian	0.01636903	238850
+TPMT	*3C	European	0.0049218307	1823221
+TPMT	*3C	Latino	0.005828808	427495
+TPMT	*3C	Near Eastern	0.009404483	4816
+TPMT	*3C	Sub-Saharan African	0.052884888	3976
+TPMT	*4	African American/Afro-Caribbean		6017
+TPMT	*4	Central/South Asian	0.0	393783
+TPMT	*4	East Asian	0.0	238850
+TPMT	*4	European	5.8889815e-05	1823221
+TPMT	*4	Latino	0.0	427495
+TPMT	*4	Near Eastern		4816
+TPMT	*4	Sub-Saharan African		3976
+TPMT	*40	African American/Afro-Caribbean		6017
+TPMT	*40	Central/South Asian	0.0	393783
+TPMT	*40	East Asian	0.0	238850
+TPMT	*40	European	5.903421e-05	1823221
+TPMT	*40	Latino	0.0002034	427495
+TPMT	*40	Near Eastern		4816
+TPMT	*40	Sub-Saharan African		3976
+TPMT	*41	African American/Afro-Caribbean		6017
+TPMT	*41	Central/South Asian		393783
+TPMT	*41	East Asian		238850
+TPMT	*41	European		1823221
+TPMT	*41	Latino		427495
+TPMT	*41	Near Eastern		4816
+TPMT	*41	Sub-Saharan African		3976
+TPMT	*42	African American/Afro-Caribbean		3454
+TPMT	*42	Central/South Asian		6814
+TPMT	*42	East Asian		1250
+TPMT	*42	Sub-Saharan African		2224
+TPMT	*43	African American/Afro-Caribbean		3454
+TPMT	*43	Central/South Asian		6814
+TPMT	*43	East Asian		1250
+TPMT	*43	Sub-Saharan African		2224
+TPMT	*44	African American/Afro-Caribbean		3454
+TPMT	*44	Central/South Asian		6814
+TPMT	*44	East Asian		1250
+TPMT	*44	Sub-Saharan African		2224
+TPMT	*5	African American/Afro-Caribbean		6017
+TPMT	*5	Central/South Asian		393783
+TPMT	*5	East Asian	0.0	238850
+TPMT	*5	European	0.0	1823221
+TPMT	*5	Latino		427495
+TPMT	*5	Near Eastern		4816
+TPMT	*5	Sub-Saharan African		3976
+TPMT	*6	African American/Afro-Caribbean	0.0	6017
+TPMT	*6	Central/South Asian	0.0	393783
+TPMT	*6	East Asian	0.0022042317	238850
+TPMT	*6	European	0.0	1823221
+TPMT	*6	Latino	2.916e-05	427495
+TPMT	*6	Near Eastern		4816
+TPMT	*6	Sub-Saharan African		3976
+TPMT	*7	African American/Afro-Caribbean		6017
+TPMT	*7	Central/South Asian	0.0	393783
+TPMT	*7	East Asian	0.0	238850
+TPMT	*7	European	1.5974565e-05	1823221
+TPMT	*7	Latino	0.0	427495
+TPMT	*7	Near Eastern		4816
+TPMT	*7	Sub-Saharan African		3976
+TPMT	*8	African American/Afro-Caribbean	0.00648	6017
+TPMT	*8	Central/South Asian	9.375629e-05	393783
+TPMT	*8	East Asian	0.0	238850
+TPMT	*8	European	0.000104547704	1823221
+TPMT	*8	Latino	0.001191	427495
+TPMT	*8	Near Eastern		4816
+TPMT	*8	Sub-Saharan African	0.024	3976
+TPMT	*9	African American/Afro-Caribbean		6017
+TPMT	*9	Central/South Asian	0.0	393783
+TPMT	*9	East Asian	0.0	238850
+TPMT	*9	European	0.0005553769	1823221
+TPMT	*9	Latino	0.0001163	427495
+TPMT	*9	Near Eastern		4816
+TPMT	*9	Sub-Saharan African	0.0	3976

@@ -1,0 +1,47 @@
+{
+  "source": "CPIC API allele_definition joined to sequence_location",
+  "api_base": "https://api.cpicpgx.org/v1",
+  "retrieved_at": "2026-12-05T10:53:18.639673+00:00",
+  "genes": [
+    "CYP2C9",
+    "CYP2C19",
+    "CYP2D6",
+    "DPYD",
+    "SLCO1B1",
+    "TPMT"
+  ],
+  "calls": [
+    {
+      "url": "https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.CYP2C9&select=name%2Cgenesymbol%2Callele_location_value%28variantallele%2Csequence_location%28dbsnpid%29%29",
+      "alleles": 94,
+      "variant_rows": 168
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.CYP2C19&select=name%2Cgenesymbol%2Callele_location_value%28variantallele%2Csequence_location%28dbsnpid%29%29",
+      "alleles": 49,
+      "variant_rows": 137
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.CYP2D6&select=name%2Cgenesymbol%2Callele_location_value%28variantallele%2Csequence_location%28dbsnpid%29%29",
+      "alleles": 184,
+      "variant_rows": 704
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.DPYD&select=name%2Cgenesymbol%2Callele_location_value%28variantallele%2Csequence_location%28dbsnpid%29%29",
+      "alleles": 84,
+      "variant_rows": 167
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.SLCO1B1&select=name%2Cgenesymbol%2Callele_location_value%28variantallele%2Csequence_location%28dbsnpid%29%29",
+      "alleles": 47,
+      "variant_rows": 120
+    },
+    {
+      "url": "https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.TPMT&select=name%2Cgenesymbol%2Callele_location_value%28variantallele%2Csequence_location%28dbsnpid%29%29",
+      "alleles": 49,
+      "variant_rows": 82
+    }
+  ],
+  "rows": 1378,
+  "note": "Variants with no dbSNP id (indels, structural variants) are omitted."
+}

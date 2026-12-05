@@ -1,0 +1,21 @@
+# SYNTHETIC genotype file - not a real person.
+# Built for the pgx-applicability-gate skill (ClawBio).
+# Format: 23andMe raw data, coordinates deliberately matching NO supported build.
+# Every position is the GRCh37 position minus 500000, so build detection fails.
+#
+# ancestry: EUR
+# expected gate verdict: refuse to gate (input not trustworthy)
+# Rationale: pharmgx-reporter withholds all genes as Indeterminate when the
+# build cannot be identified. The gate must pass that through rather than
+# scoring applicability for calls that were never made.
+#
+# rsid	chromosome	position	genotype
+rs4244285	10	96041616	AG
+rs4986893	10	96040410	GG
+rs12248560	10	96022463	CT
+rs3892097	22	42024947	CC
+rs16947	22	42023943	AG
+rs1799853	10	96202047	CT
+rs1057910	10	96241053	AA
+rs9923231	16	30607689	TT
+rs1801133	1	11356378	GG
