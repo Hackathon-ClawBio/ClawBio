@@ -1,0 +1,28 @@
+genesymbol	name	population_group	freq_weighted_avg	subjectcount
+CYP2C9	*2	European	0.1250	7000
+CYP2C9	*3	European	0.0700	7000
+CYP2C9	*5	European	0.0001	7000
+CYP2C9	*8	European	0.0010	7000
+CYP2C9	*2	Sub-Saharan African	0.0130	3000
+CYP2C9	*3	Sub-Saharan African	0.0030	3000
+CYP2C9	*5	Sub-Saharan African	0.0120	3000
+CYP2C9	*6	Sub-Saharan African	0.0050	3000
+CYP2C9	*8	Sub-Saharan African	0.0600	3000
+CYP2C9	*11	Sub-Saharan African	0.0130	3000
+CYP2C9	*2	East Asian	0.0010	5000
+CYP2C9	*3	East Asian	0.0350	5000
+CYP2C9	*5	East Asian	0.0000	5000
+CYP2C19	*2	European	0.1500	9000
+CYP2C19	*3	European	0.0004	9000
+CYP2C19	*10	European	0.0020	9000
+CYP2C19	*2	Sub-Saharan African	0.1700	3000
+CYP2C19	*10	Sub-Saharan African	0.0600	3000
+CYP2D6	*4	European	0.1800	9000
+CYP2D6	*5	European	0.0270	9000
+CYP2D6	*17	European	0.0020	9000
+CYP2D6	*4	Sub-Saharan African	0.0300	3000
+CYP2D6	*5	Sub-Saharan African	0.0600	3000
+CYP2D6	*17	Sub-Saharan African	0.2000	3000
+TPMT	*3A	European	0.0330	9000
+TPMT	*3C	European	0.0040	9000
+TPMT	*3C	Sub-Saharan African	0.0520	3000
