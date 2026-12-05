@@ -272,19 +272,13 @@ def print_top_misses(rows, n: int):
               f"{r['frequency']:8.5f}  {why:10s} {fix}")
 
 
-def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Panel coverage against CPIC allele definitions.")
-    ap.add_argument("--alleles", action="store_true", help="Per-allele breakdown")
-    ap.add_argument("--gene", help="Filter to one gene")
-    ap.add_argument("--group", help="Filter to one population group (substring match)")
-    ap.add_argument("--top", type=int, help="With --alleles, show only the N most frequent")
-    ap.add_argument("--top-misses", type=int, metavar="N",
-                    help="Rank the N largest undetectable alleles overall")
-    ap.add_argument("--tsv", help="Write the full allele-level table to this path")
-    ap.add_argument("--json", action="store_true", help="Emit the gene-level summary as JSON")
-    args = ap.parse_args(argv)
+def load_dataset(reporter: Path | None = None):
+    """Read the panel and the three CPIC tables into the shapes used throughout.
 
-    panel = read_panel(REPORTER)
+    Returns (panel, function, defining, allele_rows). Split out of main so the
+    artifact builder and its tests can reach the same data without the CLI.
+    """
+    panel = read_panel(reporter or REPORTER)
     function: dict[str, dict[str, str]] = {}
     for r in load("alleles.tsv"):
         function.setdefault(r["genesymbol"], {})[r["name"]] = \
@@ -301,6 +295,207 @@ def main(argv: list[str] | None = None) -> int:
     }
 
     rows = build_allele_rows(panel, function, defining, load("frequencies.tsv"))
+    return panel, function, defining, rows
+
+
+# Worst first. A gene is reported at the severity of its worst group, because a
+# consumer that does not know the person's ancestry cannot rule that group out.
+_VERDICT_SEVERITY = ["OVERCONFIDENT", "LIMITED", "SUPPORTED"]
+
+# Sentinels build_allele_rows writes into the rsID columns when there is nothing
+# to name. They are prose for a human reading the TSV, not rsIDs.
+_NOT_AN_RSID = {"-", "(none on record)", "(no rsID definition: needs CNV/indel assay)"}
+
+
+def _rsid_list(cell: str) -> list[str]:
+    return [p for p in (p.strip() for p in (cell or "").split(","))
+            if p and p not in _NOT_AN_RSID]
+
+
+def _unseen_alleles(rows: list[dict], limit: int) -> list[dict]:
+    """Alleles no probe on the panel can reach, worst frequency first.
+
+    `lenient` alleles are left out: one of their discriminating variants is on
+    the panel, so a carrier is flagged even though the exact allele is
+    ambiguous. Only `none` (rsIDs exist, none genotyped) and `untypeable` (no
+    rsID definition at all) are invisible, which is the same generous reading
+    the verdict uses.
+    """
+    by_allele: dict[str, dict] = {}
+    for r in rows:
+        if r["detectable"] not in (NONE, UNTYPEABLE):
+            continue
+        entry = by_allele.get(r["allele"])
+        if entry is None:
+            entry = {
+                "allele": r["allele"],
+                "function": r["function"],
+                "max_frequency": r["frequency"],
+                "worst_group": r["population_group"],
+                "groups": {r["population_group"]},
+                "remedy": "add_probe" if r["detectable"] == NONE else "different_assay",
+                "missing_rsids": _rsid_list(r["missing_rsids"]),
+            }
+            by_allele[r["allele"]] = entry
+            continue
+        entry["groups"].add(r["population_group"])
+        if r["frequency"] > entry["max_frequency"]:
+            entry["max_frequency"] = r["frequency"]
+            entry["worst_group"] = r["population_group"]
+
+    out = sorted(by_allele.values(),
+                 key=lambda e: (-e["max_frequency"], e["allele"]))[:limit]
+    for entry in out:
+        entry["groups"] = sorted(entry["groups"])
+    return out
+
+
+def read_provenance() -> dict | None:
+    """The retrieval facts a consumer needs to show how old these figures are.
+
+    Only the stable fields: when each table was fetched, from where, and the
+    checksums the fetch recorded. Row counts and call URLs stay in the
+    PROVENANCE files themselves.
+    """
+    out: dict[str, dict] = {}
+    for key, name in (("cpic_tables", "PROVENANCE.json"),
+                      ("allele_variants", "PROVENANCE_allele_variants.json")):
+        path = HERE / name
+        if not path.is_file():
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        entry = {k: data[k] for k in ("source", "api_base", "retrieved_at") if k in data}
+        files = data.get("files")
+        if isinstance(files, dict):
+            entry["sha256"] = {f: v.get("sha256") for f, v in sorted(files.items())
+                               if isinstance(v, dict)}
+        out[key] = entry
+    return out or None
+
+
+def build_artifact(summary: list[dict], rows: list[dict], panel, function,
+                   provenance: dict | None = None, top_unseen: int = 10) -> dict:
+    """Collapse the gene x group summary into one range per gene.
+
+    For a consumer with no ancestry input, a single figure per gene would be a
+    choice of which group to privilege. This reports the span instead: the
+    lowest strict coverage of any group, the highest lenient coverage of any
+    group, and the worst verdict among them.
+
+    Deliberately carries no build timestamp. The artifact is a pure function of
+    the committed TSVs and the panel, so keeping it byte-stable lets CI diff a
+    regenerated copy against the committed one and catch drift.
+    """
+    # Not every gene has a function-altering frequency on record for every
+    # group: DPYD covers 6 of the 9. A range over 6 groups must not be read as
+    # a range over all of them, so each gene names the groups it cannot speak
+    # for. Absence of data there is not evidence of coverage.
+    known_groups = sorted({r["population_group"] for r in rows}
+                          | {r["population_group"] for r in summary})
+
+    genes: dict[str, dict] = {}
+    for row in summary:
+        gene = row["gene"]
+        slot = genes.setdefault(gene, {
+            "panel_rsids": row["panel_rsids"],
+            "cpic_alleles": row["cpic_alleles"],
+            "function_altering_alleles": 0,
+            "groups_total": 0,
+            "groups_by_verdict": {v: 0 for v in _VERDICT_SEVERITY},
+            "covered_min": None,
+            "covered_max": None,
+            "carrier_risk_min": None,
+            "carrier_risk_max": None,
+            "worst_verdict": None,
+            "by_group": [],
+            "top_unseen": [],
+        })
+        slot["groups_total"] += 1
+        slot["groups_by_verdict"][row["verdict"]] += 1
+        slot["by_group"].append({
+            "population_group": row["population_group"],
+            "covered_min": row["covered_min"],
+            "covered_max": row["covered_max"],
+            "carrier_risk_unseen": row["carrier_risk_unseen"],
+            "verdict": row["verdict"],
+        })
+
+        # A group with no function-altering frequency on record carries no
+        # coverage ratio at all; it must not drag the range down to zero.
+        if row["covered_min"] is not None:
+            lo, hi = slot["covered_min"], slot["covered_max"]
+            slot["covered_min"] = row["covered_min"] if lo is None else min(lo, row["covered_min"])
+            slot["covered_max"] = row["covered_max"] if hi is None else max(hi, row["covered_max"])
+            risk = row["carrier_risk_unseen"]
+            rlo, rhi = slot["carrier_risk_min"], slot["carrier_risk_max"]
+            slot["carrier_risk_min"] = risk if rlo is None else min(rlo, risk)
+            slot["carrier_risk_max"] = risk if rhi is None else max(rhi, risk)
+
+    for gene, slot in genes.items():
+        gene_rows = [r for r in rows if r["gene"] == gene]
+        slot["function_altering_alleles"] = len({r["allele"] for r in gene_rows})
+        slot["top_unseen"] = _unseen_alleles(gene_rows, top_unseen)
+        slot["worst_verdict"] = next(
+            (v for v in _VERDICT_SEVERITY if slot["groups_by_verdict"][v]), None)
+        slot["by_group"].sort(key=lambda g: g["population_group"])
+        measured = {g["population_group"] for g in slot["by_group"]}
+        slot["groups_unmeasured"] = [g for g in known_groups if g not in measured]
+
+    artifact = {
+        "schema_version": 1,
+        "panel": {
+            "source": "/".join(REPORTER.parts[-3:]),
+            "rsids_total": sum(len(v) for v in panel.values()),
+            "genes": {g: len(v) for g, v in sorted(panel.items())},
+            # The reporter genotypes more genes than this analysis measures.
+            # For those, no verdict exists and none may be inferred: a consumer
+            # must say "not assessed" rather than treat a missing entry as
+            # adequate coverage.
+            "genes_without_coverage": sorted(set(panel) - set(genes)),
+        },
+        "thresholds": {
+            "overconfident_at": OVERCONFIDENT_AT,
+            "limited_at": LIMITED_AT,
+        },
+        "population_groups": known_groups,
+        "genes": dict(sorted(genes.items())),
+    }
+    if provenance is not None:
+        artifact["provenance"] = provenance
+    return artifact
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Panel coverage against CPIC allele definitions.")
+    ap.add_argument("--alleles", action="store_true", help="Per-allele breakdown")
+    ap.add_argument("--gene", help="Filter to one gene")
+    ap.add_argument("--group", help="Filter to one population group (substring match)")
+    ap.add_argument("--top", type=int, help="With --alleles, show only the N most frequent")
+    ap.add_argument("--top-misses", type=int, metavar="N",
+                    help="Rank the N largest undetectable alleles overall")
+    ap.add_argument("--tsv", help="Write the full allele-level table to this path")
+    ap.add_argument("--json", action="store_true", help="Emit the gene-level summary as JSON")
+    ap.add_argument("--artifact", metavar="PATH",
+                    help="Write the per-gene coverage ranges a consumer without "
+                         "ancestry input needs (use - for stdout)")
+    args = ap.parse_args(argv)
+
+    panel, function, _defining, rows = load_dataset()
+
+    if args.artifact:
+        # Built from the whole dataset on purpose: a range over a filtered
+        # subset of groups or genes would read as a range over all of them.
+        if args.gene or args.group:
+            raise SystemExit("--artifact covers every gene and group; drop --gene/--group.")
+        artifact = build_artifact(summarise(rows, panel, function), rows, panel,
+                                  function, provenance=read_provenance())
+        text = json.dumps(artifact, indent=2, sort_keys=False) + "\n"
+        if args.artifact == "-":
+            print(text, end="")
+        else:
+            Path(args.artifact).write_text(text, encoding="utf-8")
+            print(f"Wrote {args.artifact} ({len(artifact['genes'])} genes)")
+        return 0
 
     if args.gene:
         rows = [r for r in rows if r["gene"].upper() == args.gene.upper()]
