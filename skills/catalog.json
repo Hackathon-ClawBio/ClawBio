@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_by": "scripts/generate_catalog.py",
-  "skill_count": 111,
+  "skill_count": 112,
   "galaxy_tool_count": 8182,
   "skills": [
     {
@@ -3550,6 +3550,51 @@
         "genomics"
       ],
       "trigger_keywords": [],
+      "chaining_partners": [],
+      "license": "MIT",
+      "model_license": "",
+      "data_license": ""
+    },
+    {
+      "name": "pgx-applicability-gate",
+      "cli_alias": null,
+      "description": "Audits a pharmacogenomic report for calls that rest on evidence the panel never gathered. Reads a pharmgx-reporter result.json and returns SUPPORTED, LIMITED, OVERCONFIDENT or CANNOT CONCLUDE per gene and per drug, across every CPIC biogeographic group, naming the undetectable alleles and the probes that would close each gap.",
+      "version": "0.1.0",
+      "status": "planned",
+      "maturity_tier": "tested",
+      "maturity_evidence": {
+        "has_skill_md": true,
+        "has_script": true,
+        "has_tests": true,
+        "has_demo": true,
+        "cli_registered": false,
+        "benchmark_validated": false
+      },
+      "has_script": true,
+      "has_tests": true,
+      "has_demo": true,
+      "demo_command": "python skills/pgx-applicability-gate/pgx_applicability_gate.py --demo",
+      "dependencies": [
+        "python>=3.10",
+        "matplotlib>=3.8"
+      ],
+      "tags": [
+        "pharmacogenomics",
+        "applicability",
+        "ancestry",
+        "coverage",
+        "cpic",
+        "uncertainty"
+      ],
+      "trigger_keywords": [
+        "can I trust this pharmacogenomic report",
+        "applicability",
+        "was this tested for my ancestry",
+        "confident without evidence",
+        "what did the panel miss",
+        "audit a PGx report",
+        "is this dosing recommendation supported"
+      ],
       "chaining_partners": [],
       "license": "MIT",
       "model_license": "",

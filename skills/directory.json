@@ -1930,6 +1930,30 @@
       ]
     },
     {
+      "name": "pgx-applicability-gate",
+      "slug": "pgx-applicability-gate",
+      "license": "MIT",
+      "description": "Audits a pharmacogenomic report for calls that rest on evidence the panel never gathered. Reads a pharmgx-reporter result.json and returns SUPPORTED, LIMITED, OVERCONFIDENT or CANNOT CONCLUDE per gene and per drug, across every CPIC biogeographic group, naming the undetectable alleles and the probes that would close each gap.",
+      "version": "0.1.0",
+      "trigger_keywords": [
+        "can I trust this pharmacogenomic report",
+        "applicability",
+        "was this tested for my ancestry",
+        "confident without evidence",
+        "what did the panel miss",
+        "audit a PGx report",
+        "is this dosing recommendation supported"
+      ],
+      "tags": [
+        "pharmacogenomics",
+        "applicability",
+        "ancestry",
+        "coverage",
+        "cpic",
+        "uncertainty"
+      ]
+    },
+    {
       "name": "pharmgx-reporter",
       "slug": "pharmgx-reporter",
       "license": "MIT",

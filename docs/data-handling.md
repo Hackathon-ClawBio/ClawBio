@@ -112,6 +112,7 @@ cache them locally where noted.
 | `ld-1000g-region-compute` | ftp.1000genomes.ebi.ac.uk, www.cog-genomics.org | 1000 Genomes reference genotypes for the region, and the plink binary if `PLINK_BIN` is unset. LD is computed locally. | none |
 | `ukb-ppp-region-fetch` | www.synapse.org, repo-prod.prod.sagebase.org | UKB-PPP summary statistics for a region. Cache: `UKB_PPP_CACHE_DIR`. | `SYNAPSE_AUTH_TOKEN` |
 | `bioconductor-bridge` | bioconductor.org | Package metadata for recommendations. | none |
+| `pgx-applicability-gate` | api.cpicpgx.org | CPIC allele definitions, clinical function assignments and population allele frequencies, by its two `reference/` fetch scripts. These are run once at build time and their output is committed; the gate itself reads only local files and makes no call, so a report you audit never leaves the machine. | none |
 | `busco-assessor` | eutils.ncbi.nlm.nih.gov, ftp.ensemblgenomes.org | Taxonomy lookups and BUSCO lineage datasets. | `NCBI_API_KEY` (optional) |
 | `deepspot-m` | huggingface.co | Model weights on first use. Inference is local. | none |
 | `proteomics-clock` | raw.githubusercontent.com | Published coefficient tables, cached under `CLAWBIO_CACHE`. | none |

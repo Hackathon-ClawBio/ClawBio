@@ -1,0 +1,498 @@
+{
+  "skill": "pharmgx",
+  "version": "0.2.0",
+  "completed_at": "2026-12-05T08:27:52.873410+00:00",
+  "input_checksum": "sha256:3defb2bafe30f88f",
+  "datasets": [],
+  "summary": {
+    "total_snps_in_file": 19,
+    "pgx_snps_found": 19,
+    "pgx_snps_total": 33,
+    "genes_profiled": 13,
+    "drugs_assessed": 59,
+    "drugs_standard": 36,
+    "drugs_caution": 1,
+    "drugs_avoid": 0,
+    "drugs_indeterminate": 22,
+    "clinpgx_enriched": 0
+  },
+  "data": {
+    "gene_profiles": {
+      "CYP2C19": {
+        "diplotype": "*1/*1 (3/4 SNPs tested)",
+        "phenotype": "Indeterminate (incomplete coverage: 3/4 SNPs tested)"
+      },
+      "CYP2D6": {
+        "diplotype": "*2/*2",
+        "phenotype": "Normal Metabolizer"
+      },
+      "CYP2C9": {
+        "diplotype": "*1/*1",
+        "phenotype": "Normal Metabolizer"
+      },
+      "VKORC1": {
+        "diplotype": "CC",
+        "phenotype": "Normal Warfarin Sensitivity"
+      },
+      "SLCO1B1": {
+        "diplotype": "TT",
+        "phenotype": "Normal Function"
+      },
+      "DPYD": {
+        "diplotype": "Normal/Normal (2/4 SNPs tested)",
+        "phenotype": "Indeterminate (incomplete coverage: 2/4 SNPs tested)"
+      },
+      "TPMT": {
+        "diplotype": "*1/*1 (2/3 SNPs tested)",
+        "phenotype": "Indeterminate (incomplete coverage: 2/3 SNPs tested)"
+      },
+      "UGT1A1": {
+        "diplotype": "Indeterminate (rs8175347 not tested)",
+        "phenotype": "Indeterminate (rs8175347 not tested)"
+      },
+      "CYP3A5": {
+        "diplotype": "*1/*3",
+        "phenotype": "Intermediate Expressor"
+      },
+      "CYP2B6": {
+        "diplotype": "*1/*1 (1/2 SNPs tested)",
+        "phenotype": "Indeterminate (incomplete coverage: 1/2 SNPs tested)"
+      },
+      "NUDT15": {
+        "diplotype": "*1/*1 (1/2 SNPs tested)",
+        "phenotype": "Indeterminate (incomplete coverage: 1/2 SNPs tested)"
+      },
+      "CYP1A2": {
+        "diplotype": "NOT_TESTED",
+        "phenotype": "Indeterminate (not genotyped)"
+      },
+      "MTHFR": {
+        "diplotype": "NOT_TESTED",
+        "phenotype": "Indeterminate (not genotyped)"
+      }
+    },
+    "drug_recommendations": {
+      "standard": [
+        {
+          "drug": "Codeine",
+          "brand": "Tylenol w/ Codeine",
+          "class": "Opioid Analgesic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Tramadol",
+          "brand": "Ultram",
+          "class": "Opioid Analgesic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Hydrocodone",
+          "brand": "Vicodin",
+          "class": "Opioid Analgesic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Oxycodone",
+          "brand": "OxyContin",
+          "class": "Opioid Analgesic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Tamoxifen",
+          "brand": "Nolvadex",
+          "class": "SERM (Oncology)",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Amitriptyline",
+          "brand": "Elavil",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Nortriptyline",
+          "brand": "Pamelor",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Desipramine",
+          "brand": "Norpramin",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Imipramine",
+          "brand": "Tofranil",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Doxepin",
+          "brand": "Sinequan",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Trimipramine",
+          "brand": "Surmontil",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Clomipramine",
+          "brand": "Anafranil",
+          "class": "Tricyclic Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Paroxetine",
+          "brand": "Paxil",
+          "class": "SSRI Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Fluoxetine",
+          "brand": "Prozac",
+          "class": "SSRI Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Venlafaxine",
+          "brand": "Effexor",
+          "class": "SNRI Antidepressant",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Metoprolol",
+          "brand": "Lopressor",
+          "class": "Beta-Blocker",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Ondansetron",
+          "brand": "Zofran",
+          "class": "Antiemetic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Risperidone",
+          "brand": "Risperdal",
+          "class": "Antipsychotic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Aripiprazole",
+          "brand": "Abilify",
+          "class": "Antipsychotic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Haloperidol",
+          "brand": "Haldol",
+          "class": "Antipsychotic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Atomoxetine",
+          "brand": "Strattera",
+          "class": "ADHD Medication",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Phenytoin",
+          "brand": "Dilantin",
+          "class": "Antiepileptic",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Celecoxib",
+          "brand": "Celebrex",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Flurbiprofen",
+          "brand": "Ansaid",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Piroxicam",
+          "brand": "Feldene",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Meloxicam",
+          "brand": "Mobic",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Warfarin",
+          "brand": "Coumadin",
+          "class": "Anticoagulant",
+          "gene": "CYP2C9+VKORC1",
+          "classification": "standard"
+        },
+        {
+          "drug": "Simvastatin",
+          "brand": "Zocor",
+          "class": "Statin",
+          "gene": "SLCO1B1",
+          "classification": "standard"
+        },
+        {
+          "drug": "Atorvastatin",
+          "brand": "Lipitor",
+          "class": "Statin",
+          "gene": "SLCO1B1",
+          "classification": "standard"
+        },
+        {
+          "drug": "Rosuvastatin",
+          "brand": "Crestor",
+          "class": "Statin",
+          "gene": "SLCO1B1",
+          "classification": "standard"
+        },
+        {
+          "drug": "Pravastatin",
+          "brand": "Pravachol",
+          "class": "Statin",
+          "gene": "SLCO1B1",
+          "classification": "standard"
+        },
+        {
+          "drug": "Diclofenac",
+          "brand": "Voltaren",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Ibuprofen",
+          "brand": "Advil / Motrin",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Naproxen",
+          "brand": "Aleve / Naprosyn",
+          "class": "NSAID",
+          "gene": "CYP2C9",
+          "classification": "standard"
+        },
+        {
+          "drug": "Dextromethorphan",
+          "brand": "Robitussin DM",
+          "class": "Antitussive",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        },
+        {
+          "drug": "Propafenone",
+          "brand": "Rythmol",
+          "class": "Antiarrhythmic",
+          "gene": "CYP2D6",
+          "classification": "standard"
+        }
+      ],
+      "caution": [
+        {
+          "drug": "Tacrolimus",
+          "brand": "Prograf",
+          "class": "Immunosuppressant",
+          "gene": "CYP3A5",
+          "classification": "caution"
+        }
+      ],
+      "avoid": [],
+      "indeterminate": [
+        {
+          "drug": "Clopidogrel",
+          "brand": "Plavix",
+          "class": "Antiplatelet Agent",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Omeprazole",
+          "brand": "Prilosec",
+          "class": "Proton Pump Inhibitor",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Pantoprazole",
+          "brand": "Protonix",
+          "class": "Proton Pump Inhibitor",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Lansoprazole",
+          "brand": "Prevacid",
+          "class": "Proton Pump Inhibitor",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Esomeprazole",
+          "brand": "Nexium",
+          "class": "Proton Pump Inhibitor",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Dexlansoprazole",
+          "brand": "Dexilant",
+          "class": "Proton Pump Inhibitor",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Citalopram",
+          "brand": "Celexa",
+          "class": "SSRI Antidepressant",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Escitalopram",
+          "brand": "Lexapro",
+          "class": "SSRI Antidepressant",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Sertraline",
+          "brand": "Zoloft",
+          "class": "SSRI Antidepressant",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Voriconazole",
+          "brand": "Vfend",
+          "class": "Antifungal",
+          "gene": "CYP2C19",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Fluorouracil",
+          "brand": "5-FU",
+          "class": "Antineoplastic",
+          "gene": "DPYD",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Capecitabine",
+          "brand": "Xeloda",
+          "class": "Antineoplastic",
+          "gene": "DPYD",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Azathioprine",
+          "brand": "Imuran",
+          "class": "Immunosuppressant",
+          "gene": "TPMT",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Mercaptopurine",
+          "brand": "Purinethol",
+          "class": "Immunosuppressant",
+          "gene": "TPMT",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Thioguanine",
+          "brand": "Tabloid",
+          "class": "Immunosuppressant",
+          "gene": "TPMT",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Irinotecan",
+          "brand": "Camptosar",
+          "class": "Antineoplastic",
+          "gene": "UGT1A1",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Atazanavir",
+          "brand": "Reyataz",
+          "class": "Antiretroviral",
+          "gene": "UGT1A1",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Efavirenz",
+          "brand": "Sustiva",
+          "class": "Antiretroviral",
+          "gene": "CYP2B6",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Clozapine",
+          "brand": "Clozaril",
+          "class": "Antipsychotic",
+          "gene": "CYP1A2",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Methotrexate",
+          "brand": "Rheumatrex / Trexall",
+          "class": "DMARD / Antineoplastic",
+          "gene": "MTHFR",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Methadone",
+          "brand": "Dolophine",
+          "class": "Opioid Analgesic",
+          "gene": "CYP2B6",
+          "classification": "indeterminate"
+        },
+        {
+          "drug": "Bupropion",
+          "brand": "Wellbutrin / Zyban",
+          "class": "Antidepressant / Smoking Cessation",
+          "gene": "CYP2B6",
+          "classification": "indeterminate"
+        }
+      ]
+    },
+    "cpic_tables_checked": "api.cpicpgx.org, 2026-10-05; DPYD against CPIC DPYD_Diplotype_Phenotype_Table.xlsx generated 2026-08-07"
+  }
+}
