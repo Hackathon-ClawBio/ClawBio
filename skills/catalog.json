@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_by": "scripts/generate_catalog.py",
-  "skill_count": 112,
+  "skill_count": 113,
   "galaxy_tool_count": 8182,
   "skills": [
     {
@@ -884,6 +884,52 @@
         "methylation cycle",
         "metilación",
         "neurotransmitter synthesis"
+      ],
+      "chaining_partners": [],
+      "license": "MIT",
+      "model_license": "",
+      "data_license": ""
+    },
+    {
+      "name": "claw-regress",
+      "cli_alias": null,
+      "description": "Regression and reproducibility testing for ClawBio skill runs. Compares a baseline and a candidate output folder (tables, JSON, VCFs, reports, figures), checks each run against its own checksums.sha256, and returns PASS, DRIFT or FAIL with a per-file drift report, VCF site and genotype concordance, and changed-cell tables.",
+      "version": "0.1.0",
+      "status": "planned",
+      "maturity_tier": "tested",
+      "maturity_evidence": {
+        "has_skill_md": true,
+        "has_script": true,
+        "has_tests": true,
+        "has_demo": true,
+        "cli_registered": false,
+        "benchmark_validated": false
+      },
+      "has_script": true,
+      "has_tests": true,
+      "has_demo": true,
+      "demo_command": "python skills/claw-regress/claw_regress.py --demo",
+      "dependencies": [
+        "python>=3.10",
+        "matplotlib>=3.8"
+      ],
+      "tags": [
+        "reproducibility",
+        "regression-testing",
+        "concordance",
+        "validation",
+        "vcf",
+        "ci"
+      ],
+      "trigger_keywords": [
+        "reproducibility check",
+        "regression test",
+        "compare two runs",
+        "did the output change",
+        "is this skill deterministic",
+        "concordance between runs",
+        "drift between versions",
+        "verify reproducibility bundle"
       ],
       "chaining_partners": [],
       "license": "MIT",
