@@ -132,7 +132,7 @@ def gate_gene(gene: str, profile: dict, allele_rows: list[dict]) -> dict:
             verdict = LIMITED
         else:
             verdict = SUPPORTED
-        d["invisible"].sort(key=lambda r: -r["frequency"])
+        d["invisible"].sort(key=lambda r: (-r["frequency"], r["allele"]))
         populations.append({
             "population": group,
             "unseen": round(unseen, 5),
@@ -250,13 +250,13 @@ def plot_ancestry_dependence(genes: dict, path: Path) -> Path | None:
     shown = [g for g in genes.values() if g["call_is_confident"] and g["populations"]]
     if not shown:
         return None
-    shown.sort(key=lambda g: -max(p["carrier_risk"] for p in g["populations"]))
+    shown.sort(key=lambda g: (-max(p["carrier_risk"] for p in g["populations"]), g["gene"]))
     shown = shown[:4]
 
     fig, axes = plt.subplots(len(shown), 1, figsize=(8.5, 2.0 * len(shown) + 0.8),
                              dpi=150, squeeze=False)
     for ax, g in zip(axes[:, 0], shown):
-        pops = sorted(g["populations"], key=lambda p: -p["carrier_risk"])
+        pops = sorted(g["populations"], key=lambda p: (-p["carrier_risk"], p["population"]))
         names = [p["population"][:28] for p in pops]
         vals = [p["carrier_risk"] * 100 for p in pops]
         colors = [VERDICT_COLOR[p["verdict"]] for p in pops]
@@ -332,7 +332,7 @@ def build_report(gated: dict, source: str, figures: list[str]) -> str:
     lines += ["## Gene calls", "",
               "| Gene | Diplotype | Reported phenotype | Best case | Worst case | Ancestry-dependent |",
               "|---|---|---|---|---|---|"]
-    for g in sorted(gated["genes"].values(), key=lambda g: -_RANK[g["verdict_worst_case"]]):
+    for g in sorted(gated["genes"].values(), key=lambda g: (-_RANK[g["verdict_worst_case"]], g["gene"])):
         lines.append(f"| {g['gene']} | `{_esc(g['diplotype'])}` | {_esc(g['phenotype'])} | "
                      f"{g['verdict_best_case']} | {g['verdict_worst_case']} | "
                      f"{'yes' if g['ancestry_dependent'] else 'no'} |")
@@ -340,7 +340,7 @@ def build_report(gated: dict, source: str, figures: list[str]) -> str:
     for fig in figures:
         lines += ["", f"![{Path(fig).stem}]({fig})"]
 
-    for g in sorted(gated["genes"].values(), key=lambda g: -_RANK[g["verdict_worst_case"]]):
+    for g in sorted(gated["genes"].values(), key=lambda g: (-_RANK[g["verdict_worst_case"]], g["gene"])):
         if g["verdict_worst_case"] in (SUPPORTED,):
             continue
         lines += ["", f"## {g['gene']} — reported as {_esc(g['phenotype'])}", ""]
@@ -354,13 +354,13 @@ def build_report(gated: dict, source: str, figures: list[str]) -> str:
                          "panel can see.")
         lines += ["", "| Population group | Covered | Unseen | Carriers affected | Verdict |",
                   "|---|---|---|---|---|"]
-        for p in sorted(g["populations"], key=lambda p: -p["carrier_risk"]):
+        for p in sorted(g["populations"], key=lambda p: (-p["carrier_risk"], p["population"])):
             covered = f"{p['covered']:.1%}" if p["covered"] is not None else "n/a"
             mark = " **<<**" if chosen and p["population"] == chosen else ""
             lines.append(f"| {_esc(p['population'])}{mark} | {covered} | {p['unseen']:.4f} | "
                          f"{p['carrier_risk']:.1%} | {p['verdict']} |")
 
-        worst_pop = max(g["populations"], key=lambda p: p["carrier_risk"])
+        worst_pop = max(g["populations"], key=lambda p: (p["carrier_risk"], p["population"]))
         target = next((p for p in g["populations"] if p["population"] == chosen),
                       worst_pop) if chosen else worst_pop
         if target["invisible_alleles"]:
