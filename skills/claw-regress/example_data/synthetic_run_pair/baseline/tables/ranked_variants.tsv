@@ -1,0 +1,13 @@
+variant_id	chrom	pos	ref	alt	gene	consequence	gnomad_af	tier	score
+synth_v01	1	1001200	G	A	SYNTH_GENE_A	stop_gained	2e-05	Tier 1	95
+synth_v02	1	1004410	C	T	SYNTH_GENE_A	missense_variant	0.00041	Tier 1	80
+synth_v03	2	2203050	T	C	SYNTH_GENE_B	splice_donor_variant	9e-05	Tier 1	95
+synth_v04	2	2207781	A	G	SYNTH_GENE_B	missense_variant	0.0042	Tier 2	55
+synth_v05	3	3300012	G	T	SYNTH_GENE_C	synonymous_variant	0.12	Tier 3	10
+synth_v06	4	4401999	C	G	SYNTH_GENE_D	frameshift_variant	1e-05	Tier 1	95
+synth_v07	5	5500300	T	A	SYNTH_GENE_E	missense_variant	0.00071	Tier 1	80
+synth_v08	7	7700777	G	C	SYNTH_GENE_F	intron_variant	0.31	Tier 3	10
+synth_v09	9	9901001	A	T	SYNTH_GENE_G	missense_variant	0.0067	Tier 2	55
+synth_v10	11	1110110	C	A	SYNTH_GENE_H	stop_gained	3e-05	Tier 1	95
+synth_v11	13	1313131	G	A	SYNTH_GENE_I	missense_variant	0.045	Tier 3	10
+synth_v12	17	1717171	T	G	SYNTH_GENE_J	missense_variant	0.00055	Tier 1	80

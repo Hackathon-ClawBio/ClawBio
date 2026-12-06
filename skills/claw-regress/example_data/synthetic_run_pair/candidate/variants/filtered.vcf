@@ -1,0 +1,19 @@
+##fileformat=VCFv4.2
+##source=synthetic claw-regress demo (not real data)
+##FILTER=<ID=LowQual,Description="Synthetic low-quality flag">
+##INFO=<ID=GENE,Number=1,Type=String,Description="Synthetic gene label">
+##INFO=<ID=CSQ,Number=1,Type=String,Description="Consequence">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE_1	SAMPLE_2
+1	1001200	synth_v01	G	A	50	PASS	GENE=SYNTH_GENE_A;CSQ=stop_gained	GT	0/1	0/0
+1	1004410	synth_v02	C	T	50	PASS	GENE=SYNTH_GENE_A;CSQ=missense_variant	GT	0/1	0/1
+2	2203050	synth_v03	T	C	50	PASS	GENE=SYNTH_GENE_B;CSQ=splice_donor_variant	GT	1/1	0/1
+2	2207781	synth_v04	A	G	50	PASS	GENE=SYNTH_GENE_B;CSQ=missense_variant	GT	0/1	0/0
+3	3300012	synth_v05	G	T	50	PASS	GENE=SYNTH_GENE_C;CSQ=synonymous_variant	GT	0/1	1/1
+4	4401999	synth_v06	C	G	50	PASS	GENE=SYNTH_GENE_D;CSQ=frameshift_variant	GT	0/1	0/0
+5	5500300	synth_v07	T	A	50	PASS	GENE=SYNTH_GENE_E;CSQ=missense_variant	GT	0/1	1/1
+7	7700777	synth_v08	G	C	50	PASS	GENE=SYNTH_GENE_F;CSQ=intron_variant	GT	1/1	1/1
+9	9901001	synth_v09	A	T	50	PASS	GENE=SYNTH_GENE_G;CSQ=missense_variant	GT	0/1	0/1
+11	1110110	synth_v10	C	A	50	PASS	GENE=SYNTH_GENE_H;CSQ=stop_gained	GT	0/0	0/1
+13	1313131	synth_v11	G	A	50	PASS	GENE=SYNTH_GENE_I;CSQ=missense_variant	GT	0/1	0/0
+17	1717171	synth_v12	T	G	50	LowQual	GENE=SYNTH_GENE_J;CSQ=missense_variant	GT	0/1	0/1

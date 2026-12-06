@@ -483,6 +483,31 @@
       ]
     },
     {
+      "name": "claw-regress",
+      "slug": "claw-regress",
+      "license": "MIT",
+      "description": "Regression and reproducibility testing for ClawBio skill runs. Compares a baseline and a candidate output folder (tables, JSON, VCFs, reports, figures), checks each run against its own checksums.sha256, and returns PASS, DRIFT or FAIL with a per-file drift report, VCF site and genotype concordance, and changed-cell tables.",
+      "version": "0.1.0",
+      "trigger_keywords": [
+        "reproducibility check",
+        "regression test",
+        "compare two runs",
+        "did the output change",
+        "is this skill deterministic",
+        "concordance between runs",
+        "drift between versions",
+        "verify reproducibility bundle"
+      ],
+      "tags": [
+        "reproducibility",
+        "regression-testing",
+        "concordance",
+        "validation",
+        "vcf",
+        "ci"
+      ]
+    },
+    {
       "name": "claw-semantic-sim",
       "slug": "claw-semantic-sim",
       "license": "MIT",
